@@ -140,6 +140,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42976852/"
   },
   {
+    "title_en": "A rare TMEM175 mutation drives Parkinson's disease pathology by disrupting proton gating and lysosomal acidification.",
+    "title_zh": "A rare TMEM175 mutation drives Parkinson's disease pathology by disrupting proton gating and lysosomal acidification.",
+    "journal": "The Journal of clinical investigation",
+    "impact_factor": 13.6,
+    "abstract": "Transmembrane protein 175 (TMEM175), implicated in Parkinson's disease (PD) risk, has been variably proposed to function as a background K+ \"leak\" channel or a proton-activated proton channel in lysosomes. Here, we identified the rare TMEM175 variant p.L275R in a patient with early onset PD. Electrophysiological analyses revealed that TMEM175-L275R mutant proteins retain normal lysosomal expression and K+ \"leak\" activity, but specifically lose proton- and agonist-dependent activation gating. In skin fibroblasts isolated from the patient with PD harboring the monoallelic p.L275R mutation (TMEM175+/L275R), and in derived induced pluripotent stem cells and induced dopaminergic neurons, lysosomal H+ flux, acidification, and degradation were impaired. These lysosomal defects were corrected upon genome editing to produce the isogenic WT allele (+/+Cor), but appeared when the mutant allele was introduced onto a WT background (+/L275RMut). Pathological alpha-synuclein aggregation was facilitated in patient-derived (+/L275R) and mutation-introduced (+/L275RMut) neurons. Consistent with these genetic findings, pharmacological activation of TMEM175 with small-molecule agonists restored lysosomal functions and reduced alpha-synuclein aggregation in TMEM175+/L275R neurons. In in-vivo studies, equivalent-site-mutation knock-in mice demonstrated synucleinopathy and PD-like motor phenotypes. Collectively, our work provides genetic and pharmacological evidence that severe loss-of-function mutations may contribute causally to the onset age and pathogenesis of PD and identifies lysosomal proton channels and transporters as potential therapeutic targets for PD intervention.",
+    "date": "2026 Nov 2",
+    "pmid": "42969231",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42969231/"
+  },
+  {
     "title_en": "Plasmonic Mediated Atomically Thin Aluminum Quasicrystal for Dopamine Sensing.",
     "title_zh": "Plasmonic Mediated Atomically Thin Aluminum Quasicrystal for Dopamine Sensing.",
     "journal": "Small (Weinheim an der Bergstrasse, Germany)",
@@ -160,6 +170,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42981985/"
   },
   {
+    "title_en": "Iron affects association and dissociation rates of alpha-synuclein iron-responsive element mRNA binding to iron regulatory protein in Parkinson's disease.",
+    "title_zh": "Iron affects association and dissociation rates of alpha-synuclein iron-responsive element mRNA binding to iron regulatory protein in Parkinson's disease.",
+    "journal": "International journal of biological macromolecules",
+    "impact_factor": 8.5,
+    "abstract": "The interaction of alpha-synuclein (alpha-Syn) mRNA with iron regulatory protein 1 (IRP1) may influence translation through an iron-responsive element (IRE) mRNA in the 5'-untranslated region (5'-UTR). We measured the kinetics of alpha-Syn RNA/IRP1 binding across RNA concentrations and temperatures, with and without Fe(2+), and examined the interaction by molecular docking. In the absence of Fe(2+), the observed binding rate constant (k(obs)) increased approximately linearly from 37 s(-1) at 0.1 muM RNA to 358 s(-1) at 1.0 muM RNA. Kinetic analysis yielded an association rate constant (k(on)) of 347 muM(-1) s(-1) and a dissociation rate constant (k(off)) of 11.6 s(-1); addition of 50 muM Fe(2+) reduced k(on) to 138 muM(-1) s(-1) and increased k(off) to 18 s(-1). From 5 to 25  degrees C, k(obs) increased from 79 to 417 s(-1) without Fe(2+) and from 23 to 256 s(-1) with Fe(2+). Fe(2+) also increased the estimated activation energy for binding from 10.5 to 20.4 kcal/mol. Molecular docking predicted hydrogen-bond-mediated contacts between alpha-Syn RNA and internal pockets of IRP1. Together, the measured decrease in association rate, increase in dissociation rate, and change in activation energy demonstrate that Fe(2+) alters alpha-Syn RNA/IRP1 binding kinetics, providing an experimentally grounded mechanism to investigate iron-dependent regulation of alpha-Syn translation.",
+    "date": "2026 Oct 31",
+    "pmid": "42966587",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42966587/"
+  },
+  {
     "title_en": "Mitoxyperilysis and mitochondrial quality control in Parkinson's disease: emerging links to autophagy and neuronal death.",
     "title_zh": "Mitoxyperilysis and mitochondrial quality control in Parkinson's disease: emerging links to autophagy and neuronal death.",
     "journal": "Apoptosis : an international journal on programmed cell death",
@@ -168,6 +188,16 @@
     "date": "2026 Nov 3",
     "pmid": "42975737",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42975737/"
+  },
+  {
+    "title_en": "Understanding the Pattern of Cognitive Decline in GBA1-Related Parkinson's Disease: An Exploratory Longitudinal Multi-Cohort Study.",
+    "title_zh": "Understanding the Pattern of Cognitive Decline in GBA1-Related Parkinson's Disease: An Exploratory Longitudinal Multi-Cohort Study.",
+    "journal": "Annals of neurology",
+    "impact_factor": 7.7,
+    "abstract": "OBJECTIVE: People with Parkinson's disease (PD) who carry a pathogenic GBA1 variant (PD(GBA1)) are at higher risk of cognitive impairment than those without the variant (PD(GBA1_wildtype)). To date, little is known about the pattern and evolution of cognitive decline in PD(GBA1). This multicenter study characterized the cognitive profile of PD(GBA), focusing on the longitudinal trajectories and the group-specific onset times among cognitive functions, as well as their clinical relevance. METHODS: In this exploratory longitudinal multicohort-study (Parkinson's Precision Medicine Initiative [PPMI], Amyloid-Beta in cerebrospinal spinal fluid as a risk factor for cognitive dysfunction in Parkinson's Disease [ABC-PD], and National Centre for Excellence in Research on Parkinson's disease [NCER-PD]), comprehensive neuropsychological assessments were standardized across 546 healthy controls (follow-up years = 2.9 +/- 4.3), 903 PD(GBA1_wildtype) (follow-up years = 4.4 +/- 4.2), and 211 PD(GBA1) (follow-up years = 4.8 +/- 3.4). We evaluated performance across age and disease duration using generalized linear mixed effects models (GLMMs) within each cognitive domain. An exploratory latent trajectory analysis was computed to identify potential cognitive subgroups. Time-to-first-event models, assessing risks of clinically relevant performance impairment (test score z </= -1.5, Montreal Cognitive Assessment [MoCA] < 26), and an expanding time-window approach identified the course of cognitive impairment. RESULTS: PD(GBA1) performed worse in executive function, attention, visuocognitive skills, and memory than PD(GBA1_wildtype) at baseline and exhibited a more rapid and widespread decline across these domains. The risk of developing clinically relevant cognitive impairment during the disease course was increased in PD(GBA1). Processing speed and visuoperceptual showed the earliest performance impairments in PD(GBA1), preceding PD(GBA1_wildtype) by 1.2 and 2.5 disease years, respectively. Within the PD(GBA1) group, we identified a subgroup with rapidly declining cognition, who were more likely to be male patients, report depressive symptoms, and carry a severe GBA1 mutation. INTERPRETATION: PD(GBA1) exhibits accelerated domain-generalized and more severe cognitive decline compared to PD(GBA1_wildtype). ANN NEUROL 2026.",
+    "date": "2026 Nov 2",
+    "pmid": "42969188",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42969188/"
   },
   {
     "title_en": "Skin Seed Amplification Assay Differentiates Multiple System Atrophy from Parkinson's Disease.",
@@ -208,6 +238,16 @@
     "date": "2026 Nov 3",
     "pmid": "42973290",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42973290/"
+  },
+  {
+    "title_en": "Exome Sequencing Identifies Population-Specific Genetic Risk Factors for Progressive Supranuclear Palsy in Asia.",
+    "title_zh": "Exome Sequencing Identifies Population-Specific Genetic Risk Factors for Progressive Supranuclear Palsy in Asia.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Progressive supranuclear palsy (PSP) is a debilitating primary tauopathy. Although genome-wide association studies have identified risk loci in European populations, the genetic architecture of PSP in Asia remains largely undefined. OBJECTIVES: We aimed to identify population-specific genetic risk factors in Asian patients with PSP. METHODS: We performed whole-exome sequencing in 549 patients with PSP recruited across East and Southeast Asia. Variant frequencies were compared with 1492 whole-genome-sequenced controls from the Taiwan Biobank. Novel variants were functionally evaluated using cellular and Drosophila models. RESULTS: Among 549 patients (mean age at onset 65.1 +/- 7.4 years; 60.47% male), 29 (5.28%) carried heterozygous pathogenic or likely pathogenic variants, including 12 novel variants. Additionally, 127 patients (23.13%) harbored 144 rare variants of uncertain significance with minor allele frequency < 1%. Pathogenic variants were most frequently identified in ABCA7 (n = 6, 20.69%) and SMPD1 (n = 6, 20.69%), followed by BSN (n = 3, 10.34%) and MAPT (n = 2, 6.90%). Rare variant landscape analysis identified BSN as the most prominent contributor (38/173 total rare variants, 21.97%), followed by ABCA7 (13.29%), LRRK2 (10.40%), and MAPT (6.94%). Functional studies demonstrated that BSN variants enhance tau aggregation and neurodegeneration. Additionally, the common Asian LRRK2 variants were enriched in PSP, with p.G2385R significantly associated with PSP risk (odds ratio 2.75, 95% CI 1.77-4.32; P < 0.0001) and remained significant compared with Taiwan Biobank controls (P = 0.02), whereas the association for p.R1628P was attenuated. CONCLUSIONS: Our findings delineate an ancestry-specific genetic architecture of PSP distinct from the MAPT-dominant pattern observed in European populations, providing mechanistic insights into disease biology. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 1",
+    "pmid": "42967813",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42967813/"
   },
   {
     "title_en": "Predicting progression in Parkinson's disease.",
