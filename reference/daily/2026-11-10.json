@@ -1,5 +1,75 @@
 [
   {
+    "title_en": "NAD(+) precursor fails in Parkinson's disease.",
+    "title_zh": "NAD(+) precursor fails in Parkinson's disease.",
+    "journal": "Nature aging",
+    "impact_factor": 19.4,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 6",
+    "pmid": "42995259",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42995259/"
+  },
+  {
+    "title_en": "Lipid homeostasis and cellular metabolism in neurodegenerative diseases: A maturing framework to guide therapeutic development.",
+    "title_zh": "Lipid homeostasis and cellular metabolism in neurodegenerative diseases: A maturing framework to guide therapeutic development.",
+    "journal": "Cell reports. Medicine",
+    "impact_factor": 10.6,
+    "abstract": "Neurodegenerative diseases such as Alzheimer's disease, Parkinson's disease, and dementia with Lewy bodies have long been viewed through the lens of protein aggregation. Emerging evidence, however, highlights lipid transfer, load, metabolism, and cellular homeostasis as upstream drivers of pathology. This perspective integrates established neurobiological, genetic, and mechanistic evidence of lipid dysfunction and outlines how these pathways can guide patient stratification, biomarker discovery, and therapeutic development. Of critical importance, lipid transport and lysosomal and trafficking networks are at the center of cholesterol regulation, glycosphingolipid clearance, endolysosomal function, and neuron-glia lipid exchange across genetic and sporadic neurodegenerative diseases. We present an integrated framework where correcting lipid imbalances and metabolic dysregulation may complement or obviate protein-targeted approaches, creating more precise clinical trials and combination strategies. By re-centering the therapeutic focus on lipid and cellular metabolism, we aim to catalyze translational advances in neurodegenerative disease treatment.",
+    "date": "2026 Nov 5",
+    "pmid": "42987827",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42987827/"
+  },
+  {
+    "title_en": "Impact of Particulate Matter Exposure on Neurological Health in Older Adults: A Systematic Review.",
+    "title_zh": "Impact of Particulate Matter Exposure on Neurological Health in Older Adults: A Systematic Review.",
+    "journal": "Current environmental health reports",
+    "impact_factor": 9.1,
+    "abstract": "PURPOSE OF REVIEW: This systematic review evaluates the current epidemiological evidence on the relationship between particulate matter (PM) exposure and neurological health in older adults, with particular attention to cognitive decline and neurodegenerative disease. RECENT FINDINGS: A PRISMA-guided systematic search of PubMed, Scopus, Web of Science, and ScienceDirect was conducted through January 2026. Twenty-one observational studies met the inclusion criteria. The most frequently studied outcomes were cognitive performance and decline and cognitive impairment, including mild cognitive impairment (MCI), with several studies reporting adverse associations, particularly for long-term PM2.5 exposure. Evidence for dementia and Alzheimer's disease was also provided by several large cohort studies, although findings varied across exposure metrics and clinical endpoints. In contrast, evidence for Parkinson's disease-related hospitalizations, cerebral amyloid burden, retinal neurodegeneration, mental disorder-related hospital admissions, and individual PM constituents was more limited and was often based on one or a few studies. Findings concerning specific PM constituents were heterogeneous and should therefore be considered exploratory. The available evidence suggests an association between PM exposure and adverse neurological health in older adults, with the most substantial evidence concerning long-term PM2.5 exposure and cognitive outcomes. However, the strength and certainty of the evidence vary considerably across pollutants and neurological endpoints. Heterogeneity in study design, exposure assessment, and outcome definitions should be considered when interpreting the overall findings.",
+    "date": "2026 Nov 6",
+    "pmid": "42993425",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42993425/"
+  },
+  {
+    "title_en": "The UCHL1-HIF-1alpha axis mediates microglial metabolic reprogramming and neuroinflammation in Parkinson's disease.",
+    "title_zh": "The UCHL1-HIF-1alpha axis mediates microglial metabolic reprogramming and neuroinflammation in Parkinson's disease.",
+    "journal": "Free radical biology & medicine",
+    "impact_factor": 8.2,
+    "abstract": "Microglial-mediated neuroinflammation is a key driver of Parkinson's disease (PD) progression. Ubiquitin C-terminal hydrolase L1 (UCHL1) is a neuron-enriched deubiquitinating enzyme, yet its role in microglial immunometabolism and PD pathogenesis remains poorly understood. We investigated the role of UCHL1 using lipopolysaccharide (LPS)-stimulated BV2 microglial cells, and brain tissues from a 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP)-induced mouse model. UCHL1 expression, inflammatory responses, HIF-1alpha signaling, and glycolytic activity were assessed using Western blotting, RT-qPCR, immunofluorescence, and metabolic assays. The effects of UCHL1 modulation on neuronal survival were examined using conditioned medium transfer experiments. The neuroprotective effects of UCHL1 inhibition in an MPTP-induced mouse model were evaluated by behavioral assessments and immunofluorescence analysis. In BV2 microglia, LPS stimulation partially reduced endogenous UCHL1 expression, the remaining UCHL1 continued to microglial neuroinflammation. Pharmacological inhibition of UCHL1 attenuated inflammatory responses, whereas UCHL1 overexpression exacerbated microglial activation and bystander neuronal injury. UCHL1 promoted glycolytic reprogramming through upregulation of HK2, PKM2, and LDHA. Mechanistically, Inhibition of HIF-1alpha diminished the increases in pro-inflammatory mediators and glycolytic enzyme expression associated with UCHL1 overexpression. In vivo, immunofluorescence demonstrated UCHL1 expression in activated microglia within the substantia nigra, and UCHL1 inhibition attenuated microglial activation, preserved TH-positive dopaminergic (DA) neurons, and improved motor deficits in MPTP-treated mice. Collectively, our findings identify UCHL1 as a key regulator of microglial immunometabolism in PD. By promoting HIF-1alpha-dependent glycolytic reprogramming, UCHL1 amplifies neuroinflammation and contributes to DA neurodegeneration, highlighting the UCHL1/HIF-1alpha/glycolysis axis as a potential therapeutic target for PD.",
+    "date": "2026 Nov 6",
+    "pmid": "42994706",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42994706/"
+  },
+  {
+    "title_en": "Stage-Specific Health Status in Multiple System Atrophy: EQ-5D Findings from a European Cohort.",
+    "title_zh": "Stage-Specific Health Status in Multiple System Atrophy: EQ-5D Findings from a European Cohort.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Multiple system atrophy (MSA) is a rare neurodegenerative disorder that severely impairs health-related quality of life (HRQoL). Disease progression is assessed using the Unified Multiple System Atrophy Rating Scale Part IV (UMSARS IV), which defines five stages. However, stage-specific HRQoL estimates, particularly health-utility values, are unavailable. These estimates are essential for health-economic evaluation of treatments and for supporting HRQoL as a clinical trial endpoint. Bayesian methods offer a practical approach for analyzing HRQoL in rare diseases. OBJECTIVE: To estimate EQ-5D-based health-utility values across UMSARS IV stages in MSA. METHODS: EQ-5D data from the European MSA Study Group cohort were analyzed. EQ-5D-3L responses were mapped to EQ-5D-5L health-utility values using the German value set, where a value of 1 represents perfect health and lower or negative values indicate worse health. Bayesian modeling estimated stage-specific health-utility values, reporting posterior means and 95% credible intervals (CrI). Sensitivity analyses included alternative model specifications and imputations of missing UMSARS IV stages. RESULTS: Stage-specific EQ-5D-5L health-utility values were 0.672 (95% CrI 0.628-0.719) for UMSARS IV Stage 1, 0.606 (95% CrI 0.523-0.679) for Stage 2, 0.517 (95% CrI 0.416-0.615) for Stage 3, 0.262 (95% CrI 0.158-0.364) for Stage 4, and 0.084 (95% CrI -0.045 to 0.217) for Stage 5. Bayesian models demonstrated good fit, capturing variability within stages and across countries. Sensitivity analyses confirmed robustness, with health-utility values reflecting expected MSA progression. CONCLUSIONS: This study is the first to provide stage-specific health-utility values across all UMSARS IV stages, enabling health-economic evaluations of emerging interventions and supporting HRQoL as a clinical trial endpoint. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 6",
+    "pmid": "42995451",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42995451/"
+  },
+  {
+    "title_en": "A novel deep learning-based peak detection technique for in vivo metabolite analysis of triterpenoids from Eleutherococcus senticosus leaves in Parkinson's disease mice.",
+    "title_zh": "A novel deep learning-based peak detection technique for in vivo metabolite analysis of triterpenoids from Eleutherococcus senticosus leaves in Parkinson's disease mice.",
+    "journal": "Talanta",
+    "impact_factor": 6.1,
+    "abstract": "To address the challenges in mass spectrometry data processing, including poor detection of low-abundance metabolites, severe noise interference, and the reliance on labor-intensive parameter tuning in conventional peak detection methods, a deep learning-based peak detection algorithm termed MSPeakNet was developed. The model used a multi-scale convolutional module and a U-net encoder-decoder architecture integrated with an attention mechanism, enabling high-precision peak identification and noise reduction in complex biological matrices. MSPeakNet achieved precision and F1 scores comparable to CWT, with superior noise robustness, while maintaining competitive recall. The developed method was subsequently applied to the in vivo metabolite profiling of total triterpenoids from Eleutherococcus senticosus leaves (ESLT) in an MPTP-induced mouse model of Parkinson's disease (PD) using UPLC-Q-TOF/MS analysis. A total of 143 ESLT-related compounds, comprising 88 prototypes and 55 metabolites, were identified in plasma, urine, feces, and brain tissue, of which 16 prototypes were detected in brain tissue. Pharmacodynamic evaluation further confirmed that ESLT significantly ameliorated MPTP-induced motor dysfunction and dopaminergic neuronal loss. Comparative analysis further revealed distinct profiles of ESLT-related differential compounds between PD model and normal mice across multiple biological matrices; 14, 9, 6, and 4 differential metabolites were identified in feces, urine, plasma, and brain, respectively, suggesting that disease status may affect the biotransformation, distribution, and elimination of ESLT constituents. A robust and efficient deep learning-based approach for mass spectrometry peak detection was thereby established, and critical experimental evidence was provided for the discovery of anti-Parkinsonian active ingredients and quality markers from E. senticosus leaves.",
+    "date": "2026 Nov 4",
+    "pmid": "42994314",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42994314/"
+  },
+  {
+    "title_en": "High-Throughput Plasma Proteomic Profiling Identifies Novel Biomarker Candidates in Parkinson's Disease with Cognitive Decline.",
+    "title_zh": "High-Throughput Plasma Proteomic Profiling Identifies Novel Biomarker Candidates in Parkinson's Disease with Cognitive Decline.",
+    "journal": "Molecular & cellular proteomics : MCP",
+    "impact_factor": 5.5,
+    "abstract": "Parkinson's disease (PD) is a common neurodegenerative disease diagnosed based on its cardinal motor features. Many PD patients experience non-motor symptoms, including cognitive decline, which can be particularly debilitating. Fluid biomarkers in PD are lacking, but modern proteomic techniques have allowed for high-throughput studies which have generated promising results. Mass spectrometry provides an unbiased approach to biomarker discovery, and the plasma proteome reflects ongoing disease processes throughout the body, including the central nervous system. Plasma samples from 198 individuals (130 PD and 68 controls) from the Swedish Biopark cohort were TMT-tagged, pre-fractionated, and analysed using untargeted mass spectrometry. Robust peptides from candidate biomarkers were technically verified using parallel reaction monitoring (PRM). The analyses focused on PD diagnosis and cognitive decline. Results were compared with plasma Neurofilament light chain levels analysed on the SIMOA platform. Several promising candidate biomarkers were discovered for PD diagnosis, cognitive decline, and motor impairment in the discovery phase. Peptides from six of the 12 proteins quantified with PRM correlated with quantifications from the discovery phase. Following PRM verification, it was found that peptides from C9 and APOC3 had altered levels in PD compared with controls. Additionally, SAA1 was found to be associated with both cognitive and motor impairment. Neurofilament light chain levels were elevated in PD with cognitive impairment but showed a weaker correlation with cognitive function than SAA1. In conclusion, untargeted mass spectrometry is a viable method for generating novel candidate biomarkers in PD plasma, several of which were technically verified with PRM including SAA1, C9, and APOC3.",
+    "date": "2026 Nov 6",
+    "pmid": "42994800",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42994800/"
+  },
+  {
     "title_en": "Astragalus membranaceus-derived exosomes deliver calycosin to orchestrate the Nrf2/SLC7A11/GPX4 axis against ferroptosis in Parkinson's disease.",
     "title_zh": "Astragalus membranaceus-derived exosomes deliver calycosin to orchestrate the Nrf2/SLC7A11/GPX4 axis against ferroptosis in Parkinson's disease.",
     "journal": "Journal of ethnopharmacology",
@@ -8,5 +78,25 @@
     "date": "2026 Nov 7",
     "pmid": "42998702",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42998702/"
+  },
+  {
+    "title_en": "SV2A PET imaging in Parkinson's disease and atypical parkinsonism: A systematic review of neuroimaging methodologies and regional findings.",
+    "title_zh": "SV2A PET imaging in Parkinson's disease and atypical parkinsonism: A systematic review of neuroimaging methodologies and regional findings.",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "BackgroundReduced presynaptic density, commonly referred to as synaptic loss, is an early and clinically relevant feature of parkinsonian disorders. The development of positron emission tomography (PET) radiotracers targeting synaptic vesicle glycoprotein 2A (SV2A) has enabled in vivo quantification of synaptic density.ObjectivesThis systematic review examines neuroimaging methodologies and regional SV2A PET findings in Parkinson's disease (PD), progressive supranuclear palsy (PSP), corticobasal degeneration (CBD), and multiple system atrophy (MSA).MethodsA systematic search of PubMed, Scopus, and Web of Science was conducted following Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) 2020 guidelines, including studies employing validated SV2A PET radiotracers to quantify synaptic density in parkinsonian populations. Risk of bias was assessed using the Quality Assessment of Diagnostic Accuracy Studies (QUADAS)-2 tool. Substantial methodological heterogeneity precluded meta-analysis; findings were synthesized narratively.ResultsFourteen studies were included. In PD, the substantia nigra was the most affected region, with striatal involvement more prominent in advanced disease (>6 years duration). In PSP and CBD, synaptic loss was widespread, exceeded grey matter atrophy, and correlated with clinical severity and cognitive decline; longitudinal PSP data showed reductions of approximately 3-4% per year in frontal and caudate regions. In MSA, infratentorial involvement (cerebellum, pons, medulla) predominated, enabling diagnostic differentiation with high accuracy (AUC up to 0.99).ConclusionsSV2A PET reveals disease-specific patterns of reduced presynaptic availability, consistent with synaptic loss, across parkinsonian disorders, supporting its potential as a diagnostic and monitoring biomarker. Methodological harmonization and longitudinal multicenter studies are needed to establish clinical utility.",
+    "date": "2026 Nov 7",
+    "pmid": "42995735",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42995735/"
+  },
+  {
+    "title_en": "Squalamine prevents motor and non-motor symptoms in the paraquat and lectin rat model of the body-first subtype of Parkinson's disease.",
+    "title_zh": "Squalamine prevents motor and non-motor symptoms in the paraquat and lectin rat model of the body-first subtype of Parkinson's disease.",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "Increasing evidence supports the existence of a distinct body-first subtype of Parkinson's disease (PD), in which the initial site of pathology is in the gut. Animal models that recapitulate the body-first subtype of PD are needed. We tested the hypothesis that non-motor features of the body-first subtype of PD are recapitulated in the paraquat and lectin (P + L) rat model of PD, a model that has previously demonstrated the pathological motor progression of this subtype of PD. Then, we tested whether oral squalamine, a gastrointestinal prokinetic that has been shown to reduce formation of pathological alpha-synuclein, could prevent pathology, motor, and non-motor findings. Rats (n = 93) were orally gavaged for seven days with paraquat (1 mg/kg) and lectin (0.05%) in 1% sucrose solution. A subset of rats (n = 37) were given 30 days of squalamine (20 mg/kg) in their drinking water immediately following P + L treatment. Rats were tested for parkinsonian motor deficits, gastrointestinal dysmotility, sleep abnormalities, and cognitive deficits. Rats were euthanized and their brains processed for phospho-S(129)-alpha-synuclein pathology and neurodegeneration. We show that the P + L rat model recapitulates non-motor features and pathology of gastrointestinal dysmotility and sleep abnormalities seen in the body-first subtype of PD. We show that oral squalamine prevents motor deficits, gastrointestinal dysmotility, and sleep abnormalities, and diminishes phospho-S(129)-alpha-synuclein pathology and neurodegeneration in the nigrostriatal pathway. We show that the P + L rat model recapitulates many features of the body-first subtype of PD and provides pre-clinical evidence for the use of squalamine to mitigate progression in the body-first subtype of PD.",
+    "date": "2026 Nov 6",
+    "pmid": "42993635",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42993635/"
   }
 ]
