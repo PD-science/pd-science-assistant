@@ -1,5 +1,15 @@
 [
   {
+    "title_en": "Multimodal single-cell epigenomic and 3D genome atlas of the human basal ganglia.",
+    "title_zh": "Multimodal single-cell epigenomic and 3D genome atlas of the human basal ganglia.",
+    "journal": "Cell",
+    "impact_factor": 42.5,
+    "abstract": "The basal ganglia (BG) underlie motor control, reward processing, and many neurological and psychiatric disorders, yet cell-type-resolved epigenomic and 3D genome maps of the human BG remain limited. Here, we present a multimodal single-cell atlas of DNA methylation (261,331 nuclei) and 3D chromatin conformation (229,286 nuclei) from eight subregions, harmonized under the BG consensus taxonomy and integrated with matched data across multiple regulatory layers. We identify millions of differentially methylated regions across cell types, enriched for distinct transcription factor motifs, and link them to disease-associated heritability. We characterize the POU6F2(+) STR D2 SMYD2-HTR7 spiny projection neuron (SPN) subtype, with concordant signatures across multiple modalities, and reveal region-specific methylation and contact gradients. Integrative gene regulatory networks (GRNs) predict cell-type-resolved enhancer-promoter interactions, nominating candidate regulatory mechanisms for Parkinson's disease (PD) risk variants at SNCA. Finally, multiplexed error-robust fluorescence in situ hybridization (MERFISH) profiling combined with cross-species Patch-seq identifies a neuronal subtype, STR FS PTHLH-PVALB GABA, with electrophysiological differences across the striatal matrix-striosome (MS) boundary.",
+    "date": "2026 Nov 12",
+    "pmid": "43020023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43020023/"
+  },
+  {
     "title_en": "Identification of mitophagy inducers for Alzheimer's disease via high-throughput endogenous ATP5B tagging system.",
     "title_zh": "Identification of mitophagy inducers for Alzheimer's disease via high-throughput endogenous ATP5B tagging system.",
     "journal": "Journal of advanced research",
@@ -20,6 +30,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43034870/"
   },
   {
+    "title_en": "Lactiplantibacillus plantarum alleviates Parkinson's disease progression by reducing enteroendocrine alpha-synuclein aggregation in a rotenone-induced mouse model.",
+    "title_zh": "Lactiplantibacillus plantarum alleviates Parkinson's disease progression by reducing enteroendocrine alpha-synuclein aggregation in a rotenone-induced mouse model.",
+    "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+    "impact_factor": 7.5,
+    "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder driven by alpha-synuclein (alpha-syn) aggregation and accumulation. Recent evidence suggests that gut dysbiosis may trigger alpha-syn accumulation in the enteric nervous system, which spreads to the brain via the vagus nerve. Restoring the gut microbial balance through probiotic intervention offers a promising strategy to mitigate gut-origin pathology in PD. Lactiplantibacillus plantarum PS128 (PS128), a probiotic strain with neuroprotective properties, has shown neurotherapeutic benefits in PD models and patients; however, its mechanisms remain unclear. In a rotenone-induced PD mouse model, we found that PS128 supplementation significantly improved motor deficits and gastrointestinal dysfunction, reversed enteroendocrine cell (EEC) hyperplasia in the proximal colon (PC), and reduced alpha-syn accumulation in both intestinal and brain tissues. Notably, phosphorylated alpha-syn levels were significantly elevated in EECs, the myenteric plexus, and the substantia nigra, and these elevations were reversed by PS128. Furthermore, using real-time calcium imaging in a zebrafish model, we demonstrated that PS128 directly activates EECs. Transcriptomic profiling of the PC revealed calcium signaling and vitamin D metabolism as the major pathways modulated by PS128. Consistent with the transcriptomic findings, biochemical analyses demonstrated that PS128 increased serum calcium and 25-hydroxyvitamin D levels. Moreover, 16S rRNA sequencing and correlation analysis revealed that PS128 modulated gut microbiota composition in PD-like mice, with changes in specific taxa correlating with alpha-syn burden and calcium regulation. Taken together, our findings suggest that PS128 alleviates PD-like pathology through modulation of the gut-brain axis and provide mechanistic insights into the neuroprotective actions of probiotics.",
+    "date": "2026 Nov 12",
+    "pmid": "43019846",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43019846/"
+  },
+  {
     "title_en": "(18)F-FDG PET-revealed cognitive outcomes of subthalamic nucleus deep brain stimulation in Parkinson's disease with cognitive impairment.",
     "title_zh": "(18)F-FDG PET-revealed cognitive outcomes of subthalamic nucleus deep brain stimulation in Parkinson's disease with cognitive impairment.",
     "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
@@ -30,6 +50,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43026042/"
   },
   {
+    "title_en": "Enhancer-based AAV approach for selective AADC delivery reduces motor symptoms and dyskinesia in Parkinson's mouse models.",
+    "title_zh": "Enhancer-based AAV approach for selective AADC delivery reduces motor symptoms and dyskinesia in Parkinson's mouse models.",
+    "journal": "Cell reports",
+    "impact_factor": 6.9,
+    "abstract": "Degeneration of dopamine (DA) neurons and reduced DA levels in the brain is recognized as an underlying cause of Parkinson's Disease (PD). Levodopa (L-DOPA) is the standard treatment, but its effectiveness wanes over time and prolonged use can cause L-DOPA-induced dyskinesia (LID). AAV-mediated aromatic L-amino acid decarboxylase (AADC) expression in the striatum combined with L-DOPA shows promise for symptomatic improvement but requires invasive delivery. Here, we generate enhancer-driven AAVs to drive AADC expression in key cell types and pair them with a blood-brain barrier (BBB)-penetrant capsid. Across two delivery routes and PD mouse models, cell type-specific AADC expression improves survival and ameliorates motor deficits and LID, with similar or greater phenotypic rescue than ubiquitous AADC expression. We further demonstrate the conservation of enhancer-driven AADC specificity in non-human primates (NHP). This viral strategy, combined with L-DOPA, may enable a less invasive and better tolerated approach to alleviate PD motor deficits.",
+    "date": "2026 Nov 12",
+    "pmid": "43020057",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43020057/"
+  },
+  {
     "title_en": "A hypothesis framework linking the menopausal transition, sleep and brain waste clearance: Insights from experimental models.",
     "title_zh": "A hypothesis framework linking the menopausal transition, sleep and brain waste clearance: Insights from experimental models.",
     "journal": "Frontiers in neuroendocrinology",
@@ -38,6 +68,16 @@
     "date": "2026 Nov 14",
     "pmid": "43034023",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43034023/"
+  },
+  {
+    "title_en": "Glia and CED-1/MEGF10 independently drive dopamine neurodegeneration in Parkinson's disease models.",
+    "title_zh": "Glia and CED-1/MEGF10 independently drive dopamine neurodegeneration in Parkinson's disease models.",
+    "journal": "The Journal of cell biology",
+    "impact_factor": 6.4,
+    "abstract": "Parkinson's disease (PD) is marked by progressive dopamine neuron degeneration, but the phagocytic receptors and cells that clear neuronal corpses remain ill-defined. Moreover, while other cell types like glia, epithelia, and muscle are also impacted in PD, their roles in disease progression are unclear. We report that multiple nonneuronal cell types modulate dopamine neurodegeneration in Caenorhabditis elegans. Astrocyte-like CEPsh glia respond to neuronal stress and regulate dopamine biosynthesis enzyme CAT-2/TH and transporter DAT-1/SLC6A3. They are neurotoxic by downregulating neuroprotective dopamine levels. Degenerating dopamine neurons expose phosphatidylserine (PS) via the necrotic phospholipid scramblase ANOH-1/TMEM16F and ABC transporter CED-7/ABCA1. Epithelia and muscle cells then phagocytose dopamine neuron corpses and drive neuron death and clearance via the conserved PS receptor CED-1/Draper/MEGF10. Depleting ced-1 protects against loss of dopamine neurons and associated animal behaviors in a PD model. Evolutionary conservation of the underlying components and their effects across PD models suggests that multi-organ engagement may be a shared feature of dopamine neurodegeneration in PD.",
+    "date": "2027 Jan 4",
+    "pmid": "43018483",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43018483/"
   },
   {
     "title_en": "Oscillatory basal ganglia network to understand aberrant timing behaviors in Parkinson's disease and Schizophrenia.",
