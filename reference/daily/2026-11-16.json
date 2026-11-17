@@ -30,6 +30,26 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43034870/"
   },
   {
+    "title_en": "Computer vision-derived gait-state tracking of acute treatment response in Parkinson's disease: external and prospective validation.",
+    "title_zh": "Computer vision-derived gait-state tracking of acute treatment response in Parkinson's disease: external and prospective validation.",
+    "journal": "NPJ Parkinson's disease",
+    "impact_factor": 8.2,
+    "abstract": "Continuous, treatment-responsive measurement of motor state is an unmet need in Parkinson's disease and a broad challenge for digital biomarkers: clinical gait scales are coarse and ordinal, and most digital measures are never validated beyond their derivation setting. We present a digital biomarker derived from full-mesh 3D human-pose reconstruction in standard monocular video, built from high-contrast within-patient treatment transitions and applied to out-of-sample patients. In a retrospective cohort (53 patients) it discriminated treatment states (cross-validated AUROC 0.88) and defined a continuous motor-state axis. Across six independent cohorts (266 subjects, 3,591 walks, eight sites, three continents) it showed consistent medication effects in the two medication-labelled cohorts and tracked clinical gait impairment in the four cohorts carrying clinical gait ratings; in a prospective cohort (21 patients) it preserved ordered transitions for medication and deep brain stimulation. On identical paired observations it was more responsive than the ordinal MDS-UPDRS Part III item 3.10 (standardized response mean 1.29 versus 0.83 internally, 0.92 versus 0.54 externally); its finer resolution also registered directional within-patient improvement more often, an advantage of measurement resolution that reaches parity once change is required to exceed the minimal detectable change, supporting a scalable, generalizable measurement tool. This graphic explains a computer-vision method for tracking acute treatment response in Parkinson's disease using standard monocular video without specialized hardware. It shows three steps: first, a single camera records the same patient before and after therapy; second, a markerless full-mesh 3D pose is reconstructed frame-by-frame; third, a gait-state biomarker is derived, with Levodopa and deep brain stimulation moving patients up the biomarker axis from negative to positive values. Validation data indicate the method was tested across 3,591 walks from 266 subjects at 8 sites on 3 continents. The biomarker correlates negatively with clinical gait impairment scores, showing that higher clinical impairment corresponds to lower biomarker scores. The biomarker detects changes more often than clinical scores, with 100 percent internal and 84 percent external detection rates of within-patient improvement compared to 68 and 37 percent for clinical gait scores, respectively.",
+    "date": "2026 Nov 11",
+    "pmid": "43015306",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43015306/"
+  },
+  {
+    "title_en": "Synergistic interplay between triazine and curcumin or resveratrol in mitigating rotenone-induced toxicity in Drosophila model.",
+    "title_zh": "Synergistic interplay between triazine and curcumin or resveratrol in mitigating rotenone-induced toxicity in Drosophila model.",
+    "journal": "NPJ Parkinson's disease",
+    "impact_factor": 8.2,
+    "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by dopaminergic neuronal loss, oxidative stress, and debilitating motor dysfunction. Targeting the Wnt signaling pathway provides a powerful disease-modifying strategy. Building on recent evidence that triazine derivatives modulate Wnt signaling, we used a Drosophila model and in silico molecular docking to validate the specific interactions driving this pathway modulation, followed by qPCR of key Wnt signaling-related genes: armadillo, wingless, and frizzled 3. The neuroprotective efficacy of the triazine derivative, alone or in combination with curcumin or resveratrol, was subsequently evaluated using behavioral, neurochemical, biochemical, apoptotic, immunohistochemical, and ultrastructural assessments. Treatment with the triazine derivative produced marked neuroprotective effects, which were further enhanced when combined with curcumin or resveratrol. This treatment significantly restored dopamine levels and locomotor performance, enhanced superoxide dismutase and catalase activities, and reduced lipid peroxidation compared with untreated rotenone-exposed flies. Moreover, immunohistochemical analysis indicated attenuation of apoptotic signaling, while transmission electron microscopy revealed substantial preservation of neural ultrastructure. Collectively, these findings demonstrate the neuroprotective potential of the triazine derivative and suggest that its combination with curcumin and resveratrol may provide an enhanced strategy for counteracting oxidative stress, neural apoptosis, and motor dysfunction associated with PD. The findings further support Wnt signaling modulation as a promising mechanistic target and provide a rationale for further investigations of triazine-based combination strategies as potential disease-modifying approaches for PD.",
+    "date": "2026 Nov 11",
+    "pmid": "43015289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43015289/"
+  },
+  {
     "title_en": "Lactiplantibacillus plantarum alleviates Parkinson's disease progression by reducing enteroendocrine alpha-synuclein aggregation in a rotenone-induced mouse model.",
     "title_zh": "Lactiplantibacillus plantarum alleviates Parkinson's disease progression by reducing enteroendocrine alpha-synuclein aggregation in a rotenone-induced mouse model.",
     "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
@@ -108,5 +128,25 @@
     "date": "2026 Nov 12",
     "pmid": "43023371",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43023371/"
+  },
+  {
+    "title_en": "Reply to correspondence: Gastrointestinal determinants of levodopa response in Parkinson's disease: An integrated perspective.",
+    "title_zh": "Reply to correspondence: Gastrointestinal determinants of levodopa response in Parkinson's disease: An integrated perspective.",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "levodopa pharmacokinetic variability in Parkinson's disease, and we agree that gastrointestinal determinants of treatment response extend beyond gastric emptying. However, our review was deliberately focused on gastroparesis, while explicitly acknowledging that levodopa is absorbed in the duodenum and proximal jejunum and that gastrointestinal dysfunction in Parkinson's disease may involve more generalized transit abnormalities, small intestinal bacterial overgrowth, and gut microbiota-related mechanisms. Importantly, prolonged small bowel transit alone does not establish the direction or magnitude of its effect on levodopa bioavailability, nor does current evidence demonstrate that intestinal dysmotility is a more direct or predominant determinant than delayed gastric emptying. Rather than opposing gastric and intestinal mechanisms, we propose that gastric emptying, small bowel motility, and other pharmacokinetic, pharmacodynamic, and disease-related factors should be viewed as sequential, interdependent, and patient-specific determinants of levodopa response. Integrated studies combining gastrointestinal transit assessment, levodopa pharmacokinetics, and motor outcomes are therefore warranted.",
+    "date": "2026 Nov 12",
+    "pmid": "43018032",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43018032/"
+  },
+  {
+    "title_en": "Plasma LBP and sCD14 levels in Parkinson's disease with Asian LRRK2 risk variants: Associations with systemic inflammation and clinical severity.",
+    "title_zh": "Plasma LBP and sCD14 levels in Parkinson's disease with Asian LRRK2 risk variants: Associations with systemic inflammation and clinical severity.",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "LRRK2 is implicated in the Parkinson's disease (PD) microbiome-gut-brain axis. We compared plasma lipopolysaccharide-binding protein (LBP) and soluble CD14 (sCD14), markers of gut permeability and endotoxin exposure, in PD patients with/without LRRK2 p.G2385R and/or p.R1628P and controls, and examined their associations with systemic inflammation and clinical severity. Neither marker differed between groups. Among PD patients, LBP correlated with higher IL-6, TNF-alpha, and worse motor function, while sCD14 correlated with higher IL-6, CCL5, and worse constipation, with no LRRK2 risk variant-specific associations. Further prospective longitudinal studies are warranted to determine the clinical significance of these associations.",
+    "date": "2026 Nov 12",
+    "pmid": "43017913",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43017913/"
   }
 ]
