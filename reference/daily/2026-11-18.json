@@ -20,6 +20,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43037965/"
   },
   {
+    "title_en": "Identification of mitophagy inducers for Alzheimer's disease via high-throughput endogenous ATP5B tagging system.",
+    "title_zh": "Identification of mitophagy inducers for Alzheimer's disease via high-throughput endogenous ATP5B tagging system.",
+    "journal": "Journal of advanced research",
+    "impact_factor": 13.0,
+    "abstract": "INTRODUCTION: Mitophagy, the selective clearance of defective mitochondria via the autophagy-lysosome pathway, is essential for maintaining mitochondrial health and cellular homeostasis. Dysregulation of mitophagy is strongly implicated in aging-related pathologies, including neurodegenerative diseases (Alzheimer's, Parkinson's), cancer, and metabolic disorders, highlighting the significance of elucidating its regulatory mechanisms. While existing methods using exogenous reporters enable genome-wide and high-throughput screening for mitophagy regulators, they constrain discoveries to specific pathways and introduce artifacts through ectopic expression. OBJECTIVES: To overcome these limitations, we developed an effective and rapid platform for identifying mitophagy modulators by targeting endogenous proteins. METHODS: Using CRISPR-Cas9 technology, we engineered HeLa cells expressing small molecular tags (GFP or NanoLuc) fused to the C-terminal of ATP5B, a mitochondrial inner membrane protein. Genome-wide screening for mitophagy regulatory genes were performed using a genome-wide CRISPR library coupled with flow cytometry. Additionally, an FDA-approved kinase inhibitor library was used to screen for mitophagy inducers. To evaluate the efficacy of a screened drug in Alzheimer's disease, cognitive behavior, pathological features and mitophagy events in 3 x Tg-AD mice with or without treatment were examined using the Morris water maze assay, enzyme-linked immunosorbent assay (ELISA) and transmission electron microscopy (TEM). RESULTS: These ATP5B-tagging cells provided a robust readout of mitophagy and enabled high-throughput genetic or pharmacological screening. With this platform, we identified several promising genes that regulate mitophagy and are significantly associated with Alzheimer's disease. Moreover, the FDA-approved drug Flupentixol emerged as a novel mitophagy inducer that acts by promoting adenosine monophosphate-activated protein kinase (AMPK) localization to mitochondria and exhibited strong therapeutic potential in a model of Alzheimer's disease. CONCLUSION: This study establishes a novel system for identifying mitophagy modulators, with the potential to accelerate the discovery of therapeutic strategies for Alzheimer's disease.",
+    "date": "2026 Nov 14",
+    "pmid": "43033909",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43033909/"
+  },
+  {
     "title_en": "Engineered mitochondria enable brain-targeted delivery and therapeutic effect in Parkinson's disease.",
     "title_zh": "Engineered mitochondria enable brain-targeted delivery and therapeutic effect in Parkinson's disease.",
     "journal": "Biomaterials",
@@ -38,6 +48,16 @@
     "date": "2026 Nov 17",
     "pmid": "43043870",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43043870/"
+  },
+  {
+    "title_en": "Brain-penetrating and lesion-triggered hydrogen sulfide nanocarrier for multiple pathogenic interventions in Parkinson's disease therapy.",
+    "title_zh": "Brain-penetrating and lesion-triggered hydrogen sulfide nanocarrier for multiple pathogenic interventions in Parkinson's disease therapy.",
+    "journal": "Materials today. Bio",
+    "impact_factor": 10.2,
+    "abstract": "The defective hydrogen sulfide (H(2)S) metabolism in brain has emerged as a crucial pathogenic event and therapeutic target in Parkinson's disease (PD). However, current H(2)S delivery approaches for PD remain predominantly limited by the blood-brain barrier (BBB) and on-demand supply. This work aimed to upgrade the delivery of H(2)S to across BBB, thereby adequately harnessing its neuroprotective effect in PD brain. We developed a brain-penetrating, ROS-responsive H(2)S nanocarrier (RVG29/TK@Lip/GYY) for targeted H(2)S delivery in the PD brain. In this system, the H(2)S donor GYY4137 was encapsulated within the liposomal core, and a ROS-responsive thioketal (TK) linker was incorporated into the lipid bilayer to enable on-demand H(2)S release in the oxidative PD microenvironment. The liposomal surface was modified with the brain-homing peptide RVG29 to facilitate BBB crossing and neuronal targeting. This formulation achieved a good BBB penetration rate of 22.12%. In addition, pathological evaluation demonstrated that the controlled H(2)S release by RVG29/TK@Lip/GYY exerted multiple PD pathogenic interventions, including scavenging excessive ROS, alleviating nitrative stress, decreasing neuronal apoptosis, suppressing glial cell activation, and promoting nerve regeneration. Importantly, RVG29/TK@Lip/GYY treatment significantly attenuated the motor deficits of PD model mice. Collectively, this study not only provides a promising H(2)S nanocarrier for PD multiple pathological therapy, but also contributes to the development of H(2)S delivery in other neurodegenerative diseases treatment.",
+    "date": "2026 Dec",
+    "pmid": "43034870",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43034870/"
   },
   {
     "title_en": "The Burden of Neurologic Disorders in Canada, 1990-2023: A Systematic Analysis in the Global Burden of Disease Study 2023.",
@@ -90,6 +110,46 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43039671/"
   },
   {
+    "title_en": "Cortical Macro- and Microstructural Alterations in Multiple System Atrophy and Their Clinical Correlates.",
+    "title_zh": "Cortical Macro- and Microstructural Alterations in Multiple System Atrophy and Their Clinical Correlates.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Multiple system atrophy (MSA) is primarily characterized by subcortical neurodegeneration. However, neuropathological evidence indicates that cortical neurodegeneration is also part of the disease. Conventional neuroimaging measures, such as cortical thickness (CTh), have been used to assess cortical macrostructural alterations, but findings remain limited and inconclusive. In this context, cortical mean diffusivity (cMD) has emerged as a promising marker of microstructural integrity, capturing alterations beyond macrostructural changes in other neurodegenerative disorders. However, its role in MSA remains largely unexplored. OBJECTIVES: The objective of the study was to characterize cortical macro- and microstructural alterations in MSA and assess associations with clinical severity and cognitive performance. METHODS: T1-weighted and diffusion magnetic resonance imaging (MRI), clinical, and neuropsychological assessments were obtained in 29 patients with MSA and 35 age- and sex-matched controls (HCs). Cortical macro- and microstructural alterations were evaluated using CTh and cMD, respectively. Group comparisons and correlations between MRI-derived cortical measures and clinical, cognitive, and neurodegeneration biomarkers were conducted (P < 0.05, false discovery rate [FDR]-corrected). RESULTS: Patients with MSA exhibited widespread increases in cMD, predominantly affecting the frontal and temporal cortices. This pattern partially overlapped with cortical thinning, although cMD alterations extended to rostral-lateral, rostral-medial, and inferior-medial regions. In MSA, increased cMD was associated with global cognitive impairment, whereas cortical thinning correlated with disease severity. CONCLUSIONS: MSA involves concurrent macro- and microstructural cortical alterations, with microstructural changes potentially preceding overt atrophy and indicating early pathology. Distinct cMD and CTh patterns suggest partially independent processes, whereas differential clinical associations highlight their complementarity. Together, these markers improve the characterization of cortical degeneration and disease heterogeneity. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 15",
+    "pmid": "43036148",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43036148/"
+  },
+  {
+    "title_en": "Removing a Risk-Factor Label Is Not an Intervention That Prevents Parkinson's Disease.",
+    "title_zh": "Removing a Risk-Factor Label Is Not an Intervention That Prevents Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 15",
+    "pmid": "43036118",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43036118/"
+  },
+  {
+    "title_en": "A hypothesis framework linking the menopausal transition, sleep and brain waste clearance: Insights from experimental models.",
+    "title_zh": "A hypothesis framework linking the menopausal transition, sleep and brain waste clearance: Insights from experimental models.",
+    "journal": "Frontiers in neuroendocrinology",
+    "impact_factor": 6.7,
+    "abstract": "The menopausal transition is increasingly recognized as a neuroendocrine transition with implications for brain health, sleep, cognition and vulnerability to neurodegenerative disease. Fluctuating and declining ovarian hormones coincide with sleep disruption, vasomotor symptoms, cognitive complaints, neuroinflammation and altered blood-brain barrier integrity. Current preclinical models each capture selected components of the menopause transition and provide essential mechanistic insights into the effect of ovarian hormone loss on the brain. Across these models, endocrine change is associated with impairments in hippocampal and prefrontal-dependent cognition, altered sleep-wake regulation, vascular dysfunction, glial activation, disrupted synaptic and mitochondrial homeostasis and exacerbation of Alzheimer's and Parkinson's disease-like pathology. An emerging but understudied mechanism linking menopause, sleep and neurodegeneration is the glymphatic system, a sleep-dependent brain waste clearance pathway. This review synthesises current evidence to highlight how menopause-related sleep disruption, vascular dysfunction, neuroinflammation and potential alterations in brain-waste clearance may converge to shape cognitive ageing and neurodegenerative disease risk.",
+    "date": "2026 Nov 14",
+    "pmid": "43034023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43034023/"
+  },
+  {
+    "title_en": "Molecular Mechanisms of Nanoparticle-Mediated Targeted Drug Delivery in Neurodegenerative Diseases.",
+    "title_zh": "Molecular Mechanisms of Nanoparticle-Mediated Targeted Drug Delivery in Neurodegenerative Diseases.",
+    "journal": "International journal of nanomedicine",
+    "impact_factor": 6.5,
+    "abstract": "With global population aging, the incidence of neurodegenerative diseases continues to rise, and the blood-brain barrier (BBB) excludes approximately 98% of small-molecule drugs and nearly all large-molecule biologics from the central nervous system (CNS), so conventional small-molecule pharmacotherapy is largely limited to symptom modulation. Nanodrug delivery systems, including ligand-engineered polymeric, lipid, and inorganic nanoparticles as well as naturally secreted extracellular vesicles, have been proposed as a way to overcome the BBB and modulate disease pathways, and most of the supporting evidence currently derives from rodent models. This review synthesizes the molecular mechanisms by which these systems cross or bypass the BBB, summarizes representative disease-specific interventions in Alzheimer's, Parkinson's, Huntington's, amyotrophic lateral sclerosis, and multiple sclerosis, and critically discusses translational bottlenecks, with the explicit aim of distinguishing established mechanisms from preclinical observations and clarifying the path to clinical investigation. We deliberately limited in scope to systems for which mechanistic and delivery data are available, and the rapid pace of the field means that conclusions about clinical efficacy cannot be drawn from the present preclinical literature. Nevertheless, it still provides valuable insights for research in this field.",
+    "date": "2026",
+    "pmid": "43036675",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43036675/"
+  },
+  {
     "title_en": "Therapeutic potential and molecular pathways of anthocyanins in cognitive decline: an integrated meta-analysis and network pharmacology study.",
     "title_zh": "Therapeutic potential and molecular pathways of anthocyanins in cognitive decline: an integrated meta-analysis and network pharmacology study.",
     "journal": "Food & function",
@@ -98,5 +158,15 @@
     "date": "2026 Nov 16",
     "pmid": "43038043",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43038043/"
+  },
+  {
+    "title_en": "Linagliptin as a Multi-Target Neuroprotective Agent in Cognitive Disorders: Molecular Mechanisms and Translational Challenges-A Narrative Review.",
+    "title_zh": "Linagliptin as a Multi-Target Neuroprotective Agent in Cognitive Disorders: Molecular Mechanisms and Translational Challenges-A Narrative Review.",
+    "journal": "Drug design, development and therapy",
+    "impact_factor": 5.1,
+    "abstract": "Cognitive disorders, which are characterized by progressive impairment of memory, language, and other cognitive functions, are a growing global health challenge. Currently, there are limited therapeutic options available to prevent or reverse the progression of these disorders. Linagliptin, an approved treatment for type 2 diabetes, has recently emerged as a neuroprotective agent, offering benefits beyond its glucose-lowering effects. Preclinical studies have demonstrated that linagliptin improves cognitive performance and protects neuronal integrity in various experimental models, including Alzheimer's disease (AD), Parkinson's disease (PD), cerebral ischemia, diabetic cognitive dysfunction, demyelination, and toxicant-induced cognitive impairment. The neuroprotective actions of linagliptin are mediated through multiple mechanisms, including the attenuation of endoplasmic reticulum (ER) stress, mitochondrial dysfunction, neuroinflammation, and oxidative stress, as well as the inhibition of apoptotic pathways, preservation of blood-brain barrier (BBB) integrity, and enhancement of neurovascular function. This multi-target profile highlights the potential of linagliptin as a promising therapeutic candidate for cognitive disorders. Despite encouraging preclinical findings, the CARMELINA and CAROLINA-COGNITION trials found no significant cognitive benefit of linagliptin, highlighting the gap between preclinical evidence and demonstrated clinical efficacy. This narrative review summarizes the molecular mechanisms and preclinical and clinical evidence regarding the effects of linagliptin in cognitive disorders, with particular emphasis on its potential neuroprotective mechanisms and translational challenges.",
+    "date": "2026",
+    "pmid": "43036638",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43036638/"
   }
 ]

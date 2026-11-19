@@ -1,0 +1,12 @@
+[
+  {
+    "title_en": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "title_zh": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "impact_factor": 9.1,
+    "abstract": "Rubicon is a negative regulator of autophagy and the endolysosomal network (ELN) and an antagonist of the class III phosphatidylinositol 3-kinase complex II (PI3KC3-C2). Inhibition of Rubicon is considered a potential means to therapeutically upregulate autophagy and the ELN to treat Parkinson's disease and other conditions characterized by autophagic and ELN dysfunction. Rubicon is specific for the UV radiation resistance-associated gene protein (UVRAG)-containing PI3KC3-C2 over the purely autophagic ATG14-containing PI3KC3-C1 complex. Here, we determined the high-resolution cryoelectron microscopy structure of PI3KC3-C2 in complex with the PI3KC3-binding domain of Rubicon and compared it to cryo-EM structures of unbound PI3KC3-C2 and PI3KC3-C1. Rubicon binds directly to PI3KC3-C2 only via the BARA domain of the BECN1 subunit, which is common to both C1 and C2. The selectivity of Rubicon for the PI3KC3-C2 complex over the PI3KC3-C1 complex is attributed to a conformation of the BECN1(BARA) domain induced by UVRAG, rather than to direct contact with UVRAG or direct antagonism by the ATG14 subunit of PI3KC3-C1. Targeted disruption of the Rubicon:PI3K3-C2 structural interface by site-directed mutations enhances mitophagic activity in human epithelial cells to levels comparable to those observed in Rubicon knockout cells. Similarly, disruption of the interaction in Rubicon-overexpressing hippocampal neurons restored lysosomal flux to wild-type levels. These data show that suppressing the function of PI3K3-C2 can fully account for the negative regulatory effects of Rubicon in the autophagy and ELN pathways.",
+    "date": "2026 Nov 24",
+    "pmid": "43050326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050326/"
+  }
+]
