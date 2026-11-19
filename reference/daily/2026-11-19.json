@@ -8,5 +8,15 @@
     "date": "2026 Nov 24",
     "pmid": "43050326",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43050326/"
+  },
+  {
+    "title_en": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
+    "title_zh": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
+    "journal": "GeroScience",
+    "impact_factor": 5.4,
+    "abstract": "Dual-task postural deterioration often reveals latent balance vulnerability in Parkinson's disease (PD), even when single-task standing appears preserved. We examined whether beta-band cortical network solution-space organization during single-task standing predicts subsequent dual-task postural deterioration in PD. Forty-eight participants, including 16 healthy controls, 16 individuals with early-stage PD, and 16 individuals with mid-stage PD, completed single-task quiet standing and dual-task standing conditions while electroencephalography and center-of-pressure signals were recorded. Beta-band functional connectivity was estimated using the phase lag index, and minimum spanning tree (MST) analysis was extended using an iterative second-best MST framework to characterize alternative backbone configurations based on cumulative MST cost divergence from the optimal MST (DeltaC(total)(k)) and algebraic connectivity (lambda(2)(k)). Dual-task-induced increases in postural sway became greater with advancing PD stage (p = 0.008), whereas conventional MST metrics showed no significant disease-stage trends. In contrast, dual-task standing induced stage-dependent solution-space alterations, with early-stage PD showing reduced DeltaC(total)(k) and increased lambda(2)(k), suggesting a more constrained alternative backbone configuration. Moreover, across participants, greater DeltaC(total)(k) measured during single-task standing independently predicted larger dual-task-related increases in postural sway (DeltaR(2) = 0.048, p = 0.048) and greater reductions in postural complexity (DeltaR(2) = 0.115, p = 0.005), beyond baseline postural performance and disease group. These findings suggest that iterative second-best MST analysis may sensitively detect stage-dependent alterations in cortical network solution-space organization and provide a systems-level marker of dual-task postural vulnerability in PD.",
+    "date": "2026 Nov 18",
+    "pmid": "43050017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050017/"
   }
 ]
