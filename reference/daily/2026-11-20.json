@@ -1,0 +1,62 @@
+[
+  {
+    "title_en": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "title_zh": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "journal": "The Lancet. Neurology",
+    "impact_factor": 45.5,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43051179",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051179/"
+  },
+  {
+    "title_en": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "title_zh": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "journal": "The Lancet. Neurology",
+    "impact_factor": 45.5,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43051177",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051177/"
+  },
+  {
+    "title_en": "Amphiphilic red fluorescent emissive carbon dots crossing the blood-brain barrier for imaging phase separation of alpha-synuclein.",
+    "title_zh": "Amphiphilic red fluorescent emissive carbon dots crossing the blood-brain barrier for imaging phase separation of alpha-synuclein.",
+    "journal": "Biosensors & bioelectronics",
+    "impact_factor": 10.5,
+    "abstract": "Parkinson's disease (PD) is characterized by pathological alpha-synuclein (alpha-syn) aggregation arising from dysregulated phase separation, yielding alpha-syn condensates via liquid-liquid phase separation (LLPS) and alpha-syn fibrils (alpha-syn-F) via liquid-solid phase separation (LSPS). It is meaningful to visualize the phase separation of alpha-syn for in-depth understanding of PD pathology. Herein, an amphiphilic Congo red-derived carbon dot, named as RP-2, was rationally designed. The RP-2 showed turn-on red fluorescence towards alpha-syn-F rather than monomer, and was utilized as the probe to detect alpha-syn-F in complex matrices. Besides, the RP-2 could label alpha-syn condensates without affecting the dynamic characteristics of LLPS, and stain alpha-syn-F in living cells. Using RP-2 as the staining dye, alpha-syn condensates were demonstrated to recruit beta-synuclein, illustrating that beta-synuclein could regulate the alpha-syn aggregation. Particularly, due to introduction of D-phenylalanine as the carbon source, the RP-2 exhibited enhanced blood-brain barrier (BBB) penetration with the aid of large neutral amino acid transporter 1. Thus, the RP-2 successfully imaged cerebral alpha-syn-F of A53T mice, and distinguished them from normal ones. The present study offered a feasible method to construct amphiphilic CDs with BBB penetration for visualizing the phase separation of alpha-syn.",
+    "date": "2026 Nov 15",
+    "pmid": "43051011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051011/"
+  },
+  {
+    "title_en": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "title_zh": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "impact_factor": 9.1,
+    "abstract": "Rubicon is a negative regulator of autophagy and the endolysosomal network (ELN) and an antagonist of the class III phosphatidylinositol 3-kinase complex II (PI3KC3-C2). Inhibition of Rubicon is considered a potential means to therapeutically upregulate autophagy and the ELN to treat Parkinson's disease and other conditions characterized by autophagic and ELN dysfunction. Rubicon is specific for the UV radiation resistance-associated gene protein (UVRAG)-containing PI3KC3-C2 over the purely autophagic ATG14-containing PI3KC3-C1 complex. Here, we determined the high-resolution cryoelectron microscopy structure of PI3KC3-C2 in complex with the PI3KC3-binding domain of Rubicon and compared it to cryo-EM structures of unbound PI3KC3-C2 and PI3KC3-C1. Rubicon binds directly to PI3KC3-C2 only via the BARA domain of the BECN1 subunit, which is common to both C1 and C2. The selectivity of Rubicon for the PI3KC3-C2 complex over the PI3KC3-C1 complex is attributed to a conformation of the BECN1(BARA) domain induced by UVRAG, rather than to direct contact with UVRAG or direct antagonism by the ATG14 subunit of PI3KC3-C1. Targeted disruption of the Rubicon:PI3K3-C2 structural interface by site-directed mutations enhances mitophagic activity in human epithelial cells to levels comparable to those observed in Rubicon knockout cells. Similarly, disruption of the interaction in Rubicon-overexpressing hippocampal neurons restored lysosomal flux to wild-type levels. These data show that suppressing the function of PI3K3-C2 can fully account for the negative regulatory effects of Rubicon in the autophagy and ELN pathways.",
+    "date": "2026 Nov 24",
+    "pmid": "43050326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050326/"
+  },
+  {
+    "title_en": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "title_zh": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "journal": "ACS applied materials & interfaces",
+    "impact_factor": 8.2,
+    "abstract": "Serotonin (5-hydroxytryptamine, 5HT) is an important neurotransmitter involved in the regulation of mood, appetite, and sleep, and its dysregulation has been associated with disorders such as depression and Parkinson's disease. Selective molecular tools that can distinguish 5HT from other neurochemicals are essential for advancing both neurochemistry and disease-related research. However, conventional analytical methods are labor-intensive and sometimes suffer from poor discrimination among closely related neurotransmitters. In this study, we developed a near-infrared fluorescent 5HT nanosensor based on single-stranded DNA (ssDNA)-wrapped single-walled carbon nanotubes (SWCNTs) using a performance-based systematic evolution of ligands by exponential enrichment (pSELEC) strategy. Unlike conventional affinity-focused selection, this approach prioritized fluorescence modulation as the screening output and combined high-throughput microarray printing with automated fluorescence imaging to evaluate more than 108 ssDNA-SWCNT configurations. After characterizing the enriched DNA candidates, Seq6 was selected as a lead scaffold and underwent post-selection engineering, including covalent modification with a quencher dye and co-wrapping with spacer ssDNA. A methylene blue-conjugated Seq6 produced a \"turn-off\" fluorescence response to 5HT together with an opposite-direction response to dopamine (DA), providing improved discrimination between the two analytes. These findings demonstrate that pSELEC is a useful strategy for developing sensitive and selective near-infrared nanosensors for real-time neurotransmitter sensing.",
+    "date": "2026 Nov 19",
+    "pmid": "43056547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43056547/"
+  },
+  {
+    "title_en": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
+    "title_zh": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
+    "journal": "GeroScience",
+    "impact_factor": 5.4,
+    "abstract": "Dual-task postural deterioration often reveals latent balance vulnerability in Parkinson's disease (PD), even when single-task standing appears preserved. We examined whether beta-band cortical network solution-space organization during single-task standing predicts subsequent dual-task postural deterioration in PD. Forty-eight participants, including 16 healthy controls, 16 individuals with early-stage PD, and 16 individuals with mid-stage PD, completed single-task quiet standing and dual-task standing conditions while electroencephalography and center-of-pressure signals were recorded. Beta-band functional connectivity was estimated using the phase lag index, and minimum spanning tree (MST) analysis was extended using an iterative second-best MST framework to characterize alternative backbone configurations based on cumulative MST cost divergence from the optimal MST (DeltaC(total)(k)) and algebraic connectivity (lambda(2)(k)). Dual-task-induced increases in postural sway became greater with advancing PD stage (p = 0.008), whereas conventional MST metrics showed no significant disease-stage trends. In contrast, dual-task standing induced stage-dependent solution-space alterations, with early-stage PD showing reduced DeltaC(total)(k) and increased lambda(2)(k), suggesting a more constrained alternative backbone configuration. Moreover, across participants, greater DeltaC(total)(k) measured during single-task standing independently predicted larger dual-task-related increases in postural sway (DeltaR(2) = 0.048, p = 0.048) and greater reductions in postural complexity (DeltaR(2) = 0.115, p = 0.005), beyond baseline postural performance and disease group. These findings suggest that iterative second-best MST analysis may sensitively detect stage-dependent alterations in cortical network solution-space organization and provide a systems-level marker of dual-task postural vulnerability in PD.",
+    "date": "2026 Nov 18",
+    "pmid": "43050017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050017/"
+  }
+]
