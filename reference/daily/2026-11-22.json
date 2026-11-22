@@ -1,5 +1,25 @@
 [
   {
+    "title_en": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "title_zh": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "journal": "The Lancet. Neurology",
+    "impact_factor": 45.5,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43051179",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051179/"
+  },
+  {
+    "title_en": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "title_zh": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "journal": "The Lancet. Neurology",
+    "impact_factor": 45.5,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43051177",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051177/"
+  },
+  {
     "title_en": "ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy.",
     "title_zh": "ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy.",
     "journal": "Nature communications",
@@ -18,6 +38,26 @@
     "date": "2026 Nov 19",
     "pmid": "43057593",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43057593/"
+  },
+  {
+    "title_en": "Amphiphilic red fluorescent emissive carbon dots crossing the blood-brain barrier for imaging phase separation of alpha-synuclein.",
+    "title_zh": "Amphiphilic red fluorescent emissive carbon dots crossing the blood-brain barrier for imaging phase separation of alpha-synuclein.",
+    "journal": "Biosensors & bioelectronics",
+    "impact_factor": 10.5,
+    "abstract": "Parkinson's disease (PD) is characterized by pathological alpha-synuclein (alpha-syn) aggregation arising from dysregulated phase separation, yielding alpha-syn condensates via liquid-liquid phase separation (LLPS) and alpha-syn fibrils (alpha-syn-F) via liquid-solid phase separation (LSPS). It is meaningful to visualize the phase separation of alpha-syn for in-depth understanding of PD pathology. Herein, an amphiphilic Congo red-derived carbon dot, named as RP-2, was rationally designed. The RP-2 showed turn-on red fluorescence towards alpha-syn-F rather than monomer, and was utilized as the probe to detect alpha-syn-F in complex matrices. Besides, the RP-2 could label alpha-syn condensates without affecting the dynamic characteristics of LLPS, and stain alpha-syn-F in living cells. Using RP-2 as the staining dye, alpha-syn condensates were demonstrated to recruit beta-synuclein, illustrating that beta-synuclein could regulate the alpha-syn aggregation. Particularly, due to introduction of D-phenylalanine as the carbon source, the RP-2 exhibited enhanced blood-brain barrier (BBB) penetration with the aid of large neutral amino acid transporter 1. Thus, the RP-2 successfully imaged cerebral alpha-syn-F of A53T mice, and distinguished them from normal ones. The present study offered a feasible method to construct amphiphilic CDs with BBB penetration for visualizing the phase separation of alpha-syn.",
+    "date": "2026 Nov 15",
+    "pmid": "43051011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051011/"
+  },
+  {
+    "title_en": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "title_zh": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "impact_factor": 9.1,
+    "abstract": "Rubicon is a negative regulator of autophagy and the endolysosomal network (ELN) and an antagonist of the class III phosphatidylinositol 3-kinase complex II (PI3KC3-C2). Inhibition of Rubicon is considered a potential means to therapeutically upregulate autophagy and the ELN to treat Parkinson's disease and other conditions characterized by autophagic and ELN dysfunction. Rubicon is specific for the UV radiation resistance-associated gene protein (UVRAG)-containing PI3KC3-C2 over the purely autophagic ATG14-containing PI3KC3-C1 complex. Here, we determined the high-resolution cryoelectron microscopy structure of PI3KC3-C2 in complex with the PI3KC3-binding domain of Rubicon and compared it to cryo-EM structures of unbound PI3KC3-C2 and PI3KC3-C1. Rubicon binds directly to PI3KC3-C2 only via the BARA domain of the BECN1 subunit, which is common to both C1 and C2. The selectivity of Rubicon for the PI3KC3-C2 complex over the PI3KC3-C1 complex is attributed to a conformation of the BECN1(BARA) domain induced by UVRAG, rather than to direct contact with UVRAG or direct antagonism by the ATG14 subunit of PI3KC3-C1. Targeted disruption of the Rubicon:PI3K3-C2 structural interface by site-directed mutations enhances mitophagic activity in human epithelial cells to levels comparable to those observed in Rubicon knockout cells. Similarly, disruption of the interaction in Rubicon-overexpressing hippocampal neurons restored lysosomal flux to wild-type levels. These data show that suppressing the function of PI3K3-C2 can fully account for the negative regulatory effects of Rubicon in the autophagy and ELN pathways.",
+    "date": "2026 Nov 24",
+    "pmid": "43050326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050326/"
   },
   {
     "title_en": "Ins and Outs of Lysosomal Ca(2+): Recent Advances.",
@@ -48,6 +88,16 @@
     "date": "2026 Nov 20",
     "pmid": "43064787",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43064787/"
+  },
+  {
+    "title_en": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "title_zh": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "journal": "ACS applied materials & interfaces",
+    "impact_factor": 8.2,
+    "abstract": "Serotonin (5-hydroxytryptamine, 5HT) is an important neurotransmitter involved in the regulation of mood, appetite, and sleep, and its dysregulation has been associated with disorders such as depression and Parkinson's disease. Selective molecular tools that can distinguish 5HT from other neurochemicals are essential for advancing both neurochemistry and disease-related research. However, conventional analytical methods are labor-intensive and sometimes suffer from poor discrimination among closely related neurotransmitters. In this study, we developed a near-infrared fluorescent 5HT nanosensor based on single-stranded DNA (ssDNA)-wrapped single-walled carbon nanotubes (SWCNTs) using a performance-based systematic evolution of ligands by exponential enrichment (pSELEC) strategy. Unlike conventional affinity-focused selection, this approach prioritized fluorescence modulation as the screening output and combined high-throughput microarray printing with automated fluorescence imaging to evaluate more than 108 ssDNA-SWCNT configurations. After characterizing the enriched DNA candidates, Seq6 was selected as a lead scaffold and underwent post-selection engineering, including covalent modification with a quencher dye and co-wrapping with spacer ssDNA. A methylene blue-conjugated Seq6 produced a \"turn-off\" fluorescence response to 5HT together with an opposite-direction response to dopamine (DA), providing improved discrimination between the two analytes. These findings demonstrate that pSELEC is a useful strategy for developing sensitive and selective near-infrared nanosensors for real-time neurotransmitter sensing.",
+    "date": "2026 Nov 19",
+    "pmid": "43056547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43056547/"
   },
   {
     "title_en": "LRRK2 in Focus: A Global Browser Linking Genetic Diversity to Functional Effects.",
@@ -98,5 +148,65 @@
     "date": "2026 Nov 20",
     "pmid": "43063532",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063532/"
+  },
+  {
+    "title_en": "Extracellular vesicle-mediated neuroimmune remodeling across synucleinopathies: Therapeutic implications of cell-type specificity and central-peripheral crosstalk.",
+    "title_zh": "Extracellular vesicle-mediated neuroimmune remodeling across synucleinopathies: Therapeutic implications of cell-type specificity and central-peripheral crosstalk.",
+    "journal": "Neural regeneration research",
+    "impact_factor": 6.7,
+    "abstract": "Synucleinopathies, including Parkinson's disease, dementia with Lewy bodies, and multiple system atrophy, are characterized by convergent alpha-synuclein misfolding, impaired proteostasis, and chronic neuroinflammation. Despite these shared pathological features, these disorders exhibit distinct inclusion-bearing cell profiles, vulnerable neural circuits, immune phenotypes, and clinical progression rates, with neuronal inclusions dominating in Parkinson's disease/dementia with Lewy bodies and oligodendrocyte pathology predominating in multiple system atrophy. Extracellular vesicles have emerged as critical modulators integrating these multifaceted pathogenic processes. Secreted by neurons, astrocytes, microglia, oligodendrocytes, endothelial cells, and peripheral immune cells, extracellular vesicles cross biological boundaries to deliver diverse bioactive molecules and mediate intercellular communication. This review synthesizes current evidence to propose that extracellular vesicles serve as context-dependent mediators connecting intracellular proteostatic stress to local glial reactivity and systemic immune regulation. Extracellular vesicle-associated alpha-synuclein maintains a seeding-competent conformation, enters recipient cells, and triggers templated aggregation and inflammatory signaling, although its exact pathogenic contribution relative to free alpha-synuclein and non-vesicular transmission routes remains undefined. Extracellular vesicle cargo dynamically reshapes microglial and astrocytic activation, oligodendroglial homeostasis, neuronal survival, blood-brain barrier integrity, and peripheral immune recruitment. Extracellular vesicles exert bidirectional effects: pathological extracellular vesicles amplify neurotoxicity, while homeostatic or engineered extracellular vesicles restore proteostasis, optimize immune homeostasis, and facilitate neural tissue repair. Advanced techniques including immunocapture, real-time quaking-induced conversion, and single-vesicle profiling enhance the sensitivity and resolution of extracellular vesicle-based biomarkers, enabling improved discrimination among synucleinopathy subtypes. However, clinical translation is hampered by extracellular vesicle heterogeneity, inaccurate cell-origin tracing, pre-analytical variability, insufficient standardization, and limited causal in vivo and longitudinal evidence. It is concluded that extracellular vesicles function as integral components of a dynamic, multilayered communication network, with their outcomes determined by cellular origin, cargo, recipient type, disease stage, and anatomical context. Standardized protocols, longitudinal cohorts, and mechanistic models are indispensable for developing reliable extracellular vesicle biomarkers and safe extracellular vesicle-targeted therapies for synucleinopathies.",
+    "date": "2026 Nov 17",
+    "pmid": "43045656",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43045656/"
+  },
+  {
+    "title_en": "Topological visual perception and innate defense: Shared subcortical pathway for early diagnosis and neural plasticity intervention in brain disorders.",
+    "title_zh": "Topological visual perception and innate defense: Shared subcortical pathway for early diagnosis and neural plasticity intervention in brain disorders.",
+    "journal": "Neural regeneration research",
+    "impact_factor": 6.7,
+    "abstract": "The superior colliculus-pulvinar-amygdala subcortical pathway has long been recognized as a key pathway mediating innate defensive behaviors and rapid threat detection. Emerging evidence indicates that this pathway additionally supports unconscious topological visual perception, a primitive, evolutionarily conserved visual function that extracts global object structure independently of emotional valence. Notably, topological perception and threat detection are functionally distinct yet engage shared anatomical nodes within the superior colliculus-pulvinar-amygdala pathway, likely through partially segregated local subcircuits. As an emotion-neutral, robust, and unconscious marker, topological perception is hypothesized to be a potential functional probe for early subclinical dysfunction across brain disorders. Cumulative cross-sectional evidence suggests that functional impairments within the superior colliculus-pulvinar-amygdala pathway may emerge at early or subclinical stages across multiple neurodegenerative, mood-related, and neurodevelopmental disorders (e.g., Alzheimer's disease, Parkinson's disease, affective disorders, schizophrenia, and autism spectrum disorder), though longitudinal cohort data are still required to verify whether these alterations constitute genuine preclinical pathological events that precede overt clinical symptoms. Importantly, this pathway retains strong intrinsic neural plasticity and regenerative potential, supporting its suitability for early non-invasive intervention. This review summarizes the dual functions of the superior colliculus-pulvinar-amygdala pathway in fundamental topological visual perception and threat-detection-related defense, and outlines its specific structural and functional abnormalities across various brain disorders. We further systematically evaluate interventions including behavioral training, real-time neurofeedback, temporal interference stimulation, transcranial ultrasound, and pro-regenerative pharmacologic agents to restore circuit function and enhance neural plasticity. We propose that the superior colliculus-pulvinar-amygdala pathway represents a promising novel transdiagnostic target for early diagnosis and neural plasticity-based regenerative intervention in brain disorders, although validation in large-scale human longitudinal cohorts is still required.",
+    "date": "2026 Nov 17",
+    "pmid": "43045651",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43045651/"
+  },
+  {
+    "title_en": "Early DNA repair and stress response signatures in prodromal Parkinson's disease.",
+    "title_zh": "Early DNA repair and stress response signatures in prodromal Parkinson's disease.",
+    "journal": "npj aging",
+    "impact_factor": 6.0,
+    "abstract": "Parkinson's disease begins years before motor symptoms appear. Longitudinal blood transcriptomics shows that DNA repair and stress response pathways are most altered during this prodromal phase, then lose discriminative power in established disease. In this Comment, we link these changes to aging-related DNA damage and consider their biomarker potential. Mirroring aging hallmarks, they suggest a prodromal intervention window, when mechanisms driving dopaminergic neuron vulnerability are most active and potentially tractable.",
+    "date": "2026 Nov 17",
+    "pmid": "43045730",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43045730/"
+  },
+  {
+    "title_en": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
+    "title_zh": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
+    "journal": "GeroScience",
+    "impact_factor": 5.4,
+    "abstract": "Dual-task postural deterioration often reveals latent balance vulnerability in Parkinson's disease (PD), even when single-task standing appears preserved. We examined whether beta-band cortical network solution-space organization during single-task standing predicts subsequent dual-task postural deterioration in PD. Forty-eight participants, including 16 healthy controls, 16 individuals with early-stage PD, and 16 individuals with mid-stage PD, completed single-task quiet standing and dual-task standing conditions while electroencephalography and center-of-pressure signals were recorded. Beta-band functional connectivity was estimated using the phase lag index, and minimum spanning tree (MST) analysis was extended using an iterative second-best MST framework to characterize alternative backbone configurations based on cumulative MST cost divergence from the optimal MST (DeltaC(total)(k)) and algebraic connectivity (lambda(2)(k)). Dual-task-induced increases in postural sway became greater with advancing PD stage (p = 0.008), whereas conventional MST metrics showed no significant disease-stage trends. In contrast, dual-task standing induced stage-dependent solution-space alterations, with early-stage PD showing reduced DeltaC(total)(k) and increased lambda(2)(k), suggesting a more constrained alternative backbone configuration. Moreover, across participants, greater DeltaC(total)(k) measured during single-task standing independently predicted larger dual-task-related increases in postural sway (DeltaR(2) = 0.048, p = 0.048) and greater reductions in postural complexity (DeltaR(2) = 0.115, p = 0.005), beyond baseline postural performance and disease group. These findings suggest that iterative second-best MST analysis may sensitively detect stage-dependent alterations in cortical network solution-space organization and provide a systems-level marker of dual-task postural vulnerability in PD.",
+    "date": "2026 Nov 18",
+    "pmid": "43050017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050017/"
+  },
+  {
+    "title_en": "Striatal Hand and Foot Deformities Heralding Parkinson Disease: A Seronegative Arthritis Mimic.",
+    "title_zh": "Striatal Hand and Foot Deformities Heralding Parkinson Disease: A Seronegative Arthritis Mimic.",
+    "journal": "The American journal of medicine",
+    "impact_factor": 5.3,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 19",
+    "pmid": "43057559",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057559/"
+  },
+  {
+    "title_en": "Age-conditioned nanomedicine for Parkinson's disease: Pharmaceutical design, brain exposure and regenerative repair.",
+    "title_zh": "Age-conditioned nanomedicine for Parkinson's disease: Pharmaceutical design, brain exposure and regenerative repair.",
+    "journal": "International journal of pharmaceutics",
+    "impact_factor": 5.2,
+    "abstract": "Parkinson's disease (PD) is predominantly a disorder of older adults, yet nanomedicine studies often optimize carrier performance in young models and use blood-brain barrier (BBB) crossing as the principal success criterion. This mini-review reframes PD nanomedicine as an age-conditioned pharmaceutical design problem in which formulation attributes, route of administration, biological identity, regional exposure, active-payload release, and clearance are jointly determined by the host. Age-related neurovascular remodeling, altered endothelial transport, microglial priming, reduced interstitial and glymphatic clearance, and changes in protein-corona formation are evaluated as variables that can modify both efficacy and safety. Lipid and polymer nanoparticles, drug nanocrystals, intranasal systems, alginate and chitosan formulations, hydrogels, biomimetic carriers, catalytic nanozymes, graphene, and carbon-nanotube interfaces are compared according to the formulation bottleneck they address. Particular attention is given to dopamine stabilization, alpha-synuclein inhibitors and gene-silencing cargo, antioxidant and anti-inflammatory nanozymes, and biomaterial-assisted dopaminergic regeneration. Across platforms, the key pharmaceutical requirement is to connect a critical material attribute to intact-carrier exposure, release of active drug at the relevant site, proximal target engagement, and route-specific safety. A concise translational framework is proposed that combines age-relevant models with critical quality attributes, washout and clearance studies, repeated-dose safety, and manufacturability. Treating aging as a design variable rather than a demographic descriptor should improve the relevance of preclinical formulation development for PD.",
+    "date": "2026 Nov 17",
+    "pmid": "43044698",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43044698/"
   }
 ]
