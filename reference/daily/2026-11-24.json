@@ -1,5 +1,25 @@
 [
   {
+    "title_en": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "title_zh": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "journal": "The Lancet. Neurology",
+    "impact_factor": 45.5,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43051179",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051179/"
+  },
+  {
+    "title_en": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "title_zh": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+    "journal": "The Lancet. Neurology",
+    "impact_factor": 45.5,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43051177",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43051177/"
+  },
+  {
     "title_en": "Heparan sulfate sulfatases are essential for the patterning of human stem cell-derived midbrain dopaminergic neurons.",
     "title_zh": "Heparan sulfate sulfatases are essential for the patterning of human stem cell-derived midbrain dopaminergic neurons.",
     "journal": "Nature communications",
@@ -10,6 +30,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43069341/"
   },
   {
+    "title_en": "ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy.",
+    "title_zh": "ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy.",
+    "journal": "Nature communications",
+    "impact_factor": 15.7,
+    "abstract": "Given the large size of neurons, local maintenance of mitochondria is crucial to counteract insults to this organelle in axons and dendrites. The Parkinson-related mitochondrial kinase PINK1 plays a central role in mitochondrial quality control, which in neurons requires the transport of Pink1 mRNA by mitochondrial hitch-hiking. However, how and where PINK1 is locally translated and processed has remained unclear. Using live-cell imaging, we trace local PINK1 translation sites and preprotein dynamics, revealing a concerted interplay between mitochondria and the ER, with endolysosomes frequently localized adjacent to the site of translation. Upon metabolically regulated untethering from mitochondria, Pink1 mRNA relocates to ribosomes in proximity to the ER and endolysosomes for translation of the PINK1 preprotein. The ER chaperone DNAJB6 shields the PINK1 preprotein in transit to mitochondria, following the post-translational ER-SURF pathway. Consequently, loss of DNAJB6 leads to persistent ER/endolysosome-associated PINK1 precursor stores and failure of mitophagy upon mitochondrial damage. Our findings reveal that neuronal PINK1 protein translation switches between mitochondrially anchored co-translational and ER-associated post-translational import states, with functional implications for mitochondrial quality control.",
+    "date": "2026 Nov 20",
+    "pmid": "43064719",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064719/"
+  },
+  {
     "title_en": "Therapeutic Potential of Intermittent Theta Burst Stimulation in Central Nervous System Diseases: From Molecular Mechanisms to Clinical Translation.",
     "title_zh": "Therapeutic Potential of Intermittent Theta Burst Stimulation in Central Nervous System Diseases: From Molecular Mechanisms to Clinical Translation.",
     "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
@@ -18,6 +48,16 @@
     "date": "2026 Nov 22",
     "pmid": "43068893",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43068893/"
+  },
+  {
+    "title_en": "Revisiting the role of fluorescent dyes in the detection of amorphous and amyloid aggregates: The quest continues.",
+    "title_zh": "Revisiting the role of fluorescent dyes in the detection of amorphous and amyloid aggregates: The quest continues.",
+    "journal": "Biotechnology advances",
+    "impact_factor": 12.5,
+    "abstract": "Protein aggregation is a hallmark of various neurodegenerative and systemic disorders, including Alzheimer's disease, Parkinson's disease, and type 2 diabetes. The ability to detect and characterize aggregates in both in vitro and in vivo systems is crucial for understanding disease mechanisms and developing diagnostic strategies. Fluorescent dyes have emerged as powerful tools for probing protein aggregates, offering insights into their structural variations and formation pathways. This review provides a comprehensive comparison of classical and emerging fluorescent dyes. It correlates their binding specificity and performance metrics, including quantum yield, fluorescence enhancement, and binding affinity, with molecular recognition mechanisms such as TICT restriction, pi-pi stacking, hydrophobic interactions, and electrostatic interactions. We categorize the dyes based on their blood-brain barrier (BBB) crossing ability, positron emission tomography (PET) imaging suitability, environmental sensitivity, nucleic acid binding affinity, luminescent conjugated oligothiophenes (LCOs), and nanoparticle-conjugation. We also consider their applicability to in vitro, in vivo and ex vivo settings, highlighting their use in detecting different aggregate species. We further assess dye suitability for amyloid versus amorphous aggregates and for different experimental contexts, considering critical parameters. By bridging structural features with functional outcomes, this review offers guidance for probe selection and highlights future directions for rational dye design to enhance sensitivity and selectivity in aggregate detection.",
+    "date": "2026 Nov 19",
+    "pmid": "43057593",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057593/"
   },
   {
     "title_en": "Cell membrane-coated nanoparticles for brain diseases: Processing, membrane-derived functions and translational challenges.",
@@ -48,6 +88,56 @@
     "date": "2026 Dec",
     "pmid": "43071895",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43071895/"
+  },
+  {
+    "title_en": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "title_zh": "Structural basis for the selective inhibition of the PI3KC3-C2 complex by Rubicon in endolysosome maturation and mitophagy.",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "impact_factor": 9.1,
+    "abstract": "Rubicon is a negative regulator of autophagy and the endolysosomal network (ELN) and an antagonist of the class III phosphatidylinositol 3-kinase complex II (PI3KC3-C2). Inhibition of Rubicon is considered a potential means to therapeutically upregulate autophagy and the ELN to treat Parkinson's disease and other conditions characterized by autophagic and ELN dysfunction. Rubicon is specific for the UV radiation resistance-associated gene protein (UVRAG)-containing PI3KC3-C2 over the purely autophagic ATG14-containing PI3KC3-C1 complex. Here, we determined the high-resolution cryoelectron microscopy structure of PI3KC3-C2 in complex with the PI3KC3-binding domain of Rubicon and compared it to cryo-EM structures of unbound PI3KC3-C2 and PI3KC3-C1. Rubicon binds directly to PI3KC3-C2 only via the BARA domain of the BECN1 subunit, which is common to both C1 and C2. The selectivity of Rubicon for the PI3KC3-C2 complex over the PI3KC3-C1 complex is attributed to a conformation of the BECN1(BARA) domain induced by UVRAG, rather than to direct contact with UVRAG or direct antagonism by the ATG14 subunit of PI3KC3-C1. Targeted disruption of the Rubicon:PI3K3-C2 structural interface by site-directed mutations enhances mitophagic activity in human epithelial cells to levels comparable to those observed in Rubicon knockout cells. Similarly, disruption of the interaction in Rubicon-overexpressing hippocampal neurons restored lysosomal flux to wild-type levels. These data show that suppressing the function of PI3K3-C2 can fully account for the negative regulatory effects of Rubicon in the autophagy and ELN pathways.",
+    "date": "2026 Nov 24",
+    "pmid": "43050326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050326/"
+  },
+  {
+    "title_en": "Ins and Outs of Lysosomal Ca(2+): Recent Advances.",
+    "title_zh": "Ins and Outs of Lysosomal Ca(2+): Recent Advances.",
+    "journal": "Cold Spring Harbor perspectives in biology",
+    "impact_factor": 8.4,
+    "abstract": "Lysosomes are multifunctional organelles that store and release calcium ions (Ca(2+)), a key second messenger. Two-pore channels (TPCs) and members of the transient receptor potential (TRP) mucolipin (TRPML) subfamily are the principal lysosomal Ca(2+) release channels, but how Ca(2+) is taken up by lysosomes is less clear. TPCs have emerged as unusual ion channels that are able to dramatically switch their ion selectivity from a Ca(2+)-permeable state to a more Na(+)-selective state to differentially control cell-wide Ca(2+) signals and lysosomal function in an agonist-selective manner. Long-sought accessory proteins that confer sensitivity of these channels to the Ca(2+) mobilizing messenger nicotinic acid adenine dinucleotide phosphate (NAADP) have been identified as JPT2 and Lsm12. Functional roles for TPCs in trafficking both inwardly (phagocytosis) as well as outwardly (hormone/inflammatory mediator secretion and adhesion molecule presentation) have been resolved-roles likely linked to the actions of TPCs at membrane contact sites between the endolysosomal system and the endoplasmic reticulum (ER). Gain-of-function in TPC2 by mutation, or by loss of a negative channel regulation (through TMEM63A), causes pigmentation and pancreatic dysfunction, respectively. Inhibiting TPCs by molecular or chemical means, in particular with tetrandrine (for which analog-bound structures exist), is proving beneficial in models of Alzheimer disease, Parkinson's disease, stroke, and melanoma. Select activation of TPC2 by new \"mode-switching\" agonists appears to be equally beneficial in correcting lysosomal storage disorders and Parkinson's disease. Like TPCs, TRP mucolipins are activated by the phosphoinositide PI(3,5)P(2) More recently discovered endogenous TRP mucolipin activators include pressure and PI(3)P. Also, like TPCs, TRP mucolipins appear functionally coupled to Ca(2+) channels on the sarcoplasmic reticulum with a surprising role for TRPML1 in generating ryanodine receptor-dependent subcellular Ca(2+) signals underpinning smooth muscle contractility. Insight into regulation of autophagy by TRP mucolipins accrues; we also now know that activation of TRPML1 results in direct Ca(2+) transfer from lysosomes to mitochondria at contact sites between the two organelles, and that this communication is disrupted in Mucolipidosis type IV, as well as in models of other neurogenerative diseases. TRP mucolipins are implicated in lung dysfunction and cancer, with the first identification of cancer-causing mutations in TRPML3. TRP mucolipin agonists have now been used successfully to correct phenotypes in a number of disease models, and agonist, as well as antagonist-bound structures, are providing new atomic insight into channel workings. The molecular basis for lysosomal Ca(2+) uptake continues to be actively investigated. Candidates include the Ca(2+) transporter TMEM165, the mutation of which is known to cause congenital disorders of glycosylation, and pumps such as ATP13A2 and those found typically on the ER.",
+    "date": "2026 Nov 19",
+    "pmid": "43058011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43058011/"
+  },
+  {
+    "title_en": "Comprehensive variant effect map of parkin-mediated mitophagy in Parkinson's disease.",
+    "title_zh": "Comprehensive variant effect map of parkin-mediated mitophagy in Parkinson's disease.",
+    "journal": "The EMBO journal",
+    "impact_factor": 8.3,
+    "abstract": "The development of Parkinson's disease has a substantial genetic basis. Variants in the PRKN gene account for roughly half of autosomal-recessive Parkinson's disease cases, yet most remain classified as variants of uncertain significance. PRKN encodes the E3 ubiquitin-protein ligase Parkin, which plays a key role in mitochondrial quality control by initiating mitophagy. In this work, we introduce a multiplexed mitophagy assay and measure the activity of more than 99% of all possible single amino acid substitution and nonsense variants of Parkin. The obtained activity landscape closely reflects known structural and functional aspects of Parkin, while also revealing new insights into specific functional effects across the protein. This dataset near-perfectly distinguishes pathogenic from benign variants and surpasses both computational predictors and abundance-based metrics in pathogenicity assessment. Finally, the data pinpoint hypomorphic variants that could be amenable to rescue in future personalized therapeutic approaches for Parkinson's disease.",
+    "date": "2026 Nov 20",
+    "pmid": "43064789",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064789/"
+  },
+  {
+    "title_en": "Functional atlas of Parkin predicts variant pathogenicity and Parkinson's disease age at onset.",
+    "title_zh": "Functional atlas of Parkin predicts variant pathogenicity and Parkinson's disease age at onset.",
+    "journal": "The EMBO journal",
+    "impact_factor": 8.3,
+    "abstract": "Autosomal recessive mutations in the Parkin gene (PRKN) cause early-onset Parkinson's disease (PD). Parkin functions as a ubiquitin E3 ligase acting downstream of the PINK1 kinase to promote phosphorylated ubiquitin at sites of mitochondrial damage. Yet the functional effects of most PRKN gene variants remain unknown. Here, we use a pooled cellular assay measuring phosphorylated ubiquitin accumulation to quantify the activity of ~9200 PRKN missense and nonsense variants. Our screen identifies thousands of loss- and gain-of-function variants, including activating variants mainly residing at autoinhibitory interfaces. Functional scores accurately distinguish known PD pathogenic and benign variants, providing evidence of pathogenicity or benignity for 175/182 variants of uncertain significance (VUS). When combined into biallelic genotype scores, these data predict the age at disease onset in patients, revealing a quantitative link between Parkin activity and clinical manifestation. Our results provide a comprehensive functional genetic map of Parkin and demonstrate the power of multiplexed assays of variant effects (MAVEs) for variant interpretation and precision medicine in PD.",
+    "date": "2026 Nov 20",
+    "pmid": "43064787",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064787/"
+  },
+  {
+    "title_en": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "title_zh": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "journal": "ACS applied materials & interfaces",
+    "impact_factor": 8.2,
+    "abstract": "Serotonin (5-hydroxytryptamine, 5HT) is an important neurotransmitter involved in the regulation of mood, appetite, and sleep, and its dysregulation has been associated with disorders such as depression and Parkinson's disease. Selective molecular tools that can distinguish 5HT from other neurochemicals are essential for advancing both neurochemistry and disease-related research. However, conventional analytical methods are labor-intensive and sometimes suffer from poor discrimination among closely related neurotransmitters. In this study, we developed a near-infrared fluorescent 5HT nanosensor based on single-stranded DNA (ssDNA)-wrapped single-walled carbon nanotubes (SWCNTs) using a performance-based systematic evolution of ligands by exponential enrichment (pSELEC) strategy. Unlike conventional affinity-focused selection, this approach prioritized fluorescence modulation as the screening output and combined high-throughput microarray printing with automated fluorescence imaging to evaluate more than 108 ssDNA-SWCNT configurations. After characterizing the enriched DNA candidates, Seq6 was selected as a lead scaffold and underwent post-selection engineering, including covalent modification with a quencher dye and co-wrapping with spacer ssDNA. A methylene blue-conjugated Seq6 produced a \"turn-off\" fluorescence response to 5HT together with an opposite-direction response to dopamine (DA), providing improved discrimination between the two analytes. These findings demonstrate that pSELEC is a useful strategy for developing sensitive and selective near-infrared nanosensors for real-time neurotransmitter sensing.",
+    "date": "2026 Nov 19",
+    "pmid": "43056547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43056547/"
   },
   {
     "title_en": "Mechanism of the lysosomal calcium signaling TRPML1-TFEB axis in Parkinson's disease.",
@@ -130,6 +220,46 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43065274/"
   },
   {
+    "title_en": "Investigation of Parkinsonism-Associated Genes in a Large Cohort of Individuals with Early-Onset or Familial Predominant Parkinsonism.",
+    "title_zh": "Investigation of Parkinsonism-Associated Genes in a Large Cohort of Individuals with Early-Onset or Familial Predominant Parkinsonism.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: A study of a large cohort, including early-onset or familial patients with Parkinson's disease (PD), has deciphered the contribution of known PD genes. However, many other genes, thereafter labeled parkinsonism-associated genes (PAG), are associated with other neurological conditions in which parkinsonism is sometimes reported. OBJECTIVE: The aim was to evaluate the contribution of these genes in patients with predominant parkinsonism. METHODS: We performed whole-exome sequencing in a cohort of 1488 probands with early-onset (here defined by an age at onset <45) or familial predominant parkinsonism (1756 in total) who did not have a pathogenic variant in seven known PD genes (GBA1, LRRK2, PARK7, PINK1, PRKN, SNCA, VPS35). One hundred eighteen PAGs were selected for the analysis based on their assessment by experts in three different consortia (Genomics England PanelApp, PanelApp Australia, International Genetic Nomenclature in Movement Disorders Study Group). Pathogenic variants were extracted from these genes according to the criteria of the American College of Medical Genetics. RESULTS: Eighty-one probands (5.4%) carried a pathogenic variant of one PAG. Clinical review (available for 71/81 probands) revealed that the phenotype was compatible with the variant in 91.5% (65/71) of probands. Thirty-seven genes were considered disease causing. Among them, six (ATP13A2, ATXN2, FIG4, GCH1, PLA2G6, PPP2R5D) accounted for a large proportion of probands with a compatible phenotype (26/65, 40.0%). CONCLUSIONS: Our results indicate that PAGs would account for about 5% of patients with early-onset or familial predominant parkinsonism not mutated for known PD genes, and that clinical evaluation is essential to establish causality. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 20",
+    "pmid": "43061766",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43061766/"
+  },
+  {
+    "title_en": "Reply to: \"Removing a Risk-Factor Label Is Not an Intervention That Prevents Parkinson's Disease\".",
+    "title_zh": "Reply to: \"Removing a Risk-Factor Label Is Not an Intervention That Prevents Parkinson's Disease\".",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 19",
+    "pmid": "43059135",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43059135/"
+  },
+  {
+    "title_en": "Objective Predictors of Visual Quality of Life in Parkinson's Disease.",
+    "title_zh": "Objective Predictors of Visual Quality of Life in Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND/OBJECTIVES: The goal was to identify drivers of visual disability in Parkinson's disease (PD). METHODS: Participants with PD (n = 25) and controls (n = 11) completed the National Eye Institute Visual Function Questionnaire (VFQ-25) and the Convergence Insufficiency Symptom Survey (CISS), underwent ophthalmologic examination, and high-resolution binocular eye tracking of vergence and gaze-holding. Predictive models were evaluated using clinic-only and combined clinic + eye-tracking approaches. RESULTS: PD participants had lower VFQ-25, higher CISS scores, and the deficits centered on near activities and mental health. Eye tracking showed delayed vergence initiation, reduced gain, and greater gaze instability. Near-point convergence (NPC) and eye-tracking metrics correlated with VFQ-25 and CISS scores. Predictive performance was evident with clinical measures alone and improved with added eye-tracking variables. CONCLUSIONS: Visual disability in PD is strongly linked to convergence insufficiency and gaze instability. NPC, particularly when paired with eye tracking, may be a practical marker of patient-reported visual outcomes. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 19",
+    "pmid": "43057865",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057865/"
+  },
+  {
+    "title_en": "Fluvoxamine exerts neurorestorative effects via the Sigma-1 receptor in two mouse models of dopaminergic degeneration.",
+    "title_zh": "Fluvoxamine exerts neurorestorative effects via the Sigma-1 receptor in two mouse models of dopaminergic degeneration.",
+    "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+    "impact_factor": 6.9,
+    "abstract": "The selective serotonin reuptake inhibitor fluvoxamine has high binding affinity for the Sigma-1 receptor, an intracellular chaperone protein modulating neuroplasticity and pro-survival pathways. We set out to examine the effects of fluvoxamine in mouse models of dopaminergic degeneration driven by neurotoxin-induced damage or seeded alpha-synuclein aggregation. In mice with unilateral 6-hydroxydopamine lesions, five weeks of daily treatment with fluvoxamine at the doses of 0.3 or 20 mg/kg/day gradually restored contralateral forelimb use and partially protected nigral dopaminergic neurons while reducing the number of phagocytically activated microglia. In addition, the larger dose significantly increased the density of dopaminergic fibers in the dopamine-depleted striatum. These beneficial effects were absent in Sigma-1 receptor knockout mice. We next evaluated the 20 mg/kg dose in mice inoculated with preformed alpha-synuclein fibrils in the striatum, starting treatment one month post-surgery and administering it daily for four months. Although fluvoxamine did not alter the formation of alpha-synuclein inclusions, it promoted a regenerative response in the nigrostriatal pathway, increasing dopaminergic fiber density in the depleted striatum and markedly reducing the number of activated microglia in the substantia nigra. The results from both parkinsonian models demonstrate that fluvoxamine treatment stimulates fiber regrowth in the damaged nigrostriatal system while inhibiting microglial overactivation. These findings support Sigma-1 receptors as a potential target for disease-modifying therapies in Parkinson's disease and point to fluvoxamine as a relevant repurposing candidate.",
+    "date": "2026 Nov 20",
+    "pmid": "43063532",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43063532/"
+  },
+  {
     "title_en": "Potential Central Neuroprotective and Peripheral Intestinal Homeostasis-Regulating Effects of Jiuwei Xifeng Granules in MPTP-Induced Parkinson's Disease Mice.",
     "title_zh": "Potential Central Neuroprotective and Peripheral Intestinal Homeostasis-Regulating Effects of Jiuwei Xifeng Granules in MPTP-Induced Parkinson's Disease Mice.",
     "journal": "Journal of ethnopharmacology",
@@ -138,6 +268,16 @@
     "date": "2026 Nov 22",
     "pmid": "43068803",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43068803/"
+  },
+  {
+    "title_en": "Striatal Hand and Foot Deformities Heralding Parkinson Disease: A Seronegative Arthritis Mimic.",
+    "title_zh": "Striatal Hand and Foot Deformities Heralding Parkinson Disease: A Seronegative Arthritis Mimic.",
+    "journal": "The American journal of medicine",
+    "impact_factor": 5.3,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 19",
+    "pmid": "43057559",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057559/"
   },
   {
     "title_en": "Prevent cognitive decline in GBA1-associated Parkinson's disease using prasinezumab (PreCoDe): Rationale, design and cognitive endpoint for a proof-of-concept trial.",
