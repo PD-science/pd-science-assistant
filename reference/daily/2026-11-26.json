@@ -160,6 +160,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43064787/"
   },
   {
+    "title_en": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "title_zh": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries.",
+    "journal": "ACS applied materials & interfaces",
+    "impact_factor": 8.2,
+    "abstract": "Serotonin (5-hydroxytryptamine, 5HT) is an important neurotransmitter involved in the regulation of mood, appetite, and sleep, and its dysregulation has been associated with disorders such as depression and Parkinson's disease. Selective molecular tools that can distinguish 5HT from other neurochemicals are essential for advancing both neurochemistry and disease-related research. However, conventional analytical methods are labor-intensive and sometimes suffer from poor discrimination among closely related neurotransmitters. In this study, we developed a near-infrared fluorescent 5HT nanosensor based on single-stranded DNA (ssDNA)-wrapped single-walled carbon nanotubes (SWCNTs) using a performance-based systematic evolution of ligands by exponential enrichment (pSELEC) strategy. Unlike conventional affinity-focused selection, this approach prioritized fluorescence modulation as the screening output and combined high-throughput microarray printing with automated fluorescence imaging to evaluate more than 108 ssDNA-SWCNT configurations. After characterizing the enriched DNA candidates, Seq6 was selected as a lead scaffold and underwent post-selection engineering, including covalent modification with a quencher dye and co-wrapping with spacer ssDNA. A methylene blue-conjugated Seq6 produced a \"turn-off\" fluorescence response to 5HT together with an opposite-direction response to dopamine (DA), providing improved discrimination between the two analytes. These findings demonstrate that pSELEC is a useful strategy for developing sensitive and selective near-infrared nanosensors for real-time neurotransmitter sensing.",
+    "date": "2026 Nov 19",
+    "pmid": "43056547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43056547/"
+  },
+  {
     "title_en": "Mechanism of the lysosomal calcium signaling TRPML1-TFEB axis in Parkinson's disease.",
     "title_zh": "Mechanism of the lysosomal calcium signaling TRPML1-TFEB axis in Parkinson's disease.",
     "journal": "Apoptosis : an international journal on programmed cell death",
@@ -368,6 +378,16 @@
     "date": "2026 Nov 22",
     "pmid": "43068803",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43068803/"
+  },
+  {
+    "title_en": "Striatal Hand and Foot Deformities Heralding Parkinson Disease: A Seronegative Arthritis Mimic.",
+    "title_zh": "Striatal Hand and Foot Deformities Heralding Parkinson Disease: A Seronegative Arthritis Mimic.",
+    "journal": "The American journal of medicine",
+    "impact_factor": 5.3,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 19",
+    "pmid": "43057559",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057559/"
   },
   {
     "title_en": "Rational Design of Benzofuran-Linked Isatin Derivatives as MTDLs Targeting MAO-B and Cholinesterases: Synthesis, in silico Insights, and Neuroprotection Studies.",
