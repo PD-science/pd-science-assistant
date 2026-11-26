@@ -1,5 +1,25 @@
 [
   {
+    "title_en": "Heparan sulfate sulfatases are essential for the patterning of human stem cell-derived midbrain dopaminergic neurons.",
+    "title_zh": "Heparan sulfate sulfatases are essential for the patterning of human stem cell-derived midbrain dopaminergic neurons.",
+    "journal": "Nature communications",
+    "impact_factor": 15.7,
+    "abstract": "Midbrain dopaminergic neurons (mDA) are selectively lost in Parkinson's disease, driving sustained efforts to generate bona fide mDA neurons from human-induced pluripotent stem cells (iPSCs) for replacement therapy. While morphogen gradients and transcription factors have been extensively studied, extracellular regulators remain largely overlooked. Here, we identify the heparan sulfate-modifying enzymes SULF1 and SULF2 as essential for establishing mDA neuron identity in vitro. Using CRISPR/Cas9-engineered iPSCs, we show that loss of SULF1/2 increases 6-O-sulfated heparan sulfate species and disrupts patterning both at the anteroposterior and dorsoventral axes in human iPSC-derived mDA cultures. Double-knockout cells thus fail to acquire ventral midbrain fates and instead adopt hindbrain, spinal cord and neural crest-like identities as revealed by single-nucleus RNA sequencing. Mechanistically, we partially explain the changed patterning to aberrant FGF signaling and demonstrate that FGF inhibition redirects cells toward midbrain fates, however without restoring ventral identity. These findings establish a critical role for SULF1/2 in mDA neuron in vitro differentiation and uncover a previously unrecognized layer of extracellular control over neural patterning.",
+    "date": "2026 Nov 22",
+    "pmid": "43069341",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43069341/"
+  },
+  {
+    "title_en": "ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy.",
+    "title_zh": "ER-associated biogenesis of PINK1 preprotein for neuronal mitophagy.",
+    "journal": "Nature communications",
+    "impact_factor": 15.7,
+    "abstract": "Given the large size of neurons, local maintenance of mitochondria is crucial to counteract insults to this organelle in axons and dendrites. The Parkinson-related mitochondrial kinase PINK1 plays a central role in mitochondrial quality control, which in neurons requires the transport of Pink1 mRNA by mitochondrial hitch-hiking. However, how and where PINK1 is locally translated and processed has remained unclear. Using live-cell imaging, we trace local PINK1 translation sites and preprotein dynamics, revealing a concerted interplay between mitochondria and the ER, with endolysosomes frequently localized adjacent to the site of translation. Upon metabolically regulated untethering from mitochondria, Pink1 mRNA relocates to ribosomes in proximity to the ER and endolysosomes for translation of the PINK1 preprotein. The ER chaperone DNAJB6 shields the PINK1 preprotein in transit to mitochondria, following the post-translational ER-SURF pathway. Consequently, loss of DNAJB6 leads to persistent ER/endolysosome-associated PINK1 precursor stores and failure of mitophagy upon mitochondrial damage. Our findings reveal that neuronal PINK1 protein translation switches between mitochondrially anchored co-translational and ER-associated post-translational import states, with functional implications for mitochondrial quality control.",
+    "date": "2026 Nov 20",
+    "pmid": "43064719",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064719/"
+  },
+  {
     "title_en": "Repetitive levodopa treatment drives cell-type-specific striatal adaptations associated with progressive dyskinesia in parkinsonian mice.",
     "title_zh": "Repetitive levodopa treatment drives cell-type-specific striatal adaptations associated with progressive dyskinesia in parkinsonian mice.",
     "journal": "Neuron",
@@ -18,6 +38,26 @@
     "date": "2026 Nov 25",
     "pmid": "43084645",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43084645/"
+  },
+  {
+    "title_en": "Therapeutic Potential of Intermittent Theta Burst Stimulation in Central Nervous System Diseases: From Molecular Mechanisms to Clinical Translation.",
+    "title_zh": "Therapeutic Potential of Intermittent Theta Burst Stimulation in Central Nervous System Diseases: From Molecular Mechanisms to Clinical Translation.",
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "impact_factor": 14.1,
+    "abstract": "Intermittent theta burst stimulation (iTBS), a patterned repetitive transcranial magnetic stimulation technique, modulates cortical excitability and induces neuroplasticity rapidly. Recently, iTBS has garnered considerable attention for its application in multiple central nervous system disorders. Its effects extend beyond local neuronal changes, propagating across synaptic plasticity, glial responses, neurovascular-immune microenvironment, subcellular homeostasis, and large-scale neural networks, though existing mechanistic evidence remains fragmented. Heterogeneous study designs, varying disease models, stimulation targets, parameters, and observation points, contribute to inconsistent findings. Most research only establishes correlations between iTBS and molecular, cellular, or network changes, failing to confirm causal sequences or cross-level relationships. This review synthesizes evidence from stroke, spinal cord injury, Alzheimer's disease, Parkinson's disease, and depression and anxiety-related disorders, analyzing shared and disease-specific mechanisms across biological levels. This review identifies limitations in causal evidence and dose-response characterization and proposes a multilevel framework for interpreting the reported biological effects of iTBS, with the aim of informing future clinical translation and the optimization of disease-specific stimulation strategies.",
+    "date": "2026 Nov 22",
+    "pmid": "43068893",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068893/"
+  },
+  {
+    "title_en": "Revisiting the role of fluorescent dyes in the detection of amorphous and amyloid aggregates: The quest continues.",
+    "title_zh": "Revisiting the role of fluorescent dyes in the detection of amorphous and amyloid aggregates: The quest continues.",
+    "journal": "Biotechnology advances",
+    "impact_factor": 12.5,
+    "abstract": "Protein aggregation is a hallmark of various neurodegenerative and systemic disorders, including Alzheimer's disease, Parkinson's disease, and type 2 diabetes. The ability to detect and characterize aggregates in both in vitro and in vivo systems is crucial for understanding disease mechanisms and developing diagnostic strategies. Fluorescent dyes have emerged as powerful tools for probing protein aggregates, offering insights into their structural variations and formation pathways. This review provides a comprehensive comparison of classical and emerging fluorescent dyes. It correlates their binding specificity and performance metrics, including quantum yield, fluorescence enhancement, and binding affinity, with molecular recognition mechanisms such as TICT restriction, pi-pi stacking, hydrophobic interactions, and electrostatic interactions. We categorize the dyes based on their blood-brain barrier (BBB) crossing ability, positron emission tomography (PET) imaging suitability, environmental sensitivity, nucleic acid binding affinity, luminescent conjugated oligothiophenes (LCOs), and nanoparticle-conjugation. We also consider their applicability to in vitro, in vivo and ex vivo settings, highlighting their use in detecting different aggregate species. We further assess dye suitability for amyloid versus amorphous aggregates and for different experimental contexts, considering critical parameters. By bridging structural features with functional outcomes, this review offers guidance for probe selection and highlights future directions for rational dye design to enhance sensitivity and selectivity in aggregate detection.",
+    "date": "2026 Nov 19",
+    "pmid": "43057593",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057593/"
   },
   {
     "title_en": "Heat Shock Proteins in Parkinson's Disease: A Dynamic Continuum from Neuroprotection to Pathology.",
@@ -40,6 +80,36 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43076749/"
   },
   {
+    "title_en": "Cell membrane-coated nanoparticles for brain diseases: Processing, membrane-derived functions and translational challenges.",
+    "title_zh": "Cell membrane-coated nanoparticles for brain diseases: Processing, membrane-derived functions and translational challenges.",
+    "journal": "Materials today. Bio",
+    "impact_factor": 10.2,
+    "abstract": "Brain diseases such as glioblastoma (GBM), Alzheimer's disease, Parkinson's disease, and ischemic stroke remain difficult to treat in part because the blood-brain barrier (BBB) restricts and spatially controls the entry of many therapeutic agents. Cell membrane-coated nanoparticles (CNPs) integrate cell-derived membrane shells with nanoparticle cores made of polymeric, lipid-based, or inorganic materials, offering promising biomimetic platforms for brain drug delivery. This review summarizes CNP fabrication and characterization methods and discusses how molecules associated with specific membrane sources and disease-specific delivery barriers inform platform design. Major membrane sources, including red blood cells, immune cells, stem cells, cancer cells, and platelets, are compared in terms of their relevant surface molecules, recognition mechanisms, potential delivery functions, and limitations. We further discuss how preparation and functionalization affect coating integrity, membrane-protein accessibility, and payload retention, and outline key challenges in reproducible manufacturing, biosafety, and clinical translation. This review provides a framework for evaluating CNP design and for assessing the evidence supporting brain-targeted delivery.",
+    "date": "2026 Dec",
+    "pmid": "43068328",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068328/"
+  },
+  {
+    "title_en": "Chaperone-mediated autophagy targets Miro-1 for degradation to promote mitophagy and inhibit alpha-synuclein induced ferroptosis.",
+    "title_zh": "Chaperone-mediated autophagy targets Miro-1 for degradation to promote mitophagy and inhibit alpha-synuclein induced ferroptosis.",
+    "journal": "Materials today. Bio",
+    "impact_factor": 10.2,
+    "abstract": "Ferroptotic neurodegeneration has emerged as a key pathological driver in Parkinson's disease (PD), yet the upstream mechanisms that connect alpha-synuclein pathology to ferroptosis remain poorly defined. To delineate how pathological alpha-synuclein triggers mitochondria-associated ferroptosis via chaperone-mediated autophagy (CMA) inhibition, and to develop targeted approaches for intervening in ferroptotic neurodegeneration. alpha-Synuclein pathology was modeled using pre-formed fibrils (PFFs) in differentiated SH-SY5Y cells and A53T transgenic mice. Ferroptosis, mitophagy and CMA were assessed using biochemical, imaging and genetic approaches. A midbrain-targeted acoustically activatable liposomal formulation loaded with the CMA agonist CA77.1 (AAL-CA) was engineered to achieve site-specific CMA activation in vivo. We found that alpha-synuclein pathology induced ferroptosis and impaired mitophagy in PD models. Mechanistically, alpha-synuclein stress suppressed CMA activity, resulting in Miro-1 accumulation by impairing its degradation. Accumulated Miro-1 competed with PINK1 for binding to TOMM70, thereby inhibiting PINK1-Parkin-mediated mitophagy. Genetic manipulation of Miro-1 levels, combined with pharmacological modulation of CMA, demonstrated that Miro-1 accumulation is both sufficient and necessary to inhibit mitophagy and ferroptosis under alpha-synuclein stress. Midbrain-targeted AAL-CA activated CMA, reduced Miro-1 levels, restored mitophagy, inhibited ferroptosis, preserved dopaminergic neurons, and improved motor deficits in A53T mice. Collectively, CMA dysfunction links alpha-synuclein pathology to ferroptosis via Miro-1-dependent mitophagy impairment. Targeted CMA activation is a promising disease-modifying approach for PD.",
+    "date": "2026 Dec",
+    "pmid": "43068107",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068107/"
+  },
+  {
+    "title_en": "Correction for Saha et al., A wearable patch for continuous levodopa monitoring in sweat: Towards exertion and power-free pharmacodynamic assessment in Parkinson's disease.",
+    "title_zh": "Correction for Saha et al., A wearable patch for continuous levodopa monitoring in sweat: Towards exertion and power-free pharmacodynamic assessment in Parkinson's disease.",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "impact_factor": 9.1,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43071895",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43071895/"
+  },
+  {
     "title_en": "Cancer Incidence After Parkinson Disease: A Nationwide Multi-Cohort Study With Genetic Analyses.",
     "title_zh": "Cancer Incidence After Parkinson Disease: A Nationwide Multi-Cohort Study With Genetic Analyses.",
     "journal": "Neurology",
@@ -58,6 +128,46 @@
     "date": "2026 Dec 22",
     "pmid": "43077650",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43077650/"
+  },
+  {
+    "title_en": "Ins and Outs of Lysosomal Ca(2+): Recent Advances.",
+    "title_zh": "Ins and Outs of Lysosomal Ca(2+): Recent Advances.",
+    "journal": "Cold Spring Harbor perspectives in biology",
+    "impact_factor": 8.4,
+    "abstract": "Lysosomes are multifunctional organelles that store and release calcium ions (Ca(2+)), a key second messenger. Two-pore channels (TPCs) and members of the transient receptor potential (TRP) mucolipin (TRPML) subfamily are the principal lysosomal Ca(2+) release channels, but how Ca(2+) is taken up by lysosomes is less clear. TPCs have emerged as unusual ion channels that are able to dramatically switch their ion selectivity from a Ca(2+)-permeable state to a more Na(+)-selective state to differentially control cell-wide Ca(2+) signals and lysosomal function in an agonist-selective manner. Long-sought accessory proteins that confer sensitivity of these channels to the Ca(2+) mobilizing messenger nicotinic acid adenine dinucleotide phosphate (NAADP) have been identified as JPT2 and Lsm12. Functional roles for TPCs in trafficking both inwardly (phagocytosis) as well as outwardly (hormone/inflammatory mediator secretion and adhesion molecule presentation) have been resolved-roles likely linked to the actions of TPCs at membrane contact sites between the endolysosomal system and the endoplasmic reticulum (ER). Gain-of-function in TPC2 by mutation, or by loss of a negative channel regulation (through TMEM63A), causes pigmentation and pancreatic dysfunction, respectively. Inhibiting TPCs by molecular or chemical means, in particular with tetrandrine (for which analog-bound structures exist), is proving beneficial in models of Alzheimer disease, Parkinson's disease, stroke, and melanoma. Select activation of TPC2 by new \"mode-switching\" agonists appears to be equally beneficial in correcting lysosomal storage disorders and Parkinson's disease. Like TPCs, TRP mucolipins are activated by the phosphoinositide PI(3,5)P(2) More recently discovered endogenous TRP mucolipin activators include pressure and PI(3)P. Also, like TPCs, TRP mucolipins appear functionally coupled to Ca(2+) channels on the sarcoplasmic reticulum with a surprising role for TRPML1 in generating ryanodine receptor-dependent subcellular Ca(2+) signals underpinning smooth muscle contractility. Insight into regulation of autophagy by TRP mucolipins accrues; we also now know that activation of TRPML1 results in direct Ca(2+) transfer from lysosomes to mitochondria at contact sites between the two organelles, and that this communication is disrupted in Mucolipidosis type IV, as well as in models of other neurogenerative diseases. TRP mucolipins are implicated in lung dysfunction and cancer, with the first identification of cancer-causing mutations in TRPML3. TRP mucolipin agonists have now been used successfully to correct phenotypes in a number of disease models, and agonist, as well as antagonist-bound structures, are providing new atomic insight into channel workings. The molecular basis for lysosomal Ca(2+) uptake continues to be actively investigated. Candidates include the Ca(2+) transporter TMEM165, the mutation of which is known to cause congenital disorders of glycosylation, and pumps such as ATP13A2 and those found typically on the ER.",
+    "date": "2026 Nov 19",
+    "pmid": "43058011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43058011/"
+  },
+  {
+    "title_en": "Comprehensive variant effect map of parkin-mediated mitophagy in Parkinson's disease.",
+    "title_zh": "Comprehensive variant effect map of parkin-mediated mitophagy in Parkinson's disease.",
+    "journal": "The EMBO journal",
+    "impact_factor": 8.3,
+    "abstract": "The development of Parkinson's disease has a substantial genetic basis. Variants in the PRKN gene account for roughly half of autosomal-recessive Parkinson's disease cases, yet most remain classified as variants of uncertain significance. PRKN encodes the E3 ubiquitin-protein ligase Parkin, which plays a key role in mitochondrial quality control by initiating mitophagy. In this work, we introduce a multiplexed mitophagy assay and measure the activity of more than 99% of all possible single amino acid substitution and nonsense variants of Parkin. The obtained activity landscape closely reflects known structural and functional aspects of Parkin, while also revealing new insights into specific functional effects across the protein. This dataset near-perfectly distinguishes pathogenic from benign variants and surpasses both computational predictors and abundance-based metrics in pathogenicity assessment. Finally, the data pinpoint hypomorphic variants that could be amenable to rescue in future personalized therapeutic approaches for Parkinson's disease.",
+    "date": "2026 Nov 20",
+    "pmid": "43064789",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064789/"
+  },
+  {
+    "title_en": "Functional atlas of Parkin predicts variant pathogenicity and Parkinson's disease age at onset.",
+    "title_zh": "Functional atlas of Parkin predicts variant pathogenicity and Parkinson's disease age at onset.",
+    "journal": "The EMBO journal",
+    "impact_factor": 8.3,
+    "abstract": "Autosomal recessive mutations in the Parkin gene (PRKN) cause early-onset Parkinson's disease (PD). Parkin functions as a ubiquitin E3 ligase acting downstream of the PINK1 kinase to promote phosphorylated ubiquitin at sites of mitochondrial damage. Yet the functional effects of most PRKN gene variants remain unknown. Here, we use a pooled cellular assay measuring phosphorylated ubiquitin accumulation to quantify the activity of ~9200 PRKN missense and nonsense variants. Our screen identifies thousands of loss- and gain-of-function variants, including activating variants mainly residing at autoinhibitory interfaces. Functional scores accurately distinguish known PD pathogenic and benign variants, providing evidence of pathogenicity or benignity for 175/182 variants of uncertain significance (VUS). When combined into biallelic genotype scores, these data predict the age at disease onset in patients, revealing a quantitative link between Parkin activity and clinical manifestation. Our results provide a comprehensive functional genetic map of Parkin and demonstrate the power of multiplexed assays of variant effects (MAVEs) for variant interpretation and precision medicine in PD.",
+    "date": "2026 Nov 20",
+    "pmid": "43064787",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064787/"
+  },
+  {
+    "title_en": "Mechanism of the lysosomal calcium signaling TRPML1-TFEB axis in Parkinson's disease.",
+    "title_zh": "Mechanism of the lysosomal calcium signaling TRPML1-TFEB axis in Parkinson's disease.",
+    "journal": "Apoptosis : an international journal on programmed cell death",
+    "impact_factor": 8.1,
+    "abstract": "Parkinson's disease (PD) is a prevalent chronic neurodegenerative disorder characterized by progressive apoptosis of midbrain substantia nigra dopaminergic neurons, striatal dopamine depletion, and alpha-synuclein (alpha-syn)-positive Lewy-body formation. Patients exhibit motor deficits (resting tremor, rigidity, bradykinesia, postural instability) plus non-motor manifestations such as cognitive and sleep impairment. PD pathogenesis arises from intertwined mitochondrial dysfunction, oxidative stress, neuroinflammation, defective protein degradation and disrupted calcium homeostasis, whose precise mechanisms remain incompletely defined. As both a degradative organelle and signaling hub, lysosomes govern clearance of proteins and damaged organelles and mediate key neuronal events through calcium-dependent signaling. Transient Receptor Potential Mucolipin 1 (TRPML1), a lysosomal calcium-release channel, and Transcription Factor EB (TFEB), a master regulator of lysosome biogenesis and autophagic flux, constitute the conserved TRPML1-TFEB axis that couples lysosomal calcium signaling to transcriptional control of cellular degradation. Physiologically, TRPML1-triggered calcium release activates calcineurin to drive TFEB dephosphorylation and nuclear translocation, one of several convergent routes that maintain neuronal protein and organelle homeostasis; TFEB is likewise engaged by the second lysosomal calcium channel TPC2, by mechanistic target of rapamycin complex 1 (mTORC1) inhibition and by oxidative-stress-dependent phosphatases. Pathological TRPML1 malfunction perturbs lysosomal calcium signaling and suppresses TFEB activity, triggering lysosomal defects, autophagic blockage, alpha-syn buildup, mitochondrial damage and oxidative stress, which culminate in dopaminergic neuronal death and PD progression. Mounting data identify dysregulation of this axis as a core pathogenic driver bridging lysosomal failure and neurodegeneration across genetic, toxic and ageing-related PD, although for several disease genes the available evidence documents TFEB-dependent lysosomal failure without direct TRPML1 perturbation. This review summarizes this axis' molecular-physiological features, its pathological crosstalk with major PD events, targeted therapeutic progress, research limitations and future directions, offering theoretical clues for PD mechanistic study and novel therapeutic development.",
+    "date": "2026 Nov 23",
+    "pmid": "43071188",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43071188/"
   },
   {
     "title_en": "Plasma Metabolic Proteomics Links Phenoconversion and Disease-Specific Brain (18)F-fluorodeoxyglucose Positron Emission Tomography Pattern Expressions in Isolated REM Sleep Behavior Disorder.",
@@ -100,6 +210,116 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43076203/"
   },
   {
+    "title_en": "Human nasal turbinate derived neural crest stem cells attenuate neuroinflammation and dopaminergic neurodegeneration by suppressing the HMGB1-RAGE-NF-kappaB axis in Parkinson's disease.",
+    "title_zh": "Human nasal turbinate derived neural crest stem cells attenuate neuroinflammation and dopaminergic neurodegeneration by suppressing the HMGB1-RAGE-NF-kappaB axis in Parkinson's disease.",
+    "journal": "Brain, behavior, and immunity",
+    "impact_factor": 7.6,
+    "abstract": "Parkinson's disease (PD) is characterized by the progressive loss of dopaminergic neurons in the substantia nigra pars compacta and persistent neuroinflammation. Although stem cell-based therapies have shown therapeutic potential, effective control of the inflammatory niche in the diseased brain is critical for improving their therapeutic efficacy. This study investigated whether human nasal turbinate derived neural crest stem cells (hNTSCs) protect dopaminergic neurons by regulating microglia-mediated inflammation through the high mobility group box 1 (HMGB1)-Receptor for advanced glycation end products (RAGE)-nuclear factor kappa B (NF-kappaB) signaling pathway. In vitro, hNTSC co-culture reduced 1-methyl-4-phenylpyridinium (MPP(+))-induced microglial activation and HMGB1 expression in Human microglial clone 3 (HMC3) cells. Conditioned medium from MPP(+)-stimulated microglia increased RAGE expression and NF-kappaB phosphorylation in induced pluripotent stem cell (iPSC)-derived dopaminergic neurons, whereas conditioned medium from hNTSC-co-cultured microglia attenuated these changes. In 9-month-old male mice with 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP)-induced parkinsonism, hNTSC transplantation reduced microglial activation and HMGB1 expression in the substantia nigra. Treatment also decreased RAGE expression and the p-NF-kappaB/NF-kappaB ratio, preserved tyrosine hydroxylase-positive dopaminergic neurons, and improved motor performance in open-field and rotarod tests. These findings indicate that hNTSCs reduce microglia-mediated neuroinflammation and dopaminergic neuronal damage, at least in part, by suppressing the HMGB1-RAGE-NF-kappaB signaling pathway. hNTSCs may provide a cell-based therapeutic approach for modulating the inflammatory lesion environment in PD.",
+    "date": "2026 Nov 23",
+    "pmid": "43072540",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072540/"
+  },
+  {
+    "title_en": "Reported ICD Codes and Reproducibility of the Transient Ischemic Attack Phenotype in Parkinson's Disease.",
+    "title_zh": "Reported ICD Codes and Reproducibility of the Transient Ischemic Attack Phenotype in Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 22",
+    "pmid": "43069675",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43069675/"
+  },
+  {
+    "title_en": "Six Years after the Storm: Drawing the First Line on COVID-19 and Parkinson's Disease.",
+    "title_zh": "Six Years after the Storm: Drawing the First Line on COVID-19 and Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "Six years after the SARS-CoV-2 outbreak, we revisit the fear of a post-COVID parkinsonism wave, echoing encephalitis lethargica after the 1918 pandemic, through two questions. First, is the infection a risk factor for de novo Parkinson's disease (PD)? Epidemiology reveals no robust signal, yet pathological, imaging, and experimental evidence shows the virus targets the olfactory-brainstem axis, sustains neuroinflammation, promotes alpha-synuclein aggregation, and leaves a dopaminergic footprint. We hypothesize an inflammation-driven, rather than directly cytopathic, mechanism in vulnerable individuals, with persistent post-COVID hyposmia as a candidate risk marker. As the PD prodrome outlasts available follow-up, this question remains open. Second, does infection alter the trajectory of established PD? Motor and non-motor worsening during and shortly after COVID-19 is consistently demonstrated. However, accelerated neurodegeneration remains unproven. Neither alarm nor reassurance is warranted, but long-term, prospective, harmonized cohorts enriched for hyposmia and characterized with alpha-synuclein seed amplification assays, neurofilament light chain, and dopamine transporter imaging are needed. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 22",
+    "pmid": "43068913",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068913/"
+  },
+  {
+    "title_en": "Targeted High-Fidelity Sequencing Identifies CCG Interruptions as Critical Determinants of Spinocerebellar Ataxia Type 8 Pathogenicity.",
+    "title_zh": "Targeted High-Fidelity Sequencing Identifies CCG Interruptions as Critical Determinants of Spinocerebellar Ataxia Type 8 Pathogenicity.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Spinocerebellar ataxia type 8 (SCA8) is caused by a heterozygous (CTG.CAG)n repeat expansion in the two overlapping genes ATXN8OS/ATXN8 on chromosome 13q21, and its pathogenicity has been debated for more than 20 years. METHODS: ExpansionHunter was used to screen ATXN8OS-oriented repeat expansions in short-read whole-genome sequencing data from 14,130 probands and 4307 healthy controls. Suspected expansions were validated by long-range polymerase chain reaction-based targeted high-fidelity (HiFi) sequencing, which also defined the normal allele range in 624 healthy individuals and characterized an independent replication cohort of 26 genetically confirmed SCA8 probands. Co-occurring pathogenic or likely pathogenic (P/LP) variants were screened in the SCA cohorts. RESULTS: Targeted HiFi sequencing identified 207 samples with expanded repeats (range 71-1015) and 13 samples with intermediate repeats (range 59-70). No significant differences in carrier frequency or repeat size were observed among disease groups or between disease groups and controls, nor was a relationship observed between repeat size and age at onset. Sequence architecture analysis showed that 16.9% of expanded alleles were interrupted, with the four most common interruption types being CAG, CTT, CTC, and CCG, which was restricted to SCA patients and lay within the 100 to 300 repeat range. The majority of ATXN8OS expansion-positive SCA patients without CCG interruptions harbored co-occurring ataxia-related P/LP variants, whereas those with CCG interruptions carried no such variants. CONCLUSIONS: Our findings demonstrate that CCG repeat interruptions, not repeat length, are the primary determinants of SCA8 pathogenicity, shedding new light on the long-standing debate over its clinical causality. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 22",
+    "pmid": "43068882",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068882/"
+  },
+  {
+    "title_en": "Correction to \"Small Strokes, Big Impact: Excessive Mortality After Acute Ischemic Stroke in Parkinson's Disease\".",
+    "title_zh": "Correction to \"Small Strokes, Big Impact: Excessive Mortality After Acute Ischemic Stroke in Parkinson's Disease\".",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 22",
+    "pmid": "43068878",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068878/"
+  },
+  {
+    "title_en": "Responder Analysis of the Therapeutic Effect of Magnetic Resonance-Guided Focused Ultrasound Thalamotomy on Essential Tremor Correlates with Functional Improvement.",
+    "title_zh": "Responder Analysis of the Therapeutic Effect of Magnetic Resonance-Guided Focused Ultrasound Thalamotomy on Essential Tremor Correlates with Functional Improvement.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Outcomes of focused ultrasound thalamotomy (ventral intermediate nucleus focused ultrasound [Vim-FUS]) for essential tremor are usually reported as group-level tremor reductions, which may not reflect individual improvements in activities of daily living (ADL). OBJECTIVE: The aim was to identify tremor amplitude thresholds defining functionally relevant individual response. METHODS: Eighty-four patients were assessed at baseline and 3 months after Vim-FUS using blinded video ratings of hand tremor amplitude (rest, postural, wing beating, intention) and the Essential Tremor Rating Assessment Scale. Linear mixed-effects models examined associations between tremor components and ADL impairment. Nonlinear modeling identified ADL-relevant amplitude thresholds. RESULTS: Treated-side intention tremor was the only component independently associated with residual ADL impairment. Categories based on this amplitude comprised full response (<0.5 cm, n = 42), partial response (0.5-<2 cm, n = 39), and nonresponse (>/=2 cm, n = 3). CONCLUSIONS: Intention tremor amplitude is a key indicator of functional outcome after Vim-FUS. These thresholds provide clinically meaningful criteria for individual response classification, warranting further validation. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 22",
+    "pmid": "43068867",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068867/"
+  },
+  {
+    "title_en": "From Variant Catalogue to Clinical Infrastructure: The LRRK2 Browser and the Interpretation Gap in Parkinson's Disease.",
+    "title_zh": "From Variant Catalogue to Clinical Infrastructure: The LRRK2 Browser and the Interpretation Gap in Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 22",
+    "pmid": "43068857",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068857/"
+  },
+  {
+    "title_en": "LRRK2 in Focus: A Global Browser Linking Genetic Diversity to Functional Effects.",
+    "title_zh": "LRRK2 in Focus: A Global Browser Linking Genetic Diversity to Functional Effects.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: LRRK2 (leucine-rich repeat kinase 2) variants are major contributors to Parkinson's disease (PD). Many pathogenic variants increase kinase activity, underscoring the value of functional assays in nominating therapeutic targets such as kinase inhibitors. OBJECTIVE: The objective of this study was to develop an interactive resource that provides functional context and ancestry-specific variant frequencies. METHODS: Genetic data were analyzed for 116,923 individuals (71,905 PD, 45,018 controls) from the Global Parkinson's Genetics Program (GP2) and integrated with clinical and in vitro biochemical kinase activity information. RESULTS: The LRRK2 Browser (http://gp2.org/lrrk2browser) displays genetic data for 22,172 LRRK2 variants (1031 exonic, 12 disease-associated) across 11 populations and functional data for 179 variants. Clinical annotations include age, age at onset, and family history of PD. CONCLUSIONS: The publicly available LRRK2 Browser represents an open-access resource to support LRRK2 variant interpretation. It aims to enhance the translational potential of genetic and functional data for precision medicine and the implementation of gene-targeted therapies in diverse populations. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 20",
+    "pmid": "43065274",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43065274/"
+  },
+  {
+    "title_en": "Investigation of Parkinsonism-Associated Genes in a Large Cohort of Individuals with Early-Onset or Familial Predominant Parkinsonism.",
+    "title_zh": "Investigation of Parkinsonism-Associated Genes in a Large Cohort of Individuals with Early-Onset or Familial Predominant Parkinsonism.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: A study of a large cohort, including early-onset or familial patients with Parkinson's disease (PD), has deciphered the contribution of known PD genes. However, many other genes, thereafter labeled parkinsonism-associated genes (PAG), are associated with other neurological conditions in which parkinsonism is sometimes reported. OBJECTIVE: The aim was to evaluate the contribution of these genes in patients with predominant parkinsonism. METHODS: We performed whole-exome sequencing in a cohort of 1488 probands with early-onset (here defined by an age at onset <45) or familial predominant parkinsonism (1756 in total) who did not have a pathogenic variant in seven known PD genes (GBA1, LRRK2, PARK7, PINK1, PRKN, SNCA, VPS35). One hundred eighteen PAGs were selected for the analysis based on their assessment by experts in three different consortia (Genomics England PanelApp, PanelApp Australia, International Genetic Nomenclature in Movement Disorders Study Group). Pathogenic variants were extracted from these genes according to the criteria of the American College of Medical Genetics. RESULTS: Eighty-one probands (5.4%) carried a pathogenic variant of one PAG. Clinical review (available for 71/81 probands) revealed that the phenotype was compatible with the variant in 91.5% (65/71) of probands. Thirty-seven genes were considered disease causing. Among them, six (ATP13A2, ATXN2, FIG4, GCH1, PLA2G6, PPP2R5D) accounted for a large proportion of probands with a compatible phenotype (26/65, 40.0%). CONCLUSIONS: Our results indicate that PAGs would account for about 5% of patients with early-onset or familial predominant parkinsonism not mutated for known PD genes, and that clinical evaluation is essential to establish causality. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 20",
+    "pmid": "43061766",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43061766/"
+  },
+  {
+    "title_en": "Reply to: \"Removing a Risk-Factor Label Is Not an Intervention That Prevents Parkinson's Disease\".",
+    "title_zh": "Reply to: \"Removing a Risk-Factor Label Is Not an Intervention That Prevents Parkinson's Disease\".",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 19",
+    "pmid": "43059135",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43059135/"
+  },
+  {
+    "title_en": "Objective Predictors of Visual Quality of Life in Parkinson's Disease.",
+    "title_zh": "Objective Predictors of Visual Quality of Life in Parkinson's Disease.",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND/OBJECTIVES: The goal was to identify drivers of visual disability in Parkinson's disease (PD). METHODS: Participants with PD (n = 25) and controls (n = 11) completed the National Eye Institute Visual Function Questionnaire (VFQ-25) and the Convergence Insufficiency Symptom Survey (CISS), underwent ophthalmologic examination, and high-resolution binocular eye tracking of vergence and gaze-holding. Predictive models were evaluated using clinic-only and combined clinic + eye-tracking approaches. RESULTS: PD participants had lower VFQ-25, higher CISS scores, and the deficits centered on near activities and mental health. Eye tracking showed delayed vergence initiation, reduced gain, and greater gaze instability. Near-point convergence (NPC) and eye-tracking metrics correlated with VFQ-25 and CISS scores. Predictive performance was evident with clinical measures alone and improved with added eye-tracking variables. CONCLUSIONS: Visual disability in PD is strongly linked to convergence insufficiency and gaze instability. NPC, particularly when paired with eye tracking, may be a practical marker of patient-reported visual outcomes. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 19",
+    "pmid": "43057865",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057865/"
+  },
+  {
     "title_en": "Pharmacological inhibition of SGK1 reprograms alpha-synuclein-induced neuroinflammation and protects dopaminergic neurons in a Parkinson's disease mouse model.",
     "title_zh": "Pharmacological inhibition of SGK1 reprograms alpha-synuclein-induced neuroinflammation and protects dopaminergic neurons in a Parkinson's disease mouse model.",
     "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
@@ -110,6 +330,46 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43077826/"
   },
   {
+    "title_en": "Fluvoxamine exerts neurorestorative effects via the Sigma-1 receptor in two mouse models of dopaminergic degeneration.",
+    "title_zh": "Fluvoxamine exerts neurorestorative effects via the Sigma-1 receptor in two mouse models of dopaminergic degeneration.",
+    "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+    "impact_factor": 6.9,
+    "abstract": "The selective serotonin reuptake inhibitor fluvoxamine has high binding affinity for the Sigma-1 receptor, an intracellular chaperone protein modulating neuroplasticity and pro-survival pathways. We set out to examine the effects of fluvoxamine in mouse models of dopaminergic degeneration driven by neurotoxin-induced damage or seeded alpha-synuclein aggregation. In mice with unilateral 6-hydroxydopamine lesions, five weeks of daily treatment with fluvoxamine at the doses of 0.3 or 20 mg/kg/day gradually restored contralateral forelimb use and partially protected nigral dopaminergic neurons while reducing the number of phagocytically activated microglia. In addition, the larger dose significantly increased the density of dopaminergic fibers in the dopamine-depleted striatum. These beneficial effects were absent in Sigma-1 receptor knockout mice. We next evaluated the 20 mg/kg dose in mice inoculated with preformed alpha-synuclein fibrils in the striatum, starting treatment one month post-surgery and administering it daily for four months. Although fluvoxamine did not alter the formation of alpha-synuclein inclusions, it promoted a regenerative response in the nigrostriatal pathway, increasing dopaminergic fiber density in the depleted striatum and markedly reducing the number of activated microglia in the substantia nigra. The results from both parkinsonian models demonstrate that fluvoxamine treatment stimulates fiber regrowth in the damaged nigrostriatal system while inhibiting microglial overactivation. These findings support Sigma-1 receptors as a potential target for disease-modifying therapies in Parkinson's disease and point to fluvoxamine as a relevant repurposing candidate.",
+    "date": "2026 Nov 20",
+    "pmid": "43063532",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43063532/"
+  },
+  {
+    "title_en": "Employing Microelectrode Arrays and Optogenetics to Interrogate Neural Networks in Neurodegenerative Disease Organoid Models.",
+    "title_zh": "Employing Microelectrode Arrays and Optogenetics to Interrogate Neural Networks in Neurodegenerative Disease Organoid Models.",
+    "journal": "Progress in neurobiology",
+    "impact_factor": 6.1,
+    "abstract": "Neurodegenerative diseases are characterized by progressive neuronal dysfunction or loss and are traditionally mechanistically studied in vivo by applying a variety of non-human model systems. Human stem cell-derived 2D and 3D neuronal cultures and organoids are emerging as valuable complementary systems for in vitro modeling of human disease-relevant processes at molecular, cellular and network-levels as they increasingly offer more detailed, physiologically relevant context. The ability to genetically manipulate and rapidly scale these platforms for high-throughput analysis and drug screening makes them a vital component for advancing new therapeutic interventions. Perhaps the greatest accelerators of these neural stem cell technologies are functional interrogation tools such as microelectrode arrays (MEAs), optical electrophysiology, and optogenetic stimulation, which are transforming how neuronal activity is measured and manipulated in vitro. This review explores how emerging tools for measuring connectivity, excitability, and synaptic dynamics are integrated into high temporal and spatial-resolution studies to connect molecular pathology to systems-level behavior and drive therapeutic discovery in neurodegenerative disease.",
+    "date": "2026 Nov 23",
+    "pmid": "43072643",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072643/"
+  },
+  {
+    "title_en": "Aging impairs CX3CL1 neuroprotection in alpha-synuclein-induced Parkinson's disease pathology.",
+    "title_zh": "Aging impairs CX3CL1 neuroprotection in alpha-synuclein-induced Parkinson's disease pathology.",
+    "journal": "GeroScience",
+    "impact_factor": 5.4,
+    "abstract": "Parkinson's disease (PD), the second most prevalent movement disorder, is pathologically defined by the accumulation of alpha-synuclein (alpha-syn), loss of dopaminergic neuron and inflammation in the substantia nigra pars compacta. The neuronally expressed chemokine CX3CL1 (fractalkine, FKN), when delivered as the soluble form (sFKN) via AAV-mediated overexpression, protects dopamine neurons in several animal models of PD. Since aging is a major risk factor for PD, we examined the effects of sFKN overexpression in both young and aged PD models. To model PD, young (3-month) and aged (15-month) male F344 rats received unilateral intracranial injections of recombinant adeno-associated virus serotype 9 (rAAV9) encoding either human wild-type alpha-synuclein (alpha-syn) or green fluorescent protein (GFP). Motor performance was evaluated at baseline, 1 month, and 2 months post-injection. Behavioral deficits and neuropathological changes were compared across treatment and age groups. CX3CL1 involvement in PD-related neuroinflammation was assessed using immunohistochemistry and biochemical analyses and bulk RNA-seq was used to characterize transcriptomic changes. We found that sFKN rescued both motor deficits and dopaminergic neuron loss in young PD animals but not in aged animals. Analysis of the transcriptomics revealed age-dependent alterations in inflammatory, immune, and neurogenic signaling in response to sFKN treatment. In conclusion, while sFKN effectively ameliorates behavioral deficits and dopaminergic neurodegeneration in young PD animals, its protective effects are lost in aged animals. These findings emphasize the necessity of rigorous age-inclusive preclinical evaluation and suggest that targeting CX3CL1 signaling alone may be insufficient as a therapeutic strategy in age-related neurodegenerative disease.",
+    "date": "2026 Nov 23",
+    "pmid": "43073500",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43073500/"
+  },
+  {
+    "title_en": "Potential Central Neuroprotective and Peripheral Intestinal Homeostasis-Regulating Effects of Jiuwei Xifeng Granules in MPTP-Induced Parkinson's Disease Mice.",
+    "title_zh": "Potential Central Neuroprotective and Peripheral Intestinal Homeostasis-Regulating Effects of Jiuwei Xifeng Granules in MPTP-Induced Parkinson's Disease Mice.",
+    "journal": "Journal of ethnopharmacology",
+    "impact_factor": 5.4,
+    "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Jiuwei Xifeng Granules (JXG) is a traditional Chinese medicine formula made from nine herbs, which include: Gastrodiae Rhizoma, Rehmanniae Radix Praeparata, Gentianae Radix Et Rhizoma, etc. The formula is generally used to nourish yin and tonify the kidney, calm the liver and stop wind, resolve phlegm, and soothe the mind. Clinically, it is mainly used to treat pediatric tic disorders caused by kidney yin deficiency and liver wind stirring, but its potential in treating Parkinson's disease remains untapped and is worthy of further exploration. AIM OF THE STUDY: In a 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP)-induced PD mouse model, the neuroprotective effects of JXG and its possible molecular signaling pathways in PD mice were investigated. MATERIALS AND METHODS: An MPTP-induced PD mouse model was used, and a control group, a model group, low- and high-dose JXG groups, and an L-Dopa positive control group were set up. The effects of JXG were evaluated through behavioral studies, immunohistochemistry, immunofluorescence, Western blot, transcriptome sequencing, 16S rRNA sequencing, and untargeted metabolomics. RESULTS: Motor dysfunction in MPTP mice can be improved by JXG, TH-positive neurons in the substantia nigra can be protected, abnormal alpha-syn aggregation can be reduced, and microglial activation can be inhibited. The dopaminergic synapse was suggested by transcriptome sequencing to be one of the core enriched pathways; after JXG intervention, p-ERK and p-CREB levels rebounded, and the protein expression of VMAT2, DAT, and Drd2 was synchronously upregulated, suggesting a potential association between the ERK-CREB signaling axis and the modulation of dopaminergic synaptic function by JXG. MPTP induced motor dysfunction, as well as colonic damage. At the peripheral level, JXG alleviated colonic barrier damage, inhibited colonic iNOS, TNF-alpha, and IL-6 mRNA expression, and was associated with alterations in the dysregulated gut microbiota and the recovery of arginine and proline metabolism. Furthermore, JXG improved the oxidative-inflammatory imbalance in both gut and brain tissues by lowering MDA and increasing GSH. CONCLUSION: The multi-target anti-PD effects of JXG are manifested as concurrent central dopaminergic neuroprotection and peripheral gut homeostasis improvement. Nevertheless, the causal relationship between the ERK-CREB signaling axis and synaptic proteins, as well as the exact gut-brain interaction mechanisms, still need further verification.",
+    "date": "2026 Nov 22",
+    "pmid": "43068803",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068803/"
+  },
+  {
     "title_en": "Rational Design of Benzofuran-Linked Isatin Derivatives as MTDLs Targeting MAO-B and Cholinesterases: Synthesis, in silico Insights, and Neuroprotection Studies.",
     "title_zh": "Rational Design of Benzofuran-Linked Isatin Derivatives as MTDLs Targeting MAO-B and Cholinesterases: Synthesis, in silico Insights, and Neuroprotection Studies.",
     "journal": "Drug design, development and therapy",
@@ -118,5 +378,25 @@
     "date": "2026",
     "pmid": "43080771",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43080771/"
+  },
+  {
+    "title_en": "Prevent cognitive decline in GBA1-associated Parkinson's disease using prasinezumab (PreCoDe): Rationale, design and cognitive endpoint for a proof-of-concept trial.",
+    "title_zh": "Prevent cognitive decline in GBA1-associated Parkinson's disease using prasinezumab (PreCoDe): Rationale, design and cognitive endpoint for a proof-of-concept trial.",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "Cognitive decline represents a frequent and devastating complication of Parkinson's disease (PD) with no modifying treatments available so far. People with PD carrying a GBA1 mutation (PD(GBA1)) have a more severe course of the disease with rapid cognitive decline than idiopathic PD. Post-mortem and CSF biomarker studies support the hypothesis that this accelerated cognitive deterioration in PD(GBA1) is primarily driven by a greater burden of cortical alpha-synuclein pathology. PD(GBA1) show more extensive limbic and neocortical Lewy body pathology, while concomitant Alzheimer's pathology appears relatively limited. Similar findings have been reported in people with dementia with Lewy bodies carrying GBA1 mutations who represent a clinical and histopathological continuum to PD. We therefore hypothesize that treatment with prasinezumab, an alpha-synuclein-targeting antibody, could be effective in slowing cognitive decline in PD(GBA1). We describe a multicentre, randomized, double-blind, placebo-controlled proof-of-concept clinical trial to investigate if prasinezumab leads to a measurable delay of cognitive decline over a treatment duration of  approximately 2 years in PD(GBA1) (PreCoDe; https://clinicaltrials.gov/study/NCT07055087, EU-CT NUMBER 2024-513496-40-00). We introduce a new cognitive endpoint, the PD Cognitive Composite Score (PDCCS).",
+    "date": "2026 Nov 23",
+    "pmid": "43070417",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43070417/"
+  },
+  {
+    "title_en": "Surveying concerns about the future in people with Parkinson's disease.",
+    "title_zh": "Surveying concerns about the future in people with Parkinson's disease.",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "BackgroundPeople with Parkinson's disease (PD) experience substantial psychosocial burden, but the extent of their concern about the future is not well characterized.ObjectiveThe objective of the present study is to characterize concerns about the future among people with PD (PwP), with an emphasis on the clinical and demographic correlates of future-oriented concerns.MethodsA survey in the online Fox Insight study platform asked PwP to rate their degree of concern about the future across seven domains: quality of life, disease progression, healthcare needs, social relationships, financial responsibilities, stigma, and specific symptoms. Relationships among uncertainty and demographic and clinical features, such as age of onset, gender, and disease severity, were examined. Latent class analysis was conducted to identify patterns of fear/uncertainty.ResultsAmong 3372 respondents, concerns about the future were common and spanned cognitive, functional, social, and symptom-related domains. Concerns about future cognitive impairment, independence, mobility, and disease progression were most prominent. Women and individuals with young-onset PD reported higher levels of concern than other groups. Latent class analysis revealed two clear patterns, including a high-concern subgroup with elevated worry across nearly all domains. Fewer than half of respondents had discussed these concerns with a healthcare professional.ConclusionFuture-related concerns are common among PwP but is not routinely explored in clinical care. Greater attention to these concerns, especially for young-onset individuals and women, may help clinicians offer more timely and supportive guidance.",
+    "date": "2026 Nov 23",
+    "pmid": "43070376",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43070376/"
   }
 ]
