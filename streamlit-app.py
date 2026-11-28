@@ -2,6 +2,7 @@ import streamlit as st
 from openai import OpenAI
 import os
 import sys
+import base64
 from pathlib import Path
 
 # 将 src 目录加入路径，以便导入 daily.py
@@ -14,10 +15,15 @@ APP_DIR = Path(__file__).resolve().parent
 
 
 def show_local_image(filename: str):
-    """以图片字节加载资源，避免部署环境对相对文件路径的解析失败。"""
+    """将图片内嵌到页面，避免图片资源请求加载失败。"""
     image_path = APP_DIR / "images" / filename
     if image_path.is_file():
-        st.image(image_path.read_bytes(), use_container_width=True)
+        encoded = base64.b64encode(image_path.read_bytes()).decode("ascii")
+        st.markdown(
+            f'<img src="data:image/png;base64,{encoded}" '
+            'style="width:100%;height:auto" alt="PD科学">',
+            unsafe_allow_html=True,
+        )
         return True
     return False
 
