@@ -2,12 +2,24 @@ import streamlit as st
 from openai import OpenAI
 import os
 import sys
+from pathlib import Path
 
 # 将 src 目录加入路径，以便导入 daily.py
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "src"))
 import daily
 import knowledge_base as kb
 import analytics
+
+APP_DIR = Path(__file__).resolve().parent
+
+
+def show_local_image(filename: str):
+    """以图片字节加载资源，避免部署环境对相对文件路径的解析失败。"""
+    image_path = APP_DIR / "images" / filename
+    if image_path.is_file():
+        st.image(image_path.read_bytes(), use_container_width=True)
+        return True
+    return False
 
 # ========== 1. 页面配置 & UI 美化 ==========
 st.set_page_config(
@@ -437,11 +449,9 @@ with col_mid:
 
 # ---------- 右栏：项目信息 ----------
 with col_right:
-    if os.path.exists("images/PD-science-logo.png"):
-        st.image("images/PD-science-logo.png", use_container_width=True)
+    show_local_image("PD-science-logo.png")
 
-    if os.path.exists("images/PD-science-wechat-official-account.png"):
-        st.image("images/PD-science-wechat-official-account.png", use_container_width=True)
+    if show_local_image("PD-science-wechat-official-account.png"):
         st.caption("扫码关注 PD科学 公众号")
 
     st.markdown(t("about_text"))
