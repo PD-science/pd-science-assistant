@@ -5,6 +5,7 @@ import re
 import requests
 from datetime import datetime, timedelta
 import pandas as pd
+import httpx
 from Bio import Entrez
 from Bio import Medline
 
@@ -43,7 +44,13 @@ def get_deepseek_client():
     if api_key and api_key != "sk-dummy":
         try:
             from openai import OpenAI
-            return OpenAI(api_key=api_key, base_url="https://api.deepseek.com")
+            # 本机环境可能遗留 SOCKS_PROXY；未安装 socksio 时 OpenAI 客户端会
+            # 在初始化阶段失败。文献翻译直接使用 HTTPS，避免该无关代理阻断。
+            return OpenAI(
+                api_key=api_key,
+                base_url="https://api.deepseek.com",
+                http_client=httpx.Client(trust_env=False),
+            )
         except: return None
     return None
 

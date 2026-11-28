@@ -144,11 +144,17 @@ st.markdown("""
         font-weight: 700;
         font-size: 0.95rem;
         line-height: 1.4;
-        margin-bottom: 10px;
+        margin-bottom: 5px;
     }
     .paper-title-zh a {
         text-decoration: none;
         color: #1e3a8a;
+    }
+    .paper-title-en {
+        color: #4b5563;
+        font-size: 0.78rem;
+        line-height: 1.4;
+        margin-bottom: 10px;
     }
     .paper-meta {
         display: flex;
@@ -299,11 +305,8 @@ with col_left:
     if recent_papers:
         papers_html = ""
         for paper in recent_papers:
-            # 根据语言选择显示中文或英文标题
-            if st.session_state.lang == "zh":
-                display_title = paper.get("title_zh") or paper.get("title_en", "N/A")
-            else:
-                display_title = paper.get("title_en", "N/A")
+            title_en = paper.get("title_en", "N/A")
+            title_zh = paper.get("title_zh") or title_en
 
             if_val = paper.get("impact_factor", 0)
             journal = paper.get("journal", "N/A")
@@ -312,7 +315,8 @@ with col_left:
             url = paper.get("url", f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/")
 
             card = f'<div class="paper-card">' \
-                   f'<div class="paper-title-zh">📄 <a href="{url}" target="_blank">{display_title}</a></div>' \
+                   f'<div class="paper-title-zh">📄 <a href="{url}" target="_blank">{title_zh}</a></div>' \
+                   f'<div class="paper-title-en">{title_en}</div>' \
                    f'<div class="paper-meta">' \
                    f'<span class="if-badge">IF {if_val}</span>' \
                    f'<span class="journal-tag">📘 {journal}</span>' \
@@ -435,6 +439,10 @@ with col_mid:
 with col_right:
     if os.path.exists("images/PD-science-logo.png"):
         st.image("images/PD-science-logo.png", use_container_width=True)
+
+    if os.path.exists("images/PD-science-wechat-official-account.png"):
+        st.image("images/PD-science-wechat-official-account.png", use_container_width=True)
+        st.caption("扫码关注 PD科学 公众号")
 
     st.markdown(t("about_text"))
 
