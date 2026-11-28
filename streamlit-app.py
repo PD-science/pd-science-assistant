@@ -457,9 +457,6 @@ with col_mid:
 with col_right:
     show_local_image("PD-science-logo.png")
 
-    if show_local_image("PD-science-wechat-official-account.png"):
-        st.caption("扫码关注 PD科学 公众号")
-
     st.markdown(t("about_text"))
 
     st.markdown(t('core_features'))
