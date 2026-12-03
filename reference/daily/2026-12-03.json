@@ -50,6 +50,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43121385/"
   },
   {
+    "title_en": "Whole-genome bisulfite sequencing reveals DNA methylation and regulatory variant landscapes in de novo Parkinson's disease.",
+    "title_zh": "全基因组亚硫酸氢盐测序揭示新发帕金森病中的DNA甲基化与调控变异图谱。",
+    "journal": "EBioMedicine",
+    "impact_factor": 10.8,
+    "abstract": "BACKGROUND: Parkinson's disease (PD) is a common neurodegenerative disorder whose molecular mechanisms remain poorly understood. Although DNA methylation has been implicated in PD pathogenesis, its genome-wide landscape and genetic regulation have not been comprehensively characterised. METHODS: We integrated whole-genome bisulfite sequencing (WGBS) and whole-genome sequencing (WGS) data from 232 patients with de novo PD and 242 matched controls. DNA methylation levels were quantified at 26,280,503 CpG loci, followed by genome-wide mapping of methylation quantitative trait loci (mQTLs). Colocalisation and summary data-based Mendelian randomisation analyses were performed to identify methylation signals involved in PD risk. FINDINGS: We identified 47,586 differentially methylated positions corresponding to 5654 genes enriched in pathways relevant to PD, such as glutamatergic, cholinergic, and dopaminergic synaptic signalling. Genome-wide mQTL analysis revealed extensive genetic regulation of DNA methylation, yielding more than 512 million significant cis-mQTL associations. Integrative analyses further identified loci in which genetic susceptibility to PD may be mediated through DNA methylation and highlighted candidate genes, including SNCA, SLC45A3, NUCKS1, and SLC41A1. INTERPRETATION: Our findings suggest that genetic risk variants may influence PD susceptibility through DNA methylation-mediated regulatory mechanisms. These results expand current understanding of the molecular architecture of PD and provide a resource for prioritising epigenetic biomarkers and therapeutic targets. FUNDING: This study was supported by the Science and Technology Major Project of Hunan Provincial Science and Technology Department (2021SK1010), the Scientific Research Program of FuRong Laboratory (2023SK2099), the National Natural Science Foundation of China (82371274, 82571434), and the Natural Science Foundations of Hunan Province (2024JJ6679, 2024JJ42098).",
+    "date": "2026 Nov 26",
+    "pmid": "43098093",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098093/"
+  },
+  {
     "title_en": "Nanobody-targeted EVs delivering BDNF mRNA re-engage TrkB-TFEB axis and reshape neuro-glial microenvironment in Parkinson's disease therapy.",
     "title_zh": "纳米抗体靶向的细胞外囊泡递送BDNF mRNA重新激活TrkB-TFEB轴并重塑帕金森病治疗中的神经-胶质微环境",
     "journal": "Materials today. Bio",
@@ -68,6 +78,16 @@
     "date": "2026 Nov 30",
     "pmid": "43113773",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43113773/"
+  },
+  {
+    "title_en": "Spatiotemporal organization of chaperone cocondensation drives stepwise disassembly of alpha-synuclein amyloid fibrils.",
+    "title_zh": "分子伴侣共凝聚的时空组织驱动α-突触核蛋白淀粉样纤维的逐步解聚。",
+    "journal": "Nature structural & molecular biology",
+    "impact_factor": 10.1,
+    "abstract": "alpha-Synuclein (alpha-syn) fibrils, a pathogenic hallmark of Parkinson's disease, are pathological aggregates associated with neurodegeneration. The human Hsp70/Hsp40 machinery can disassemble alpha-syn fibrils, yet the mechanism underlying this cooperative activity remains unclear. Here, we show that disaggregation is driven by a spatiotemporally organized hierarchy of cocondensates formed by Hsp40 (DnaJB1) and Hsp70 (Hsc70) on the fibril surface. Bulk disaggregation assays, super-resolution mapping and single-fibril optical trapping reveal that DnaJB1 nucleates condensates that template discrete Hsc70-enriched hotspots where ATP-dependent mechanical rupture occurs. As fragmentation proceeds, these condensates mature and merge into larger liquid-like droplets that engulf and dissolve fibril fragments, visualized by time-lapse microscopy and cryo-electron tomography. Moreover, modulating the condensation propensity of DnaJB1 by mutations markedly influences the disaggregation process; reduced phase separation is accompanied by diminished cocondensation and fibril clearance, whereas enhanced phase separation correlates with more efficient disassembly. Together, these findings support a model in which hierarchical, spatiotemporal condensation contributes to amyloid disassembly and suggest that targeting chaperone condensation may represent a strategy to enhance alpha-syn fibril clearance in Parkinson's disease.",
+    "date": "2026 Nov 26",
+    "pmid": "43099181",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099181/"
   },
   {
     "title_en": "Probiotic Extracellular Vesicles Enable Oral Levodopa Nanodelivery and Gut-Brain-Associated Modulation in Parkinson's Disease.",
@@ -98,6 +118,16 @@
     "date": "2026 Dec 22",
     "pmid": "43118379",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118379/"
+  },
+  {
+    "title_en": "Linker-free immobilization of choline oxidase on synergistic Au-Pt/MXene hybrid interface for enhanced electrochemical choline detection.",
+    "title_zh": "无连接臂的胆碱氧化酶固定在协同Au-Pt/MXene杂化界面上以增强电化学胆碱检测",
+    "journal": "International journal of biological macromolecules",
+    "impact_factor": 8.5,
+    "abstract": "Neurological disorders such as Parkinson's and Alzheimer's diseases are closely linked to neurotransmitter dysregulation, highlighting the urgent need for sensitive and selective electrochemical diagnostic platforms. Conventional biosensors relying solely on natural enzymes or nanomaterial catalysts are limited by poor operational stability and insufficient substrate selectivity. Integrating both components offers a promising route to overcome these constraints. We report a synergistic enzyme-nanocomposite biosensing platform built on co-electrodeposition of AuPt nanoclusters with subsequent 2D MXene assembly on a patterned electrode, enabling linker-free immobilization of choline oxidase (ChOx). This approach affords precise control over film morphology and interfacial properties, while the conductive Au-Pt/MXene scaffold provides abundant functional groups for stable enzyme anchoring without external cross-linkers. The resulting Au-Pt/MXene/ChOx/NF architecture achieves a wide linear detection range (0.001-1000 muM), high sensitivity (238.2 muA mM(-1) cm(-2)), and a low detection limit of 0.1 muM for choline. The biosensor retained >90% of its initial response after 15 days and exhibited high selectivity toward common interferents, including dopamine, serotonin, lactate, and glucose (1 muM each). In artificial cerebrospinal fluid (ACSF), recoveries of 97.6-102.8% with RSDs below 1.54% demonstrated the high precision and robust analytical performance of the biosensor for choline determination. This scalable platform demonstrates strong potential for point-of-care neurotransmitter monitoring and next-generation electrochemical biosensing applications.",
+    "date": "2026 Nov 26",
+    "pmid": "43098235",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098235/"
   },
   {
     "title_en": "Investigating Co-Speech Gesture Production in People with Parkinson's Disease: A Scoping Review.",
@@ -190,6 +220,26 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43104736/"
   },
   {
+    "title_en": "The Role of Mitochondrial Dysfunction in Progressive Supranuclear Palsy.",
+    "title_zh": "线粒体功能障碍在进行性核上性麻痹中的作用。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "Progressive supranuclear palsy (PSP) is a rare, rapidly progressive neurodegenerative parkinsonian disorder and primary four-repeat tauopathy for which no disease-modifying therapies currently exist. Although tau pathology is central to PSP, additional mechanisms are likely to contribute to disease onset and progression. Among these, mitochondrial dysfunction has emerged as a biologically plausible but incompletely defined component of PSP pathophysiology. In this review, we summarize current evidence linking mitochondrial impairment to PSP across human tissue studies, cellular models, and omics-based analyses. Available data indicate quantitative and/or functional abnormalities in the mitochondrial respiratory chain, impaired bioenergetics, and increased oxidative stress. Omics-based studies further suggest possible involvement of additional respiratory chain components, including complex V, although these findings may be influenced by altered cell and tissue composition. Emerging cell-type-resolved studies further indicate that these mitochondrial changes may be highly cell-type-specific in the PSP brain. However, current evidence remains limited and often inconsistent across models and human tissues. Key unanswered questions include the type, neuroanatomical extent, and cell-type distribution of mitochondrial respiratory chain abnormalities in the central nervous system and peripheral tissues, as well as the upstream and downstream mechanistic significance of these changes in PSP pathogenesis, including their relationship to tau pathology. Addressing these questions will require more direct studies in human tissues using cell-type-resolved and spatially informed approaches. Such efforts will be essential for defining the pathogenic relevance of mitochondrial dysfunction in PSP and for evaluating its potential as a therapeutic target. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 26",
+    "pmid": "43098669",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098669/"
+  },
+  {
+    "title_en": "Progressive Supranuclear Palsy-Type Co-Pathology in Synucleinopathies.",
+    "title_zh": "突触核蛋白病中的进行性核上性麻痹型共病病理。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: While Lewy bodies may occur in progressive supranuclear palsy (PSP), PSP neuropathological change (PSP-NC) is seldom investigated as co-pathology in Parkinson's disease (PD) with Lewy body pathology or multiple system atrophy (MSA), leaving its clinicopathological significance unclear. OBJECTIVES: To determine the frequency, distribution, clinical, and neuroimaging correlates of PSP-NC in 23 PD and 19 MSA cases. RESULTS: Six PD cases (26.1%) showed PSP-NC, including two (8.6%) fulfilling Rainwater criteria and four with early-stage pathology; one PD case showed nigral tau astrogliopathy (NITAG). One MSA case (5.2%) met PSP-NC criteria, and two (10.5%) showed NITAG. PSP-NC/NITAG cases tended to be older, with modest clinical effect, mainly falls, and heterogeneous magnetic resonance imaging findings with some cases showing features of PSP. CONCLUSIONS: PSP-NC is likely a late-emerging co-pathology in PD and, less often, in MSA, with subtle clinical impact. These findings inform interpretation of biomarkers and alpha-synuclein-targeted therapeutic trials. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 26",
+    "pmid": "43098668",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098668/"
+  },
+  {
     "title_en": "Decoding the hierarchical architecture of angiogenin and its allosteric disruption by amyotrophic lateral sclerosis-associated mutations using molecular dynamics and network analyses.",
     "title_zh": "解析血管生成素的分层架构及其被肌萎缩侧索硬化相关突变通过变构破坏的分子动力学与网络分析",
     "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
@@ -230,6 +280,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106015/"
   },
   {
+    "title_en": "Downregulation of glycolysis-related transcripts is a shared feature between advanced age and early synucleinopathy.",
+    "title_zh": "糖酵解相关转录物的下调是高龄与早期突触核蛋白病的共同特征。",
+    "journal": "Neurobiology of disease",
+    "impact_factor": 5.6,
+    "abstract": "Aging, the primary risk factor for developing Parkinson's disease (PD), is associated with global decreases in glucose utilization. Nigrostriatal dopamine neurons have a high energy requirement; therefore, metabolic impairments are predicted to play a role in their susceptibility to degeneration. To understand the impact of advanced age on synucleinopathy, we examined glycolysis-related transcripts in young (2 mo) and aged (18 mo) male Fischer 344 rats. Evaluations were conducted during the peak of inclusion formation in the substantia nigra pars compacta (SNc), two months following bilateral intrastriatal injections of either alpha-synuclein preformed fibrils (alpha-syn PFFs) or monomer. Advanced age did not impact the number of pSyn (alpha-syn phosphorylated at serine 129) inclusion-containing nigral neurons or loss of tyrosine hydroxylase immunoreactive (THir) neurons. However, aged rats displayed significantly more compact pSyn inclusions in the SNc, indicative of advanced maturity. In both rats of advanced age and rats with pSyn inclusions, multiple glycolysis-related transcripts were decreased, including Gpi, Pfkm, Aldoa, Tpi1, Pgk1, Pgam1, Eno2 and Pkm. Only Hk2 displayed a trend toward increased expression in both the aged and pSyn-bearing SNc and was observed to be significantly increased in aged rats with pSyn inclusions. Hexokinase 2 (HK2) protein was primarily expressed in microglia but also expressed in pSyn-bearing SNc neurons. These findings suggest that co-occurrent glycolytic deficits associated with aging and pSyn inclusion formation result in metabolically compromised SNc neurons that may attempt to regulate glycolysis via increased HK2 expression.",
+    "date": "2026 Nov 26",
+    "pmid": "43098436",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098436/"
+  },
+  {
     "title_en": "Traditional Herbal Extracts for Parkinson's Disease: A Systematic Review and Meta-analysis of Recent Preclinical Evidence.",
     "title_zh": "传统草药提取物治疗帕金森病：近期临床前证据的系统综述与荟萃分析",
     "journal": "Journal of ethnopharmacology",
@@ -238,6 +298,16 @@
     "date": "2026 Dec 1",
     "pmid": "43119097",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43119097/"
+  },
+  {
+    "title_en": "Practical Clinical Examination Framework for Parkinsonism: Integrating Bedside Phenomenology and Biomarkers.",
+    "title_zh": "帕金森综合征的实用临床检查框架：整合床旁现象学与生物标志物",
+    "journal": "Current neurology and neuroscience reports",
+    "impact_factor": 5.2,
+    "abstract": "PURPOSE OF REVIEW: This review presents a practical framework for the work-up of patients with parkinsonism, including an overview of the appropriate use and interpretation of imaging and biomarkers in this patient population. RECENT FINDINGS: In recent years, new biomarkers have been developed to detect alpha-synuclein in cerebrospinal fluid, skin, and other tissues, and alpha-synuclein biomarkers are now available in clinical practice for the work-up of Parkinson's disease and related disorders. In addition, research is ongoing into neuroimaging techniques to distinguish Parkinson's disease from atypical neurodegenerative parkinsonisms. Important questions remain for the practicing clinician regarding when to pursue advanced neuroimaging or biomarker analysis. In this review we present an overview of the diagnostic work-up of patients with parkinsonism, including a discussion of neurologic exam findings and phenomenology, and an update on available imaging, fluid, and tissue biomarkers. We further provide an assessment of the appropriate clinical contexts in which to consider pursuing imaging and biomarker assessments and how to appropriately interpret the results of such tests.",
+    "date": "2026 Nov 26",
+    "pmid": "43097311",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43097311/"
   },
   {
     "title_en": "MLKL Promotes Inflammatory Reactive Astrocyte Responses Independently of Canonical RIPK3-MLKL Necroptotic Signaling.",
