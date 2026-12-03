@@ -1,5 +1,15 @@
 [
   {
+    "title_en": "Precision phage cocktail improves levodopa response in Parkinson's disease.",
+    "title_zh": "精准噬菌体鸡尾酒改善帕金森病左旋多巴反应",
+    "journal": "iMeta",
+    "impact_factor": 33.2,
+    "abstract": "Levodopa (l-dopa) responsiveness in Parkinson's disease varies widely, and our study links part of this heterogeneity to a gut Enterococcus-phage imbalance. Multi-omics profiling linked poorer responsiveness to higher Enterococcus abundance and lower richness of phages predicted to infect Enterococcus. High-conversion Enterococcus faecalis efficiently decarboxylated l-dopa before absorption, prompting the development of a resistance-guided three-phage cocktail. In A53T transgenic mice, phage treatment reduced microbial l-dopa metabolism, increased systemic drug exposure, restored striatal dopamine-related metabolism, and improved motor performance. These findings identify the Enterococcus-phage axis as a targetable mechanism underlying variable l-dopa response.",
+    "date": "2026 Nov 30",
+    "pmid": "43116199",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116199/"
+  },
+  {
     "title_en": "Tissue reconstruction with generative AI.",
     "title_zh": "使用生成式人工智能进行组织重建。",
     "journal": "Nature methods",
@@ -10,6 +20,26 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43120025/"
   },
   {
+    "title_en": "Why are ketones therapeutically beneficial in brain disorders? Insights from their important physiological role in normal brain development.",
+    "title_zh": "为什么酮体在脑部疾病中具有治疗益处？来自其在正常大脑发育中重要生理作用的启示。",
+    "journal": "Progress in lipid research",
+    "impact_factor": 14.9,
+    "abstract": "The adult human brain is energetically expensive. Current understanding of how the brain meets its energy requirements is glucocentric with the role of ketones (primarily acetoacetate and beta-hydroxybutyrate) widely seen as minor except to avoid energetic collapse caused by hypoglycemia during prolonged fasting or starvation. Yet ketones have important therapeutic benefits in neurological disorders of children and adults that exceed what would be expected from simply being an 'emergency brain fuel'. Our perspective is that the role of ketones as a secondary brain fuel in the adult is a consequence of their importance for normal brain development in humans. In infants, ketones are significant and essential substrates for brain ATP production. They are also the main anabolic substrates for the in-situ synthesis of the brain's structural lipids. To our knowledge, the literature on this topic has not been comprehensively reviewed for at least 40 years. We propose that it is these essential energetic and anabolic roles of ketones in the infant brain rather than their role as a rescue brain fuel in adults that underlies and explains their therapeutic utility in a range of neurological disorders spanning childhood to old age. The importance of ketones for infant brain development implies that they would also have been a key contributor to human brain evolution.",
+    "date": "2026 Nov 30",
+    "pmid": "43110174",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110174/"
+  },
+  {
+    "title_en": "Lithium, water, and the origins of Wolff-Parkinson-White syndrome.",
+    "title_zh": "锂、水与沃夫-帕金森-怀特综合征的起源。",
+    "journal": "The Journal of clinical investigation",
+    "impact_factor": 13.6,
+    "abstract": "Wolff-Parkinson-White Syndrome (WPW) is a congenital arrhythmia condition caused by an abnormal electrical connection bridging the atrium and ventricle. WPW can cause supraventricular tachycardia and, rarely, sudden cardiac death. In this issue of the JCI, Teraoka and colleagues reported the results of an epidemiological study measuring the relationship between WPW diagnoses in children and regional variation in lithium levels in drinking water. They identified higher odds of WPW diagnoses in counties with greater lithium levels in the water in California and validated this association in separate data in New York. These data provide an intriguing association between the development of WPW and exposure to lithium in drinking water, a potentially modifiable risk factor.",
+    "date": "2026 Dec 1",
+    "pmid": "43116550",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116550/"
+  },
+  {
     "title_en": "Pathogenic GRN and rare PSEN1 and SQSTM1 variants in a Chilean dementia cohort.",
     "title_zh": "智利痴呆队列中的致病性GRN及罕见PSEN1和SQSTM1变异。",
     "journal": "Alzheimer's & dementia (New York, N. Y.)",
@@ -18,6 +48,36 @@
     "date": "2026 Oct-Dec",
     "pmid": "43121385",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43121385/"
+  },
+  {
+    "title_en": "Nanobody-targeted EVs delivering BDNF mRNA re-engage TrkB-TFEB axis and reshape neuro-glial microenvironment in Parkinson's disease therapy.",
+    "title_zh": "纳米抗体靶向的细胞外囊泡递送BDNF mRNA重新激活TrkB-TFEB轴并重塑帕金森病治疗中的神经-胶质微环境",
+    "journal": "Materials today. Bio",
+    "impact_factor": 10.2,
+    "abstract": "Clinical translation of mRNA therapeutics for Parkinson's disease (PD) is severely impeded by the blood-brain-barrier, enzymatic degradation, and a lack of cell-specific delivery, while PD progression itself is driven by proteostasis collapse, alpha-synuclein, and ferroptosis. To overcome these barriers, we developed a precision nanomedicine platform by functionalizing extracellular vesicles (EVs) with high-affinity anti-dopamine transporter nanobodies (alphaDAT) for targeted BDNF mRNA delivery (mBDNF@alphaDAT EV) to dopaminergic neurons. The alphaDAT-engineered EVs demonstrated high DAT-binding affinity and enhanced cell-specific uptake. In vivo, systemic administration of mBDNF@alphaDAT EV achieved selective brain enrichment compared to unmodified EVs, maintaining sustained local human BDNF protein expression for up to 7 days. Localized translation of the delivered mRNA re-engaged the paralyzed TrkB-TFEB defense axis, upregulating Cathepsin D to eliminate 56% of toxic phosphorylated alpha-synuclein aggregates (R(2) = 0.76) and suppress nigral ferroptosis. Furthermore, rescued dopaminergic neurons acted as paracrine signaling hubs, successfully reprogramming neighboring M1 microglia and A1 astrocytes into neuroprotective M2/A2 phenotypes. This multi-tiered microenvironmental remodeling dismantled chronic neuroinflammation and drove profound motor and cognitive recovery in 6-OHDA-induced PD models. Overall, this study establishes an EV platform that integrates targeted mRNA delivery with multi-tiered intracellular proteostasis rescue and extracellular microenvironmental remodeling, offering a highly viable therapeutic strategy for Parkinson's disease.",
+    "date": "2026 Dec",
+    "pmid": "43107280",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107280/"
+  },
+  {
+    "title_en": "Neuronal O-GlcNAcylation couples exercise-induced metabolic remodeling to dopaminergic neuroprotection.",
+    "title_zh": "神经元O-GlcNAc糖基化将运动诱导的代谢重塑与多巴胺能神经保护相耦合。",
+    "journal": "Molecular psychiatry",
+    "impact_factor": 10.1,
+    "abstract": "Parkinson's disease (PD) is defined by the selective degeneration of nigrostriatal dopaminergic neurons, yet the molecular basis of their survival and degeneration remains unclear. Physical exercise is one of the most robust non-pharmacological interventions shown to slow functional decline in PD, but how physiological activity is translated into cell-intrinsic neuroprotective programs remains unresolved. Here, we identify a neuron-intrinsic O-GlcNAc signaling pathway as an essential mediator of exercise-induced dopaminergic neuron survival. Using a 6-hydroxydopamine mouse model, we show that treadmill exercise enhances O-GlcNAcylation in the substantia nigra (SN), accompanied by upregulation of glutamine-fructose-6-phosphate amidotransferase 1 (GFAT1). This exercise-induced O-GlcNAc remodeling is associated with improved motor performance, preservation of nigral dopaminergic neurons, suppression of NF-kappaB-dependent inflammasome activation and glial reactivity, and restoration of mitochondrial ultrastructure and bioenergetic capacity. Notably, neuron-specific knockdown of O-GlcNAc transferase in the SN abolishes the protective effects of exercise on motor function, dopaminergic neuron integrity, neuroinflammation, and mitochondrial homeostasis, without impairing upstream GFAT1 induction. These findings demonstrate that neuronal O-GlcNAcylation is required for exercise-induced neuroprotection and is associated with the preservation of mitochondrial homeostasis and suppression of inflammatory signaling. Our study positions O-GlcNAc signaling as a mechanistic link between physiological activity and neuronal stress resistance, providing a conceptual framework for exploiting endogenous metabolic pathways to modify disease progression in PD.",
+    "date": "2026 Nov 30",
+    "pmid": "43113773",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113773/"
+  },
+  {
+    "title_en": "Probiotic Extracellular Vesicles Enable Oral Levodopa Nanodelivery and Gut-Brain-Associated Modulation in Parkinson's Disease.",
+    "title_zh": "益生菌细胞外囊泡实现帕金森病口服左旋多巴纳米递送及肠-脑相关调节",
+    "journal": "Advanced healthcare materials",
+    "impact_factor": 9.6,
+    "abstract": "Levodopa (L-DOPA) remains indispensable for Parkinson's disease (PD) therapy, yet conventional treatment primarily restores dopaminergic tone without addressing gut-associated disturbances increasingly implicated in disease progression. Here, we developed L-DOPA-loaded Lacticaseibacillus paracasei-derived extracellular vesicles (LD@LpEVs) by loading L-DOPA into extracellular vesicles (EVs) derived from L. paracasei, creating an oral biogenic nanovesicular formulation that combines drug delivery with the host-interactive properties of probiotic EVs. LD@LpEVs retained vesicular morphology, associated with intestinal epithelial cells, enabled sustained L-DOPA release under simulated intestinal conditions, and showed favorable biocompatibility. In rotenone-induced Parkinsonian zebrafish, oral LD@LpEVs improved exploratory, locomotor, group-dispersion, and mirror-directed behaviors; restored dopamine/serotonin/acetylcholine-related readouts; reduced alpha-synuclein, oxidative, and inflammatory indices; and alleviated intestinal and brain histomorphological abnormalities. Gut microbiome and intestinal transcriptome analyses further revealed coordinated treatment-associated changes in microbial ecology and pathways related to epithelial homeostasis, genome maintenance, stress adaptation, and metabolic regulation. These findings support probiotic EVs as host-interactive oral nanocarriers that combine L-DOPA delivery with broader gut-brain-associated regulation.",
+    "date": "2026 Nov 30",
+    "pmid": "43111407",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111407/"
   },
   {
     "title_en": "Terahertz Field-Induced Destabilization of Ca2+ Coordination Suppresses Ca2+-alpha-Synuclein Binding.",
@@ -40,6 +100,106 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118379/"
   },
   {
+    "title_en": "Investigating Co-Speech Gesture Production in People with Parkinson's Disease: A Scoping Review.",
+    "title_zh": "探究帕金森病患者伴随言语手势产生情况：一项范围综述",
+    "journal": "Neuroscience and biobehavioral reviews",
+    "impact_factor": 7.9,
+    "abstract": "Motor and linguistic deficits in people with Parkinson's Disease (PwP) have been well documented. Gestures are thought to arise from embodied simulations of motor and linguistic representations during speech, yet the use of gesture in the context of speech, or co-speech gestures (CSGs), in PwP is unclear. Therefore, this scoping review aimed to assess what methods have been used to study CSGs in PwP, whether their use is different to healthy controls, and consider implications for cognitive theory and rehabilitation in Parkinson's. Five electronic databases were consulted, and from an initial 605 records, ten were identified. Most studies showed no significant difference in gesture rate or types of gestures used between PwP, with mild to moderate symptoms, and controls. There was, however, some inconsistency which may reflect methodological differences, such as modality of the information to be communicated and the communicative context. Additionally, some findings suggested that PwP may be relying more on visual third person representations rather than motoric simulations when depicting actions through gesture. Although the number of studies was quite small, findings that PwP can still produce different CSG types and use visual compensation to match gesture rate indicate that these are a potential target in communicative rehabilitation. Furthermore, PwP's use of CSGs also provide a method to explore cognitive representations in language and motor function. Ultimately, further research is needed, such as in neuroimaging for PwP's gesture use, longitudinal design, and in those with more severe motor symptoms, to explore changes over disease progression.",
+    "date": "2026 Nov 27",
+    "pmid": "43103610",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103610/"
+  },
+  {
+    "title_en": "Genetic Identification and Implication of RHOT1 and RHOT2 Variants in Dystonia.",
+    "title_zh": "RHOT1和RHOT2变异在肌张力障碍中的遗传鉴定及其意义。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Dystonia is deeply related to mitochondrial dysfunction. Whether RHOT1 and RHOT2, coding mitochondrial Rho GTPase 1 (Miro1) and mitochondrial Rho GTPase 2 (Miro2), respectively, contribute to dystonia pathogenesis is unexplored. OBJECTIVE: The aim was to investigate the roles of RHOT1 and RHOT2 in dystonia. METHODS: Rare variants (minor allele frequency (MAF) < 0.01) of RHOT1 and RHOT2 were analyzed via whole-exome sequencing in 1160 dystonia patients. Fisher's exact test evaluated rare variant enrichment at variant and gene levels. RESULTS: Six ultrarare (MAF < 0.001) RHOT1 missense variants were found in 7 patients (one absent from public datasets, three predicted to be damaging). Twenty-two RHOT2 rare variants (1 splice donor, c.869_869+72del; 21 missense) were detected in 57 individuals (19 ultrarare, 5 absent from public datasets, 14 missense variants predicted to be deleterious). Variant-level analysis revealed RHOT2 p.Glu71Asp and p.Pro586Leu significantly elevated dystonia risk. Gene-based burden analysis demonstrated enrichment of rare and rare damaging RHOT2 variants. CONCLUSIONS: Our findings suggest an association between the Miro family and dystonia. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 30",
+    "pmid": "43113344",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113344/"
+  },
+  {
+    "title_en": "Challenges of Pain in Parkinson's Disease: Results From the OCEAN Study-Additional Post Hoc Sensitivity Analysis.",
+    "title_zh": "帕金森病中疼痛的挑战：OCEAN研究结果——附加的事后敏感性分析。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Nov 30",
+    "pmid": "43109330",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109330/"
+  },
+  {
+    "title_en": "Cup that Shatters Balance: Triggers of Paroxysmal Symptoms in Spinocerebellar Ataxia Type 27B.",
+    "title_zh": "打破平衡之杯：27B型脊髓小脑共济失调阵发性症状的触发因素",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Triggers of paroxysmal episodes remain poorly characterized in spinocerebellar ataxia type 27B (SCA27B). OBJECTIVES: To investigate triggers of paroxysmal episodes, focusing on caffeine, in a large SCA27B cohort. METHODS: We analyzed 177 patients with SCA27B (cohort SPATAX/BIOMOV, Paris Brain Institute). We assessed paroxysmal episodes by clinical interview or telephone calls and compared GAA size, Scale for the Assessment and Rating of Ataxia (SARA) progression rate, age at onset, and sex between patients with/without caffeine-related worsening. RESULTS: Alcohol was the most common trigger (66.2%) followed by caffeine (45.8%). Caffeine sensitivity was unrelated to FGF14/GAA repeat size (P = 0.384), SARA progression rate (P = 0.646), age at onset (P = 0.098), and sex (P = 0.35), though the worsening group tended toward an earlier onset (median 55 vs. 60 years). CONCLUSIONS: Alcohol and caffeine are frequent triggers of paroxysmal symptoms in SCA27B. Caffeine, possibly acting via enhanced glutamatergic activity in impaired Purkinje cells, is a modifiable trigger warranting systematic inquiry. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 29",
+    "pmid": "43108652",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108652/"
+  },
+  {
+    "title_en": "Clinical and Molecular Spectrum of Ultra-Rare Forms of Childhood-Onset Autosomal Recessive Hereditary Spastic Paraplegia.",
+    "title_zh": "儿童期发病的常染色体隐性遗传性痉挛性截瘫超罕见形式的临床与分子谱。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Childhood-onset autosomal recessive hereditary spastic paraplegias (AR-HSPs) are clinically and genetically heterogeneous, yet many ultra-rare subtypes remain poorly characterized. OBJECTIVE: To characterize the motor and neurodevelopmental phenotype of ultra-rare, childhood-onset AR-HSP using standardized outcome measures. METHODS: Fifty patients with genetically confirmed AR-HSP across 24 subtypes underwent standardized assessment at enrollment in a prospective registry; previously characterized subtypes (AP-4-related HSP, SPG11, SPG15, SPG49) were excluded. Cross-sectional data were summarized descriptively; longitudinal change was also assessed. RESULTS: The median age was 7.8 years. Developmental delay (86.0%) was near-universal, whereas lower-limb spasticity, though common (92.0%), was absent at enrollment in 8.0%. Dystonia and ataxia each occurred in 14.0% and 18.0%. The most common subtype was CYP7B1-associated hereditary spastic paraplegia (SPG5). CONCLUSIONS: In ultra-rare AR-HSP, neurodevelopmental features are pervasive and spasticity may emerge later, informing earlier recognition and the design of age-appropriate trial endpoints. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 29",
+    "pmid": "43108575",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108575/"
+  },
+  {
+    "title_en": "Utility of DOPA Decarboxylase as a Biomarker for Lewy Body Disorders.",
+    "title_zh": "多巴脱羧酶作为路易体疾病生物标志物的实用性",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "Lewy body disorders (LBDs), including dementia with Lewy bodies (DLB) and Parkinson's disease (PD), belong to the most common neurodegenerative disorders in the elderly. Yet, clinical diagnosis of LBDs remains challenging due to substantial clinical and pathological overlap to other neurodegenerative diseases, such as Alzheimer's disease (AD) or multiple system atrophy. Biomarkers that could support the diagnostic process for LBDs, for example, dopaminergic imaging techniques or alpha-synuclein seed amplification assays (alphaS-SAA), are costly, are inaccessible, or do not provide continuous outcome measures. In recent years, the protein DOPA decarboxylase (DDC) has been proposed as a promising biomarker for LBDs. Moreover, the development and validation of quantitative immunoassays for its measurement in different biofluids bring us one step closer to its clinical implementation. Nevertheless, our understanding of the observed dysregulation of DDC is still limited. Therefore, several steps need to be taken to allow for the use of DDC in clinical practice. These include, but are not limited to, understanding the cause for DDC dysregulation in LBDs by analyzing DDC in relation to measures of DDC activity and other neurotransmitter systems, and establishing the context of use through validation studies with absolute DDC measurements. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 29",
+    "pmid": "43107780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107780/"
+  },
+  {
+    "title_en": "Aberrant Neuromodulatory Signaling During Motor Execution in the YAC128 Mouse Model of Huntington's Disease.",
+    "title_zh": "亨廷顿病YAC128小鼠模型运动执行过程中异常的神经调节信号传导",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Many patients with Huntington's disease (HD) suffer from motor execution and coordination impairments. Studies in HD-affected people and mouse models have linked these motor symptoms to hyperactive dopamine (DA) and/or glutamate transmission in the early stages of HD, followed by a decline in signaling with disease progression. However, these findings were mostly inferred from indirect methods, and there is a lack of studies that directly assess DA and glutamate signaling during the performance of behavioral tasks in HD, particularly at the premanifest stage prior to overt motor phenotypes. OBJECTIVE: The aim of the study was to measure neuromodulatory striatal activity in vivo during motor learning in the YAC128 mouse model of HD. METHODS: Using fiber photometry, we simultaneously measured neuronal calcium transients and DA or glutamate release in the dorsal striatum of YAC128 mice during string-pulling and open-field tasks. RESULTS: Premanifest (2-3-month-old) YAC128 mice showed altered motor kinematics on the novel string-pulling paradigm in addition to higher DA release than wild-type (WT) controls during string-pulling, whereas manifest YAC128 mice (5-6-month-old) revealed a reduction in DA release. Premanifest YAC128 mice also showed excessive glutamate release in the dorsolateral striatum compared to WT. CONCLUSIONS: Our findings mirror trends found in the literature based on indirect evidence, and this study is the first to combine real-time imaging of striatal DA and glutamate with behavior in an HD rodent model. Identifying altered neuromodulatory signaling patterns that emerge during the execution of specific motor movements is crucial for guiding therapeutic efforts to correct uncontrolled movements in HD. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 28",
+    "pmid": "43106077",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106077/"
+  },
+  {
+    "title_en": "TAK-341 in Multiple System Atrophy: A Randomized, Double-Blind, Placebo-Controlled, Phase 2 Study.",
+    "title_zh": "TAK-341治疗多系统萎缩：一项随机、双盲、安慰剂对照的2期研究。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Multiple system atrophy (MSA) is a rapidly progressing and fatal alpha-synucleinopathy characterized by parkinsonism, ataxia, and severe autonomic dysfunction, with no available therapies to prevent or slow its progression. OBJECTIVES: We evaluated efficacy, pharmacodynamics, and safety of the anti-alpha-synuclein antibody TAK-341 in participants with possible or probable MSA. METHODS: In this multicenter, double-blind, phase 2 study, 158 participants randomly assigned to TAK-341 or placebo (saline) received treatment intravenously every 4 weeks. Primary endpoint was change from baseline to week 52 on the modified Unified Multiple System Atrophy Rating Scale (UMSARS) part I with TAK-341 versus placebo. Analyses were performed using a mixed-effect model with a repeated-measurement approach, using observed-case data. RESULTS: Sixty-five participants completed treatment with TAK-341 and 63 with placebo. Baseline characteristics were balanced between study arms. The majority of participants had a diagnosis of probable MSA (72.6% and 71.6%, respectively). Evaluation of the modified UMSARS part I score at week 52 did not show a statistically significant difference (mean change: TAK-341, 5.1 [SD: 4.42]; placebo, 5.2 [SD: 5.05], P = 0.961). No significant differences were observed in the secondary efficacy outcomes or magnetic resonance imaging assessments between study arms. However, target engagement by TAK-341 was demonstrated by a statistically significant reduction (mean percentage change from baseline) of -38.1% in cerebrospinal fluid levels of free alpha-synuclein at week 52 versus 0.3% with placebo (P = 0.001). TAK-341 was well tolerated, and treatment-emergent adverse events were comparable in both study arms. CONCLUSIONS: Based on these findings, participants with possible/probable MSA did not exhibit differences in disease progression with TAK-341 versus placebo. (c) 2026 Takeda Pharmaceuticals and The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 28",
+    "pmid": "43106059",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106059/"
+  },
+  {
+    "title_en": "The Inherent Variability of alpha-Synuclein Preformed Fibrils.",
+    "title_zh": "α-突触核蛋白预形成纤维的固有变异性。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "alpha-Synuclein (alpha-syn) aggregates are a defining pathological feature of neurodegenerative illnesses such as Parkinson's disease (PD) and multiple system atrophy (MSA). The pathological consequences of alpha-syn aggregates can be studied using fibrils assembled from recombinant alpha-syn, commonly referred to as preformed fibrils (PFF). Although structural variability among alpha-syn PFFs prepared under different conditions has long been recognized, recent studies have demonstrated that replicate PFF preparations formed under identical conditions can also exhibit considerable structural and functional heterogeneity. These findings suggest that stochastic misfolding of alpha-syn into distinct aggregate structures may be a principal driver of disease heterogeneity in the synucleinopathies. However, another potentially more relevant implication is that the inherent variability in alpha-syn PFFs, one of the most frequently used research tools in the synucleinopathy field, needs to be taken into consideration when designing and interpreting experiments to avoid making erroneous conclusions. Although PFF heterogeneity creates potential experimental confounds, it also creates new opportunities, such as the potential for discovering PFFs with structures that accurately recapitulate those found in PD or MSA. This scientific perspectives article outlines why structural variability among alpha-syn PFFs matters, how it can be assessed, and how potential negative consequences of PFF heterogeneity can be avoided or mitigated. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Nov 27",
+    "pmid": "43104736",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104736/"
+  },
+  {
+    "title_en": "Decoding the hierarchical architecture of angiogenin and its allosteric disruption by amyotrophic lateral sclerosis-associated mutations using molecular dynamics and network analyses.",
+    "title_zh": "解析血管生成素的分层架构及其被肌萎缩侧索硬化相关突变通过变构破坏的分子动力学与网络分析",
+    "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+    "impact_factor": 6.9,
+    "abstract": "Mutations in angiogenin (ANG), a secreted ribonuclease belonging to the ribonuclease A (RNase A) superfamily, have been implicated in sporadic and familial amyotrophic lateral sclerosis (ALS) and Parkinson's disease. Although several ALS-linked ANG variants have been characterized, the mechanisms by which they disrupt functional sites and drive neurodegeneration remain unclear. Here, we integrated atomistic molecular dynamics with network analyses to quantify the effects of ALS-associated mutations on conformational stability and long-range intramolecular communication. Global and local stability analyses revealed mutation-specific reshaping of the ANG conformational landscape. Flexibility increased primarily at the receptor-binding site (RBS) and, to a lesser extent, at the nuclear localization signal (NLS) site. Covalent and non-covalent analyses revealed selective destabilization of contacts within the catalytic triad (H13, K40, and H114) and NLS, consistent with local unfolding and disrupted long-range coupling. Furthermore, side-chain dihedral analyses showed rotameric shifts in catalytic residues across multiple mutants, including distal mutants, indicating strong allosteric propagation to the catalytic site. Network analyses revealed a modular communication architecture with a shared backbone of corridor and hotspot residues (C26, K40, N43, L69, C81, D116, and Q117) linking the catalytic, NLS, and RBS. Betweenness centrality (BC) highlighted key hubs (H13, K40, I42-T44, V78-C81, and L115-Q117). The change in BC (DeltaBC) analyses showed mutation-specific rewiring that redistributes communication away from catalytic hubs toward alternative routes, often distant from the mutation site. The mutation-specific network rewiring provides a structural framework for future studies aimed at elucidating how ALS-associated ANG variants influence ribonucleolytic function and nuclear localization.",
+    "date": "2026 Nov 28",
+    "pmid": "43111012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111012/"
+  },
+  {
     "title_en": "COMET: Framework for EEG Short-Form Video Addiction Cross-Subject Classification.",
     "title_zh": "COMET：脑电短视频成瘾跨被试分类框架",
     "journal": "IEEE journal of biomedical and health informatics",
@@ -60,6 +220,16 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43121684/"
   },
   {
+    "title_en": "Aptamers in neurodegenerative disease: Systematic review and computational analysis of aptamer-protein interactions.",
+    "title_zh": "适配体在神经退行性疾病中的应用：系统综述及适配体-蛋白质相互作用的计算分析",
+    "journal": "Molecular therapy. Nucleic acids",
+    "impact_factor": 6.1,
+    "abstract": "Aptamers are short single-stranded nucleic acids or peptides that bind molecular targets with high affinity and specificity, making them promising tools for diagnostics and therapeutics. In neurodegenerative diseases, including Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis, there is an urgent need for sensitive biomarkers and effective disease-modifying therapies. Here, we present a systematic review and meta-analysis of aptamer technologies in neurodegenerative diseases and evaluate trends in aptamer design, molecular targets, chemical modifications, and applications. We identified 139 studies comprising more than 177 aptamers targeting diverse disease-associated molecules. Systematic evolution of ligands by exponential enrichment (SELEX)-based approaches predominated, with DNA aptamers substantially more common than RNA, peptide, or synthetic xeno nucleic acid (XNA) aptamers. The most frequently targeted proteins were amyloid-beta, alpha-synuclein, prion protein, and tau. We further integrated catRAPID-based analyses and aggregation-aware structural modeling to assess published aptamer-protein interactions. These analyses indicate that several aptamers preferentially recognize oligomeric and aggregated protein conformations rather than monomeric species, providing a rationale for selective targeting of disease-associated states. Together, our findings highlight emerging opportunities for computationally guided aptamer discovery and support the development of next-generation diagnostics and therapeutics for neurodegenerative disease.",
+    "date": "2026 Dec 8",
+    "pmid": "43106015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106015/"
+  },
+  {
     "title_en": "Traditional Herbal Extracts for Parkinson's Disease: A Systematic Review and Meta-analysis of Recent Preclinical Evidence.",
     "title_zh": "传统草药提取物治疗帕金森病：近期临床前证据的系统综述与荟萃分析",
     "journal": "Journal of ethnopharmacology",
@@ -78,5 +248,25 @@
     "date": "2027 Feb",
     "pmid": "43122467",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43122467/"
+  },
+  {
+    "title_en": "BAP31 Protects Dopaminergic Neurons in Parkinson's Disease by DJ-1/Nrf2/GPX4 Axis and Suppressing Ferroptosis.",
+    "title_zh": "BAP31通过DJ-1/Nrf2/GPX4轴抑制铁死亡保护帕金森病中的多巴胺能神经元",
+    "journal": "CNS neuroscience & therapeutics",
+    "impact_factor": 5.0,
+    "abstract": "BACKGROUND AND AIM: Parkinson's disease (PD) is a common neurodegenerative disease. A large body of evidence suggests that oxidative stress and ferroptosis play a key role in neuronal death in PD. B-cell receptor-associated protein 31 (BAP31) is a transmembrane protein located on the endoplasmic reticulum membrane that can influence cell fate by regulating mitochondrial fission and fusion, calcium homeostasis, and reactive oxygen species (ROS) production. However, the pathological role and molecular mechanism of BAP31 in PD remain unclear. Therefore, this study aims to elucidate the functional role of BAP31 in PD, reveal its downstream molecular signaling pathways, provide a new theoretical basis for the pathogenesis of PD, and explore potential therapeutic targets. METHOD: In vitro, SH-SY5Y cells were knocked down with BAP31 combined with MPP(+) to detect apoptosis, mitochondrial function, oxidative stress, lipid peroxidation, and iron accumulation. Although focusing on the parkinson disease protein 7 (DJ-1)/nuclear factor erythroid 2-related factor (Nrf2)/glutathione peroxidase 4 (GPX4) signal axis in the mechanism, conditional knockout mice with dopaminergic neuron-specific BAP31 were constructed in vivo, and a PD model was induced by MPTP. Thereafter, behavioral tests and histological analyses of the substantia nigra and striatum were conducted. RESULTS: At the cellular level, BAP31 knockdown significantly enhanced MPP(+)-induced apoptosis, mitochondrial dysfunction, oxidative stress, lipid peroxidation, and intracellular iron accumulation, suggesting that ferroptosis was promoted. Furthermore, BAP31 silencing decreased the expression of DJ-1 and interacted with each other to impair the transcriptional activity of Nrf2 while increasing nuclear translocation and ultimately down-regulate GPX4, a key enzyme in preventing ferroptosis. Finally, in vivo, we determined that BAP31 knockout in dopaminergic neurons aggravated MPTP-induced motor and cognitive deficits, neuronal loss, synaptic damage, and oxidative stress in the substantia nigra and striatum, accompanied by decreased levels of DJ-1 and GPX4 and abnormal Nrf2 activation. CONCLUSION: This study confirms, for the first time, that BAP31 is a key upstream regulator for maintaining redox homeostasis in PD, and that it plays a protective role against ferroptosis by supporting the DJ-1/Nrf2/GPX4 signal axis. This discovery reveals the novelty of BAP31 as a therapeutic target for PD and provides a theoretical basis for intervention strategies targeting the endoplasmic reticulum-related oxidative stress pathway.",
+    "date": "2026 Dec",
+    "pmid": "43108394",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108394/"
+  },
+  {
+    "title_en": "Intrafamilial Phenotypic Divergence in a GBA1-Associated Parkinson's Disease Pedigree With a Co-Inherited LRP10 Variant.",
+    "title_zh": "一个GBA1相关帕金森病家系中伴随LRP10变异共遗传的家系内表型差异",
+    "journal": "CNS neuroscience & therapeutics",
+    "impact_factor": 5.0,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec",
+    "pmid": "43108354",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108354/"
   }
 ]
