@@ -1,0 +1,12 @@
+[
+  {
+    "title_en": "NaV1.7-dependent peripheral sensitization drives chronic pain in Parkinson's disease.",
+    "title_zh": "NaV1.7依赖性外周敏化驱动帕金森病慢性疼痛。",
+    "journal": "JCI insight",
+    "impact_factor": 6.1,
+    "abstract": "Pain is among the most prevalent and disabling nonmotor symptoms of Parkinson's disease (PD), yet its mechanisms remain poorly defined and treatments are limited. Safinamide is one of the few drugs reported to improve PD pain, but the underlying mechanism is unknown. Here, we show that nigrostriatal neurodegeneration produces persistent hyperexcitability of primary sensory neurons associated with dysregulation of the voltage-gated sodium channel NaV1.7. In a brain-restricted 6-hydroxydopamine (6-OHDA) model, small-diameter dorsal root ganglion (DRG) neurons exhibited increased sodium current density, altered voltage-dependent inactivation, and substantial ProTx-II-sensitive NaV1.7 currents. Safinamide inhibited a NaV1.7-dependent component of sensory neuron sodium current and reversed established pain-like behaviors. Pharmacological disruption of NaV1.7 regulation by collapsin response mediator protein 2 (CRMP2) normalized DRG hyperexcitability and reversed mechanical and thermal hypersensitivity, whereas genetic disruption of the NaV1.7 CRMP2 regulatory sequence prevented the development of 6-OHDA-induced pain-like behaviors for up to 30 weeks. Transcriptomic profiling of human PD DRGs revealed limited global transcriptional remodeling with selective alterations in genes associated with sensory neuron excitability. Together, these findings demonstrate that neurodegeneration initiated within the brain is sufficient to drive persistent peripheral sensory neuron dysfunction and identify CRMP2-dependent regulation of NaV1.7 as a therapeutic target for Parkinsonian pain.",
+    "date": "2026 Dec 3",
+    "pmid": "43131085",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131085/"
+  }
+]
