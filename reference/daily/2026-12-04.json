@@ -1,5 +1,75 @@
 [
   {
+    "title_en": "Dopamine reward transients calibrate movement timing via next-trial updates.",
+    "title_zh": "多巴胺奖赏瞬变通过下一试次更新校准运动时序。",
+    "journal": "Nature",
+    "impact_factor": 48.5,
+    "abstract": "Dopamine neurons have seemingly distinct roles in reinforcement(1-3), motivation(4,5) and movement(6,7), and dopamine-modulating therapies relieve symptoms across a puzzling spectrum of neurological and psychiatric symptoms(8). Yet, the relationship among these roles is unclear. Here we show that the tripartite functions of dopamine in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move, a measure of vigour. Using a self-timed movement task, we found that single exposures to dopamine-reward transients (both endogenous and exogenously induced) exerted next-trial updates to movement timing in an unexpected manner. Rather than reinforce specific movement times, dopamine transients quantitatively changed movement timing on the next trial, 10-60 s later, with larger transients leading to earlier movements (and smaller to later), consistent with a stochastic search process that calibrates the frequency of movement. Both abrupt and gradual changes in external and internal contingencies-such as timing criterion, reward content and satiety state-caused changes in the amplitude of dopamine transients that causally altered movement timing. The rapidity and bidirectionality of the next-trial effects are difficult to reconcile with gradual synaptic plasticity, and instead point to more flexible cellular mechanisms, such as dopamine-dependent modulation of neuronal excitability. Our findings shed light on how natural reinforcement, as well as dopamine-related disorders such as Parkinson's disease, could affect behavioural vigour.",
+    "date": "2026 Dec 2",
+    "pmid": "43127041",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127041/"
+  },
+  {
+    "title_en": "A decade of human midbrain-like organoids: advances, discoveries, and future directions in Parkinson's disease modeling and therapy.",
+    "title_zh": "十年人类中脑样类器官研究：帕金森病建模与治疗中的进展、发现及未来方向",
+    "journal": "Experimental & molecular medicine",
+    "impact_factor": 12.9,
+    "abstract": "Over the past decade, human midbrain-like organoids (hMLOs) have emerged as transformative tools for modeling Parkinson's disease (PD), a neurodegenerative disorder affecting millions worldwide. Although traditional rodent models have provided foundational insights, their inability to replicate the full range of human PD pathophysiology hinders progress in understanding disease mechanisms and developing curative therapies. hMLOs, which are derived from human pluripotent stem cells (hPSCs), address this issue by replicating essential structural and functional characteristics of the human midbrain, including the independent production of neuromelanin. This review charts the evolution of hMLO research from early in vitro approaches to current advances. I discuss how hMLOs have enabled unprecedented insights into PD pathogenesis, facilitated high-throughput drug screening, and offered promising prospects for cell replacement therapy. I also highlight innovative developments, such as fusion organoids that model neural circuitry and immune interactions. Despite remarkable progress, challenges remain in improving maturation further and addressing ethical and translational issues. Looking ahead, hMLOs have the potential to replace traditional models, advance personalized and precision medicine, and accelerate the development of curative therapies for PD.",
+    "date": "2026 Dec 2",
+    "pmid": "43126934",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126934/"
+  },
+  {
+    "title_en": "Intermittent fasting as a therapeutic strategy for cognitive impairment: From molecular mechanisms to clinical applications.",
+    "title_zh": "间歇性禁食作为认知障碍的治疗策略：从分子机制到临床应用",
+    "journal": "Pharmacology & therapeutics",
+    "impact_factor": 12.5,
+    "abstract": "Cognitive decline encompasses a spectrum of disorders ranging from subjective cognitive impairment and mild cognitive impairment to dementia and represents one of the greatest therapeutic challenges associated with ageing. Despite advances in understanding the molecular basis of neurodegenerative and vascular cognitive disorders, currently available therapies have limited efficacy, eligibility and applicability. They are not exclusively symptomatic: anti-amyloid monoclonal antibodies can slow cognitive and functional decline in selected patients with early-stage, biomarker-confirmed Alzheimer's disease (AD) and therefore constitute disease-modifying treatments, although they neither halt disease progression nor are effective for all forms of mild cognitive impairment. Consequently, there is increasing interest in interventions that simultaneously target the multiple interconnected mechanisms underlying cognitive deterioration. Intermittent fasting (IF), a dietary intervention characterised by recurring periods of fasting and feeding, has emerged as a promising metabolic strategy for promoting brain resilience and potentially reducing the risk or progression of cognitive decline. Experimental evidence demonstrates that IF induces metabolic switching from glucose to ketone utilisation and activates adaptive signalling pathways involving AMP-activated protein kinase, mechanistic target of rapamycin, sirtuins, autophagy and mitochondrial biogenesis. These responses reduce oxidative stress and neuroinflammation, improve synaptic plasticity, enhance cerebrovascular function and promote neuronal resilience. Recent multi-omics studies further reveal that IF remodels the epigenome, transcriptome and proteome, producing coordinated systems-level adaptations that may underlie its pleiotropic neuroprotective effects. Preclinical studies provide evidence of cognitive and neuropathological benefits, particularly in models of disease susceptibility, metabolic dysfunction and early or established pathology, across models of AD, vascular cognitive impairment, Parkinson's disease and metabolically induced cognitive dysfunction. Although clinical evidence remains limited, emerging trials indicate that IF is feasible and improves cardiometabolic health, neuronal insulin sensitivity, brain-age biomarkers and selected cognitive outcomes, particularly in individuals with metabolic dysfunction or mild cognitive impairment. This review critically evaluates the mechanistic, preclinical and clinical evidence supporting IF as a potential strategy for cognitive health, brain resilience and early cognitive decline, distinguishes IF from caloric restriction, and discusses translational challenges, safety considerations and future research priorities.",
+    "date": "2026 Dec 2",
+    "pmid": "43126217",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126217/"
+  },
+  {
+    "title_en": "Pollen-basket-like mixed-ligand platform enables high-fidelity isolation of microglial extracellular vesicles for Parkinson's disease diagnosis.",
+    "title_zh": "花粉篮状混合配体平台可实现小胶质细胞细胞外囊泡的高保真分离用于帕金森病诊断。",
+    "journal": "Biosensors & bioelectronics",
+    "impact_factor": 10.5,
+    "abstract": "Efficient isolation of specific, functional microglia-derived extracellular vesicles (MDEVs) from blood remains a bottleneck in Parkinson's disease (PD) diagnostics. To overcome limitations of conventional methods, such as low yield, vesicle damage, and nonspecific adsorption, we developed a Stimuli-Responsive Antifouling and Fast-Release Extracellular vesicle Isolation (SAFE) Platform, inspired by honeybee pollen baskets. The platform is a multifunctional molecular system based on a mixed-layer structure, integrating zwitterionic peptides for antifouling and disulfide linkages for glutathione-triggered release on magnetic Fe(3)O(4) cores. Molecular dynamics indicates stronger hydration layers and reduced protein adsorption versus single-component surfaces, enabling TMEM119-targeted capture (86.3%) and rapid release (92.9%) of intact, bioactive MDEVs within 10 min. In a clinical cohort, MDEV-associated alpha-synuclein levels were significantly higher in patients with PD than in healthy controls (p < 0.0001), with an ROC AUC of 0.836. The platform provides a sensitive, non-invasive approach for PD diagnosis and biomarker discovery.",
+    "date": "2026 Nov 27",
+    "pmid": "43126019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126019/"
+  },
+  {
+    "title_en": "Terahertz Field-Induced Destabilization of Ca2+ Coordination Suppresses Ca2+-alpha-Synuclein Binding.",
+    "title_zh": "太赫兹场诱导的Ca2+配位不稳定抑制了Ca2+-α-突触核蛋白结合。",
+    "journal": "Nano letters",
+    "impact_factor": 9.1,
+    "abstract": "Binding of excess Ca2+ to alpha-synuclein promotes its pathological aggregation associated with Parkinson's disease and related synucleinopathies. Disrupting Ca2+-alpha-syn binding therefore offers a promising strategy for suppressing ion-mediated alpha-syn aggregation. Here, we uncover a frequency-selective, THz-driven ion-coordination destabilization mechanism. Specifically, a 10.4 THz field selectively regulates the nonbonded vibrations between bound Ca2+ and carboxylate oxygen, increasing the Ca2+-O separation by approximately 0.1-0.3 A. This nanoscale displacement markedly destabilizes the Ca2+-centered oxygen coordination cage, attenuates local electrostatic confinement, and facilitates the transition of Ca2+ from protein-coordinated states to solvent-exposed and fully dissociated states. This destabilization is reflected in the shortened Ca2+ binding time on alpha-syn, indicating weakened Ca2+-alpha-syn binding. These findings suggest a THz-based physical route for weakening ion-protein interactions, with potential implications for mitigating ion-mediated protein misfolding and aggregation.",
+    "date": "2026 Dec 2",
+    "pmid": "43123020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123020/"
+  },
+  {
+    "title_en": "MOF-Aptamer Memristor for Sensitive Detection of Neuroinflammatory TNF-alpha and Addiction Monitoring.",
+    "title_zh": "用于灵敏检测神经炎症TNF-α和成瘾监测的MOF-适配体忆阻器",
+    "journal": "ACS applied materials & interfaces",
+    "impact_factor": 8.2,
+    "abstract": "Tumor necrosis factor-alpha (TNF-alpha)-induced neuroinflammation is a common pathological feature of many central nervous system diseases, including Alzheimer's disease, Parkinson's disease, depression, and substance use disorders. However, existing detection methods, such as ELISA, are labor-intensive, time-consuming, limited to the laboratory, and poorly suited to continuous dynamic monitoring, whereas conventional electrochemical biosensors often require external signal-processing electronics. In this work, we report a highly sensitive memristive-biosensor based on a MOF-aptamer functional interface for rapid and label-free detection of TNF-alpha by adopting an Ag/MIL-100(Fe)-aptamer/HfO2/FTO sandwich structure. TNF-alpha capture is transduced into measurable changes in resistance states, hysteresis windows, and peak/valley currents. The memristor exhibits stable bipolar nonvolatile resistive switching, good endurance and retention, and low-voltage operation. Using the low-resistance-state resistance as the readout signal, the device achieves a limit of detection of 1.65 pg/mL, a limit of quantification of 5.0 pg/mL, and a dynamic range up to 100 pg/mL, with good specificity and acceptable recovery in plasma and brain homogenate. In a morphine-induced conditioned place preference mouse model, the memristor successfully quantifies TNF-alpha in plasma and medial prefrontal cortex homogenates, showing excellent correlation with ELISA results and capturing withdrawal-associated TNF-alpha elevation. A preliminary 15-day implantation study reveals no obvious histological abnormalities in major organs, supporting its potential for implantable applications. This work provides a rapid, sensitive, label-free, low-voltage, and implantable-compatible platform for neuroinflammation-associated TNF-alpha monitoring, with promise for addiction-related precision medicine and broader applications in neuroinflammatory and neurodegenerative diseases.",
+    "date": "2026 Dec 2",
+    "pmid": "43123695",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123695/"
+  },
+  {
+    "title_en": "The walk ratio as an index of neuromotor control of gait in Parkinson's disease: A validation study using sample entropy.",
+    "title_zh": "步态比率作为帕金森病步态神经运动控制指标：基于样本熵的验证研究。",
+    "journal": "PLOS digital health",
+    "impact_factor": 7.7,
+    "abstract": "Gait speed, the product of step length and frequency, is a paramount index of locomotor health. The walk ratio (WR), conversely, is the ratio of these parameters and has been proposed as an index of neuromotor control. This study aimed to validate the WR as a measure of neuromotor control of gait in Parkinson's disease (PD). Forty-one individuals with mild-to-moderate PD performed the 10-meter and 6-minute walk tests (10MWT and 6MWT). Multiscale Sample Entropy (MSE) of trunk acceleration, critically affected by disorders of motor programming and regulation, was used as the criterion measure of neuromotor control. Bootstrapped ridge linear regression was used to assess the association between WR and MSE, controlling for gait speed, executive function, and motor severity. Specifically, motor severity was quantified using the tremor, PIGD (postural instability and gait difficulty), and bradykinesia subscores from the Unified Parkinson's Disease Rating Scale. A lower (more pathological) WR was robustly associated with a higher (less predictable) anterior-posterior MSE. This finding was consistent for the WR from both the 6MWT and 10MWT. In contrast, low gait speed was associated with high vertical, but not anteroposterior, MSE. Moreover, WR was selectively predicted by the PIGD subscore, whereas the PIGD and bradykinesia predicted gait speed. WR is a valid index of neuromotor control in PD. It predicts the increased anteroposterior MSE of trunk acceleration during walking that reflects impaired gait programming and regulation. By capturing distinct aspects of motor control and clinical gait impairment, WR serves as a complementary, not redundant, measure to gait speed in PD. Trial registration. ClinicalTrials.gov: NCT05904171. Registered 15 June 2023.",
+    "date": "2026 Dec",
+    "pmid": "43123822",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123822/"
+  },
+  {
     "title_en": "NaV1.7-dependent peripheral sensitization drives chronic pain in Parkinson's disease.",
     "title_zh": "NaV1.7依赖性外周敏化驱动帕金森病慢性疼痛。",
     "journal": "JCI insight",
@@ -8,5 +78,35 @@
     "date": "2026 Dec 3",
     "pmid": "43131085",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43131085/"
+  },
+  {
+    "title_en": "TAT-functionalized co-delivery liposomes for improved brain accumulation and neuroprotection in Parkinson's disease.",
+    "title_zh": "用于改善帕金森病脑内蓄积和神经保护的TAT功能化共递送脂质体",
+    "journal": "Colloids and surfaces. B, Biointerfaces",
+    "impact_factor": 5.6,
+    "abstract": "The development of effective nanocarriers for neurological disorders requires efficient cargo encapsulation, controlled delivery, and favorable interactions with biological interfaces. Here, we developed a TAT-functionalized liposomal co-delivery system (A/8P-TLip) for the simultaneous delivery of apigenin and the antioxidant peptide PHWWEYRR (8 P), aiming to improve their delivery and jointly modulate multiple pathological processes associated with Parkinson's disease (PD). TAT functionalization facilitated biological delivery of the liposomal formulation, while co-encapsulation enabled the coordinated delivery of apigenin and 8 P. In alpha-synuclein (alpha-Syn)-challenged neuronal and microglial models, A/8P-TLip reduced abnormal alpha-Syn aggregation, oxidative stress, neuronal apoptosis, and excessive microglial activation. In an alpha-Syn preformed fibril-induced PD rat model, treatment with A/8P-TLip alleviated motor deficits, reduced pathological alpha-Syn accumulation and neuroinflammation, and restored cerebral redox homeostasis. Mechanistic studies further indicated that activation of the BDNF/TrkB signaling pathway contributed to the alleviation of alpha-Syn-triggered neuronal injury by A/8P-TLip. Importantly, the TAT-functionalized liposomes exhibited favorable physicochemical characteristics, biocompatibility, and biosafety, supporting their potential for neurological drug delivery. Collectively, these findings suggest that TAT-functionalized liposomal co-delivery may provide a potential strategy for the combined delivery of apigenin and 8 P in alpha-Syn-associated neurodegeneration. However, the proposed advantages of this co-delivery system and its potential therapeutic applicability require further investigation and validation.",
+    "date": "2026 Nov 27",
+    "pmid": "43125692",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125692/"
+  },
+  {
+    "title_en": "Full-Length Structural Modeling of Mitofusins with AlphaFold Reveals a Novel Cross-Type Dimerization and Insights into Oligomerization.",
+    "title_zh": "线粒体融合蛋白全长结构建模结合AlphaFold揭示新型交叉型二聚化及寡聚化机制见解",
+    "journal": "Journal of chemical information and modeling",
+    "impact_factor": 5.3,
+    "abstract": "Mitochondrial dynamics, involving fission and fusion, are critical for the maintenance, function, distribution, and inheritance of mitochondria, allowing their morphology to adapt to the physiological needs of the cell. Mitofusins, large GTPase transmembrane proteins, play a role in this process by driving the tethering and fusion of mitochondrial outer membranes. Dysfunction in mitofusins has been associated with neurodegenerative diseases such as Parkinson's, Alzheimer's, Huntington's, and Charcot-Marie-Tooth type 2A, as well as various cancers, where their dysregulated expression influences cell proliferation, invasion, and chemotherapy resistance. Despite their importance, the precise molecular mechanisms underlying mitofusin-mediated fusion remain unclear and require further structural elucidation. In fact, no complete high-resolution structures exist for mitofusins, including their yeast homologue, Fzo1. Here, we generated and analyzed full-length structural models of mitofusins using AlphaFold. Monomeric, dimeric, and tetrameric assemblies were produced, including complexes with the fusion partners Ugo1 and SLC25A46. While AlphaFold predicted limited conformational diversity for isolated monomers, structural variability emerged for predicted homo- and heterooligomers. Notably, our models reveal a previously undescribed cross-type dimerization mode involving interactions between heptad repeat domains, not reported in current experimental structures. A comparison with recently resolved experimental data further supports the structural relevance of this interface. These full-length models allowed us to propose a new hypothetical mechanism for outer mitochondrial membrane fusion.",
+    "date": "2026 Nov 28",
+    "pmid": "43124100",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124100/"
+  },
+  {
+    "title_en": "Shouhui Tongbian Capsule Alleviates Depressive-Associated Behavior and Dopaminergic Neurodegeneration in a Mouse Model of Parkinson's Disease Depression.",
+    "title_zh": "首荟通便胶囊缓解帕金森病抑郁小鼠模型的抑郁相关行为及多巴胺能神经退行性变",
+    "journal": "CNS neuroscience & therapeutics",
+    "impact_factor": 5.0,
+    "abstract": "AIMS: Parkinson's disease depression (PDD), linked to gut-brain axis dysregulation, lacks effective pharmacotherapy. Shouhui Tongbian Capsule (SHTB), a gut-modulating agent, was investigated for antidepressant-like effects and gut-brain mechanisms in a murine PDD model. METHODS: Network pharmacology predicted SHTB targets for PDD. A murine PDD model was established using 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) and chronic unpredictable mild stress (CUMS). Behavioral tests, immunohistochemistry, immunofluorescence, Western blotting, Golgi staining, RT-qPCR, and 16S rRNA gene sequencing were performed. RESULTS: Network pharmacology revealed 39 SHTB-PDD shared targets (e.g., PPARG, ESR1/2, CYP19A1, MAOB, HTR2C) linked to neurotransmitter and inflammation pathways. In vivo, SHTB alleviated depressive/anxiety-like behaviors, protected nigrostriatal dopaminergic neurons, reduced neuroinflammation in the substantia nigra and hippocampus, and preserved synaptic proteins and intestinal tight junctions. Moreover, SHTB reshaped gut microbiota, enriching beneficial genera such as Dubosiella and Odoribacter while counteracting dysbiotic taxa, and restored hippocampal expression of PPARG, ESR1, and ESR2 as predicted. CONCLUSION: SHTB exerts antidepressant and neuroprotective effects via coordinated gut-brain modulation: preserving the gut barrier, suppressing neuroinflammation, maintaining synaptic architecture, and regulating multiple targets. These results validate SHTB as a PDD multi-target candidate.",
+    "date": "2026 Dec",
+    "pmid": "43127983",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127983/"
   }
 ]
