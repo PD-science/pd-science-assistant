@@ -1,5 +1,35 @@
 [
   {
+    "title_en": "ALKBH5 deficiency aggravates dopaminergic neurodegeneration by impairing m(6)A-DHX30-mediated mitochondrial metabolism.",
+    "title_zh": "ALKBH5缺陷通过损害m(6)A-DHX30介导的线粒体代谢加重多巴胺能神经退行性变。",
+    "journal": "Free radical biology & medicine",
+    "impact_factor": 8.2,
+    "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by selective loss of dopaminergic neurons accompanied by mitochondrial dysfunction and oxidative stress. Although dysregulated RNA metabolism has emerged as a key contributor to PD, the specific epitranscriptomic mechanisms underlying dopaminergic neurodegeneration remain incompletely understood. Here, we report that RNA N(6)-methyladenosine (m(6)A) modification is markedly dysregulated in the substantia nigra of both PD patients and 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP)-induced PD mouse models, concomitant with downregulation of its demethylase ALKBH5. Genetic deletion of ALKBH5 aggravates MPTP or 1-methyl-4-phenylpyridinium-induced mitochondrial dysfunction and oxidative stress. Mechanistically, transcriptome-wide m(6)A profiling revealed widespread RNA hypermethylation, with preferential effects on genes involved in mitochondrial metabolism. Among these candidates, DHX30 emerged as a functional downstream mediator linking ALKBH5 deficiency to mitochondrial impairment. ALKBH5 deficiency increased m(6)A modification on Dhx30 transcripts, reduced their stability and decreased DHX30 protein abundance, thereby exacerbating mitochondrial dysfunction and oxidative stress under PD-like conditions. Consistent with this functional relationship, in vivo DHX30 overexpression partially ameliorated motor impairment and nigral pathology in MPTP-treated Alkbh5-deficient mice. Collectively, our findings support a protective role for ALKBH5-mediated m(6)A demethylation in maintaining mitochondrial homeostasis and identify DHX30 as a functional downstream mediator contributing to dopaminergic neuronal protection under PD-related stress.",
+    "date": "2026 Dec 5",
+    "pmid": "43143261",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143261/"
+  },
+  {
+    "title_en": "20 Years of the Scale for the Assessment and Rating of Ataxia: A Narrative Review.",
+    "title_zh": "共济失调评估与分级量表20年：叙述性综述",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "The Scale for the Assessment and Rating of Ataxia (SARA) is a clinician-reported outcome (ClinRO) that was devised to evaluate and measure the severity of ataxia. SARA items include gait, stance, sitting, speech disturbance, finger chase, nose-finger test, fast alternating hand movements, and heel-shin slide. Following its publication in 2006, SARA gained rapid and worldwide recognition. To date, it is the most widely used ClinRO in the ataxia space. In this narrative review, we summarize the current knowledge about SARA. Specifically, we review and discuss the underlying concept of interest, its measurement properties, and its application in clinical research. We conclude with an outlook on the future use of SARA. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Dec 4",
+    "pmid": "43140291",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140291/"
+  },
+  {
+    "title_en": "Cross-scale toxicology identifies an ALPL-centered neurovascular response linking triclosan to Parkinson's disease biology.",
+    "title_zh": "跨尺度毒理学识别出一种以ALPL为中心的神经血管反应，将三氯生与帕金森病生物学联系起来。",
+    "journal": "Ecotoxicology and environmental safety",
+    "impact_factor": 6.1,
+    "abstract": "Environmental exposures may shape Parkinson's disease (PD) through vascular mechanisms that remain poorly defined. Triclosan (TCS) is a pervasive antimicrobial contaminant that disrupts oxidative, mitochondrial, and endocrine homeostasis, but its relevance to PD is unresolved. We asked whether these dispersed toxicological signals converge on a tractable neurovascular target. We integrated network toxicology, exploratory Mendelian randomization (MR), transcriptomics, structural modeling, virtual perturbation, immune profiling, cell-cell communication, and endothelial experiments. Among 615 TCS-associated targets and 1520 PD-associated genes, 151 defined an inflammatory, vascular, and mitochondrial interface. Exploratory MR prioritized four proteins, with genetically predicted ALPL positively associated with PD odds. Single-nucleus profiling placed ALPL preferentially in vascular cells, bringing the leading genetic signal to the neurovascular interface. Docking and a 100-ns molecular dynamics simulation supported a stable modeled TCS-ALPL pose. Across integrated bulk cohorts, higher ALPL expression accompanied stronger cytokine-receptor signaling and weaker proteasomal, oxidative phosphorylation, and tricarboxylic acid cycle programs. Virtual perturbation, immune deconvolution, and communication analysis further positioned ALPL within a remodeling network spanning vascular, immune, and neural compartments. After 24 h, 20 muM TCS increased ALPL mRNA and protein in hCMEC/D3 cells without significantly reducing the CCK-8 signal, whereas 200 muM significantly reduced this readout. Together, these findings identify a TCS-responsive ALPL-centered endothelial response with potential implications for blood-brain barrier regulation and PD-related neurovascular biology.",
+    "date": "2026 Dec 5",
+    "pmid": "43143024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143024/"
+  },
+  {
     "title_en": "Pain Conditions in Medicare-Enrolled Autistic Older Adults by Intellectual Disability Status.",
     "title_zh": "参加医疗保险的自闭症老年人中按智力障碍状况划分的疼痛情况",
     "journal": "Autism research : official journal of the International Society for Autism Research",
