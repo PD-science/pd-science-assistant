@@ -1,0 +1,22 @@
+[
+  {
+    "title_en": "EEG-Based Neural Signatures Detect Visual Impairments in Parkinson's Disease.",
+    "title_zh": "基于脑电图的神经特征检测帕金森病中的视觉障碍。",
+    "journal": "Exploration (Beijing, China)",
+    "impact_factor": 22.5,
+    "abstract": "Parkinson's disease (PD) is increasingly recognized to involve non-motor impairments, particularly in vision, yet underlying neural mechanisms remain poorly understood. Here, we combined electroencephalography (EEG) with a dual-object fixation task featuring repetitive, block-structured stimuli that probe global \"hole\" processing, potentially involving the superior colliculus-cortical pathway. This design enabled assessment of stimulus-evoked visual function as well as anticipatory activity preceding stimulus alteration, arising from perceptual practice. We analyzed neural dynamics in 53 PD patients (two independent clinical centers), 25 age-matched controls, and 35 young adults. Relative to controls, PD patients exhibited reduced power spectral density and disrupted phase-based functional connectivity during visual processing and, critically, during the anticipatory epoch before stimulus change. These findings indicate impaired coordination of neural signals and network states in PD patients. Leveraging these EEG signatures, a logistic regression classifier distinguished PD from age-matched controls with up to 97% accuracy. Critically, these neural features derived from one clinical cohort generalized effectively to an independent cohort from a second center, highlighting cross-site robustness. Our findings implicate visual impairments in PD that may involve subcortical-cortical circuits, affecting global feature processing and anticipatory coordination, consistent with disruption of the superior colliculus-basal ganglia loop and its cortical interactions. More broadly, abnormal anticipatory connectivity in PD, absent in age-matched controls, suggests that early cognitive deficits may propagate to higher-order networks that support proactive control. This study establishes EEG-derived neural signatures as sensitive, non-invasive markers of visual and anticipatory processing in PD, with potential utility for future diagnostics and interventions targeting non-motor symptoms.",
+    "date": "2026 Dec 12",
+    "pmid": "43180899",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180899/"
+  },
+  {
+    "title_en": "Spatial coupling between Parkinson's disease-related quantitative MRI alterations and mitochondrial brain architecture.",
+    "title_zh": "帕金森病相关定量MRI改变与线粒体脑架构之间的空间耦合。",
+    "journal": "NPJ Parkinson's disease",
+    "impact_factor": 8.2,
+    "abstract": "Parkinson's disease (PD) is a degenerative disease caused by multiple pathogenic processes, including mitochondrial dysfunction. Multiparametric mapping (MPM) provides insights into tissue biophysical properties but has limited biological specificity. We investigated whether MPM-derived PD-related microstructural differences spatially overlap with the brain's underlying mitochondrial architecture. We performed MPM in 31 patients with idiopathic PD and 68 healthy controls and quantified longitudinal relaxation rate (R1), effective transverse relaxation rate (R2*), proton density, and magnetization transfer saturation (MTsat). Using unthresholded group-differenced t-maps, we performed spatial correlation with six mitochondrial brain atlas maps, derived from postmortem healthy brain tissue, including mitochondrial complexes I, II, and IV, mitochondrial density, and mitochondrial and tissue respiratory capacity. Within gray matter, we observed weak but highly consistent spatial coupling between proton density and all mitochondrial features (rho = 0.237-0.306; all p(FDR_global) < 0.0001). Region-specific analyses revealed that proton density-mitochondrial associations were most extensive in dorsal premotor cortex (rho = 0.329-0.425, p(FDR_global) < 0.0001) and supplementary motor area (rho = 0.249 to 0.417, p(FDR_global) < 0.0001). Subcortically, globus pallidus internal (rho = 0.130-0.348, p(FDR_global) </= 0.0083) and caudate nucleus (rho = 0.285 to 0.352, p(FDR_global) </= 0.0289) demonstrated the greatest convergence of associations, primarily characterized by positive proton density-mitochondrial associations. These findings reveal regional spatial coupling between PD-related microstructural alterations and atlas-derived estimates of mitochondrial spatial organization.",
+    "date": "2026 Dec 12",
+    "pmid": "43180385",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180385/"
+  }
+]
