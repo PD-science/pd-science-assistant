@@ -10,6 +10,56 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180899/"
   },
   {
+    "title_en": "Single-cell profiling of limbic excitatory neurons reveals dysregulation of metabolic pathways in Parkinson's disease.",
+    "title_zh": "边缘系统兴奋性神经元的单细胞分析揭示了帕金森病中代谢通路的失调。",
+    "journal": "Nature aging",
+    "impact_factor": 19.4,
+    "abstract": "The amygdala frequently harbors intraneuronal Lewy bodies in common age-related neurodegenerative disorders, including Parkinson's disease (PD) and Alzheimer's disease with co-existing alpha-synuclein pathology. To better understand how neurons and glia are altered in this limbic region in PD, here we performed single-nucleus RNA sequencing of the amygdala from patients and age-matched controls, yielding 168,270 high-quality transcriptomes. We observed an increase in microglia, accompanied by a shift toward activated states, in PD. Furthermore, we found transcriptional perturbations of genes linked to metabolic pathways in excitatory neurons, including upregulation of TFEB, although not in inhibitory neurons. In induced pluripotent stem cell-derived excitatory neurons, mTOR-dependent activation of the transcription factor TFEB was associated with increased expression of PD risk-associated genes GPNMB and SNCA, the latter encoding alpha-synuclein. Additionally, we identified PD heritability enrichment associated with excitatory neuron gene programs and conducted a meta-analysis of midbrain single-nucleus RNA sequencing PD studies to enable comparisons across brain regions. Our study reveals specific changes in limbic excitatory neurons and may have implications for understanding and treating neuropsychiatric symptoms in Parkinson's disease.",
+    "date": "2026 Dec 10",
+    "pmid": "43167408",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167408/"
+  },
+  {
+    "title_en": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.",
+    "title_zh": "磷酸化蛋白质组修饰与皮层回路功能障碍与α-突触核蛋白聚集的早期进展有关。",
+    "journal": "Nature communications",
+    "impact_factor": 15.7,
+    "abstract": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.",
+    "date": "2026 Dec 11",
+    "pmid": "43173206",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173206/"
+  },
+  {
+    "title_en": "Chronic intermittent hypoxia and gasotransmitter signaling at the brain-respiratory axis in Parkinson's disease.",
+    "title_zh": "帕金森病中脑-呼吸轴的慢性间歇性缺氧与气体递质信号传导。",
+    "journal": "Pharmacological research",
+    "impact_factor": 10.5,
+    "abstract": "Sleep-disordered breathing (SDB) is common in Parkinson's disease (PD). It remains unclear whether recurrent hypoxia contributes to neurodegeneration and whether PD-related respiratory dysfunction can, in turn, increase hypoxic exposure. In mouse models of PD, chronic intermittent hypoxia (CIH) aggravated dopaminergic injury. Weakened contact between lipid droplets and mitochondria contributed to this injury in one of these models. This review examines how endogenous nitric oxide (NO), hydrogen sulfide (H(2)S), and carbon monoxide (CO) help the body sense hypoxia and how they participate in the stress response of cells. It also discusses studies of molecular hydrogen (H(2)) administration as a potential intervention. We propose that CIH may change how gasotransmitter pathways interact. These changes could affect mitochondrial quality control, alpha-synuclein homeostasis, and neuroinflammation. Whether the altered interactions contribute to dopaminergic injury or reflect parallel responses to hypoxia remains unknown. Tracking these changes over time and targeting individual pathways in experiments could clarify their role in neuronal injury. This work could inform the development of treatments that address the link between respiratory dysfunction and neurodegeneration in PD.",
+    "date": "2026 Dec 10",
+    "pmid": "43166812",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166812/"
+  },
+  {
+    "title_en": "Neuromorphic Chips for Neurological Disease Diagnosis and Closed-Loop Intervention.",
+    "title_zh": "用于神经系统疾病诊断与闭环干预的神经形态芯片",
+    "journal": "Advanced healthcare materials",
+    "impact_factor": 9.6,
+    "abstract": "Neurological diseases represent a critical global health challenge; their complexity and impact drive the exploration of accurate, real-time diagnostic and treatment solutions. While traditional methods such as blood tests, psychological scales, positron emission tomography (PET), and magnetic resonance imaging (MRI) are essential for qualitative diagnosis, they suffer from delayed results, high costs, and a lack of continuous monitoring, all of which limit early intervention. To address these challenges, neuromorphic chips (NCs) emerge as a transformative technology for precision medicine. These chips offer high efficiency and in-memory computing (IMC) through low power consumption, event-driven processing, and synaptic plasticity that mimics that of the brain. This review systematically summarizes research progress in hardware technologies for neurological diagnosis, covering biocompatible interface materials for neural signal sensors, microfluidic device architectures for brain-on-a-chip (BoC) modeling, and memristive material systems for neuromorphic computing. Furthermore, it analyzes applications in which NCs enable closed-loop interventions and real-time management of conditions such as drug addiction, epilepsy, and Parkinson's disease. Finally, the review discusses technical and ethical challenges while considering future trends such as biohybrid chips, providing a comprehensive reference for the application of neuromorphic systems to precise neurological diagnosis.",
+    "date": "2026 Dec 10",
+    "pmid": "43167247",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167247/"
+  },
+  {
+    "title_en": "A cluster-level rheological mechanism for flow-accelerated alpha-synuclein fibrillation.",
+    "title_zh": "流加速α-突触核蛋白纤维化形成的簇级流变机制",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "impact_factor": 9.1,
+    "abstract": "Fibrillation of alpha-synuclein is a central pathological hallmark of Parkinson's disease and related synucleinopathies, yet the physical factors that trigger fibril formation under biological conditions remain poorly understood. In vitro, alpha-synuclein fibrillation is commonly accelerated by shaking, but this effect has often been treated as an empirical agitation protocol and interpreted in terms of enhanced molecular collisions or flow-induced deformation of individual proteins. Here, we show that these monomer-level pictures are insufficient under weak-flow conditions and identify a cluster-level rheological mechanism for flow-accelerated fibrillation. Using thioflavin-T assays and small-angle X-ray scattering, we found that alpha-synuclein forms mesoscopic precursor clusters above a critical concentration of approximately 80 [Formula: see text]M, and that the onset of fibrillation acceleration coincides with this cluster-forming regime. Once these clusters are present, weak mechanical stress generated by shaking markedly shortens the fibrillation lag time and induces an increase in low-[Formula: see text] SAXS intensity, indicating flow-induced enrichment of the clustered state. This behavior is consistent with stress-diffusion coupling described by the two-fluid model, in which deformation flow can concentrate slow, viscoelastic clusters even when it cannot appreciably deform or advect individual protein molecules. We therefore propose that alpha-synuclein fibrillation is promoted not by a direct action of flow on monomers, but by mechanically induced local concentration enhancement of preexisting mesoscopic clusters, which lowers the barrier for conversion into fibrils. This rheological mechanism may be broadly relevant to intrinsically disordered proteins and opens a framework for reconsidering amyloid fibrillation from the perspective of flow and mechanics in the brain.",
+    "date": "2026 Dec 15",
+    "pmid": "43165564",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165564/"
+  },
+  {
     "title_en": "Spatial coupling between Parkinson's disease-related quantitative MRI alterations and mitochondrial brain architecture.",
     "title_zh": "帕金森病相关定量MRI改变与线粒体脑架构之间的空间耦合。",
     "journal": "NPJ Parkinson's disease",
@@ -18,5 +68,85 @@
     "date": "2026 Dec 12",
     "pmid": "43180385",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180385/"
+  },
+  {
+    "title_en": "Longitudinal effects of subthalamic deep brain stimulation on cortical Beta-Gamma phase-amplitude coupling in Parkinson's disease.",
+    "title_zh": "丘脑底核深部脑刺激对帕金森病皮层β-γ相位-幅值耦合的纵向效应。",
+    "journal": "NPJ Parkinson's disease",
+    "impact_factor": 8.2,
+    "abstract": "Beta-Gamma phase-amplitude coupling (PAC) has emerged as a potential electrophysiological biomarker for Parkinson's disease (PD). While subthalamic nucleus deep brain stimulation (STN-DBS) reduces cortical PAC, long-term postoperative effects and their relationship to subthalamic local field potentials (LFPs) remain insufficiently explored. We investigated longitudinal effects of chronic STN-DBS on cortical Beta-high Gamma PAC using high-density electroencephalography (hd-EEG) in 43 patients and 33 controls. Patients were assessed preoperatively and at 3-6 months and one year post-surgery. Perioperative STN-LFPs were recorded in 26 patients. Preoperatively, cortical Beta-high Gamma PAC was significantly elevated in PD patients compared to controls. Under chronic STN-DBS, this coupling normalized, showing no statistical difference from healthy controls at 3-6 months and a significant within-subject reduction at one year. This reduction was independent of component frequency power changes. Although preoperative PAC correlated with motor impairment, longitudinal reduction did not reflect clinical improvement. Conversely, perioperative STN Beta power reduction correlated with acute motor symptom alleviation. Furthermore, cortical PAC did not correlate with subthalamic PAC or STN Beta power suppression. Conclusively, cortical Beta-high Gamma PAC is a marker of motor network dysfunction in PD. However, DBS-induced PAC changes did not correlate with motor improvement, reflecting pathophysiological states distinct from subcortical Beta dynamics.",
+    "date": "2026 Dec 11",
+    "pmid": "43173212",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173212/"
+  },
+  {
+    "title_en": "Subthalamic signatures of freezing while turning in Parkinson's disease.",
+    "title_zh": "帕金森病转身时冻结的丘脑底核特征。",
+    "journal": "NPJ Parkinson's disease",
+    "impact_factor": 8.2,
+    "abstract": "Turning is the most common trigger for freezing of gait in Parkinson's disease. The subthalamic nucleus plays a central role in subthalamo-spinal motor integration, yet the neuronal processes underlying regular and freezing turns remain unclear. We recorded subthalamic local field potentials synchronised to gait kinematics in 13 Parkinson's patients with freezing, analysing spectral modulation and beta burst characteristics across regular and freezing turns, regular walking, and the pre-turn transition. We found subthalamic activation-deactivation abnormalities in the low beta range (12-20 Hz) before and during freezing while turning. Burst analyses revealed shorter bursts during regular walking and regular turns, but prolonged bursts during freezing while turning. We trained a mixed-effects logistic regression model using burst duration and kinematic features to differentiate turns from freezing with good performance (accuracy 70 +/- 18%, AU-ROC 0.83 +/- 0.15). These findings suggest defective supraspinal-motor integration precedes and drives freezing while turning, informing future adaptive neuromodulation.",
+    "date": "2026 Dec 10",
+    "pmid": "43167299",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167299/"
+  },
+  {
+    "title_en": "Lost in Translation: A Call to Action for Removal of Language as a Barrier to Clinical Trial Participation in Parkinson's Disease.",
+    "title_zh": "迷失在翻译中：呼吁消除语言障碍以促进帕金森病临床试验参与",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec 12",
+    "pmid": "43177875",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177875/"
+  },
+  {
+    "title_en": "Duplication in PABPN1 Is Associated with Childhood-Onset Progressive Ataxia, Peripheral Neuropathy, and Epilepsy.",
+    "title_zh": "PABPN1基因重复与儿童期起病的进行性共济失调、周围神经病及癫痫相关。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Childhood-onset hereditary ataxias (HAs) exhibit marked clinical and genetic heterogeneity, with up to 60% of cases remaining genetically undiagnosed. METHODS: Whole-exome sequencing and long-read sequencing were performed in two Chinese patients with childhood-onset progressive ataxia. Clinical and pathological features were characterized, and cellular models were established to investigate the pathogenic effects of the identified variants. RESULTS: Distinct 21-base pair duplications in PABPN1 were identified in the two patients. Both variants resulted in the same mutant protein, characterized by an expanded polyalanine (polyA) tract containing an inserted glycine residue. Both patients presented with childhood-onset progressive ataxia, accompanied by peripheral neuropathy, bulbar dysfunction, cognitive decline, and epilepsy. Muscle biopsy revealed p62-positive PABPN1 aggregates, which were recapitulated in cellular models. CONCLUSIONS: Our study is the first report linking novel PABPN1 duplications to childhood-onset progressive ataxia with complex neurological phenotype, extending the phenotypic spectrum of PABPN1-related diseases and defining a novel childhood-onset HA subtype. (c) 2026 International Parkinson and Movement Disorder Society.",
+    "date": "2026 Dec 10",
+    "pmid": "43167052",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167052/"
+  },
+  {
+    "title_en": "Spiking activity in the human subthalamic nucleus increases during memory-dependent decisions.",
+    "title_zh": "人类丘脑底核的尖峰活动在记忆依赖性决策期间增加。",
+    "journal": "Current biology : CB",
+    "impact_factor": 7.5,
+    "abstract": "The subthalamic nucleus (STN) plays a critical role in response selection during high-conflict or uncertain motor-based and perceptual decisions. Yet, conflict and uncertainty are also common in more complex real-world decisions that rely on memory. Indeed, effective decision-making often requires retrieving information from past experiences to select the appropriate response for the current context. This is particularly important for context-dependent decisions, in which the correct response differs between contexts and, thus, may evoke uncertainty as evidence accumulates from memory. The role of the STN in these context-dependent decisions is less understood. We recorded intraoperative electrophysiology from the STN in Parkinson's patients undergoing neurosurgery for the implantation of deep brain stimulation electrodes as they performed a novel memory decision task with both context-dependent and context-free decisions. Context-dependent decisions produce more errors and slower correct responses, indicating greater uncertainty. Akin to high-conflict motor tasks, context-dependent decisions also exhibit increased STN spiking relative to context-free decisions. Modeling task behavior using a drift diffusion model suggests that these behavioral effects are due to slower evidence accumulation, i.e., drift rates, during the decision. Additionally, trials with greater STN spiking prior to decision execution correspond to slower drift rates, suggesting STN spiking tracks evidence accumulation and is amplified in uncertain decisions even when the source of uncertainty is from memory rather than perceptual information. Thus, beyond its known role in motor and perceptual decisions, these results implicate the STN in decisions that require retrieving information from memory and flexibly adapting responses across contexts.",
+    "date": "2026 Dec 11",
+    "pmid": "43172218",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172218/"
+  },
+  {
+    "title_en": "Commentary on: (18)F-FDG PET-revealed cognitive outcomes of subthalamic nucleus deep brain stimulation in Parkinson's disease with cognitive impairment.",
+    "title_zh": "评论：(18)F-FDG PET揭示的丘脑底核深部脑刺激对伴有认知障碍的帕金森病患者认知结局的影响。",
+    "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+    "impact_factor": 6.9,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec 11",
+    "pmid": "43173135",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173135/"
+  },
+  {
+    "title_en": "Fe2+-Activated Theranostic Platforms via Carbamoyl Oxime Cleavage Enable Near-Infrared Imaging and Precision Therapy of Parkinson's Disease.",
+    "title_zh": "Fe2+激活的氨基甲酰肟裂解型诊疗平台实现帕金森病的近红外成像与精准治疗",
+    "journal": "Analytical chemistry",
+    "impact_factor": 6.7,
+    "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder that remains incurable, hindered by a lack of tools for concurrent early diagnosis and targeted intervention. Reaction-based molecular systems, which integrate analyte-specific signaling with functional molecule release, offer a transformative approach to this challenge. Here, we report a series of Fe2+-activated theranostic probes utilizing carbamoyl oxime cleavage as a generalizable trigger for simultaneous fluorescence sensing and controlled drug release. To our knowledge, this represents the first description of Fe2+-responsive theranostic prodrugs tailored for PD. The platform incorporates a dicyanoisophorone-based near-infrared (NIR) fluorophore, an Fe2+-responsive linker, and ketone-containing bioactive payloads (carvone, isatin, and paeonol). Upon activation by Fe2+, selective reductive cleavage restores NIR emission while releasing the payload, effectively coupling analyte recognition with therapeutic output. These probes demonstrate high selectivity, rapid kinetics, and nanomolar sensitivity under physiological conditions. Crucially, consistent activation across structurally diverse payloads confirms that performance is governed by the linker chemistry, highlighting the platform's modularity. In cellular PD models, the probes visualize elevated Fe2+ levels while simultaneously mitigating oxidative stress, inflammation, and monoamine oxidase-A activity. Furthermore, a lead probe achieved NIR imaging of Fe2+ accumulation in the brains of PD mice, supporting imaging-guided therapeutic intervention. This work provides a versatile strategy for integrating metal-ion sensing with modular molecular delivery in complex biological environments.",
+    "date": "2026 Dec 12",
+    "pmid": "43179195",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179195/"
+  },
+  {
+    "title_en": "Open window mapping and pulsed-field ablation of refractory right lateral accessory pathways using a lattice-tip catheter.",
+    "title_zh": "开放窗口标测与脉冲场消融治疗难治性右侧旁路：采用网格头端导管",
+    "journal": "Heart rhythm",
+    "impact_factor": 5.7,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec 11",
+    "pmid": "43172604",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172604/"
   }
 ]
