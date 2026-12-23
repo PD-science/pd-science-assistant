@@ -1,0 +1,332 @@
+[
+  {
+    "title_en": "Agent Orange Exposure Linked to Parkinson Disease in US Veterans.",
+    "title_zh": "美国退伍军人接触橙剂与帕金森病相关联。",
+    "journal": "JAMA",
+    "impact_factor": 55.0,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec 18",
+    "pmid": "43210524",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210524/"
+  },
+  {
+    "title_en": "Tavapadon (JUVMO) for Parkinson's disease.",
+    "title_zh": "他为帕金森病研发的塔瓦帕酮（JUVMO）。",
+    "journal": "Trends in pharmacological sciences",
+    "impact_factor": 19.9,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec 21",
+    "pmid": "43223766",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223766/"
+  },
+  {
+    "title_en": "Cross-platform reproducible plasma proteomic signals implicate early immune-axonal and lipid dysregulation in Parkinson's disease.",
+    "title_zh": "跨平台可重复的血浆蛋白质组信号提示帕金森病早期免疫-轴突和脂质失调。",
+    "journal": "Molecular neurodegeneration",
+    "impact_factor": 17.5,
+    "abstract": "BACKGROUND: Large-scale plasma proteomics increasingly relies on aptamer-based SomaScan and antibody-based Olink assays, yet limited cross-platform reproducibility undermines the reliability of detected signals and obscures biological interpretation. We sought to resolve this discordance, identify reproducible plasma signals in Parkinson's disease (PD), and characterize the early biology they capture. METHODS: We integrated two international PD plasma proteomic resources generated on SomaScan and Olink, and quantified the extent and sources of cross-platform discordance. We then restricted model development to proteins showing concordant directional changes across platforms, derived a signature in the SomaScan-based Global Neurodegeneration Proteomics Consortium (GNPC) training cohort, evaluated it in a separate GNPC evaluation set, and transferred it to the Olink-based UK Biobank (UKB) without refitting. In over 36,000 UKB participants, we examined the cross-sectional prediagnostic gradient of the score and disease specificity, and biologically characterized the signature through pathway associations and two-sample Mendelian randomization. RESULTS: Our analyses revealed that differences in PD-associated protein abundance across datasets were strongly influenced by proteomic platform. Among proteins measured on both platforms, 891 showed concordant directional changes across cohorts and platforms and were retained for model development. From these, we derived a 13-protein signature in the SomaScan-based GNPC training cohort, achieving an area under the curve (AUC) of 0.88 (95% confidence interval [CI], 0.85-0.91) in training and 0.83 (95% CI, 0.81-0.86) in the GNPC evaluation set. The locked model transferred directly to the Olink-based UKB, discriminating prevalent PD with an AUC of 0.88 (95% CI, 0.82-0.93). In the UKB, the score was elevated up to 12 years before diagnosis and partly specific to PD. Pathway analyses linked higher signature scores to higher innate immune and lower synaptic and lipid-metabolic pathway scores, while Mendelian randomization yielded concordant cross-platform causal estimates and supported PI3 as a candidate protective protein. CONCLUSIONS: By resolving cross-platform discordance, we identified reliable plasma signals that implicate early immune-axonal and lipid dysregulation in PD and become detectable before clinical diagnosis. These findings demonstrate that cross-platform reproducibility can isolate disease-relevant biology from large-scale plasma proteomic data, with potential utility for diagnostic support and prodromal risk stratification.",
+    "date": "2026 Dec 16",
+    "pmid": "43194097",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194097/"
+  },
+  {
+    "title_en": "The immune prodrome of Parkinson's disease: adaptive immunity linking gut and brain.",
+    "title_zh": "帕金森病的免疫前驱期：适应性免疫连接肠道与大脑。",
+    "journal": "Translational neurodegeneration",
+    "impact_factor": 15.2,
+    "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by dopaminergic neuron loss and accumulation of misfolded alpha-synuclein (alpha-syn). Although neuroinflammation has long been recognized as a feature of PD, increasing evidence suggests that adaptive immune responses may contribute to disease initiation and progression. Genetic associations within the human leukocyte antigen (HLA) locus, together with the discovery of alpha-syn-specific T-cell responses and antigen-driven T-cell receptor (TCR) repertoires, have established adaptive immunity as an important component of PD pathogenesis. Emerging evidence indicates that disease-associated immune activation may begin during the prodromal phase, particularly in the context of gut dysbiosis and enteric alpha-syn pathology. In this review, we examine evidence linking the gut-immune-brain axis with adaptive immune activation and discuss how HLA-associated susceptibility, alpha-syn-specific T-cell responses, TCR clonality, and peripheral immune profiling may improve our understanding of early disease mechanisms. We also evaluate adaptive immune biomarkers in at-risk populations, including isolated rapid eye movement sleep behaviour disorder and genetic PD cohorts, and discuss emerging immunotherapeutic strategies aimed at restoring immune tolerance. We propose the concept of an immune prodrome, a preclinical stage in which adaptive immune abnormalities may precede classical motor symptoms and provide opportunities for earlier diagnosis, patient stratification, and disease-modifying intervention.",
+    "date": "2026 Dec 20",
+    "pmid": "43218553",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218553/"
+  },
+  {
+    "title_en": "Mitoxantrone hydrochloride modulates the LRRK2-APP axis and alleviates neurodegeneration in Parkinson's disease.",
+    "title_zh": "盐酸米托蒽醌调控LRRK2-APP轴并减轻帕金森病中的神经退行性变。",
+    "journal": "Translational neurodegeneration",
+    "impact_factor": 15.2,
+    "abstract": "暂无摘要",
+    "date": "2026 Dec 18",
+    "pmid": "43212623",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212623/"
+  },
+  {
+    "title_en": "Liquid-liquid phase separation in Parkinson's disease: from pathological mechanisms to drug development.",
+    "title_zh": "帕金森病中的液-液相分离：从病理机制到药物研发。",
+    "journal": "Translational neurodegeneration",
+    "impact_factor": 15.2,
+    "abstract": "Parkinson's disease (PD) is the second most common neurodegenerative disease, characterized by loss of dopaminergic neurons. The pathogenesis of PD is not fully elucidated. Over the past decade, liquid-liquid phase separation (LLPS) has emerged as an important mechanism driving pathological protein aggregation. The discovery that alpha-synuclein undergoes LLPS as an early step preceding its irreversible amyloid fibril formation and driving synaptic dysfunction has provided new perspectives on PD pathology. Stress granules and p62/SQSTM1 droplets formed through LLPS play essential roles in PD progression, linking protein aggregation to mitochondrial quality control, autophagy, and cell death. This landscape of condensates offers new opportunities for identifying PD biomarkers and therapeutic targets. Based on these mechanistic insights, strategies to pharmacologically modulate LLPS and its downstream signaling have gained momentum. In this review, we systematically evaluate the central role of LLPS in PD pathogenesis and summarize current progress in developing small molecules, peptides, and other agents that intervene at the level of phase separation.",
+    "date": "2026 Dec 17",
+    "pmid": "43200180",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200180/"
+  },
+  {
+    "title_en": "Histone post-translational modifications as convergent regulators of cognitive dysfunction across brain disorders.",
+    "title_zh": "组蛋白翻译后修饰作为跨脑部疾病认知功能障碍的汇聚调节因子。",
+    "journal": "Pharmacological research",
+    "impact_factor": 10.5,
+    "abstract": "Cognitive dysfunction is a shared feature across brain disorders, including Alzheimer's disease, Parkinson's disease, epilepsy, schizophrenia, major depressive disorder, and traumatic brain injury. Despite distinct etiologies and trajectories, these conditions share abnormalities, including impaired synaptic plasticity, disrupted excitation-inhibition balance, neuroinflammatory and metabolic dysregulation, and loss of neuronal structural integrity. How disease-specific insults converge on these shared cognitive phenotypes remains incompletely understood. Histone post-translational modifications (hPTMs) link neuronal activity, inflammation, stress, and metabolism to persistent changes in chromatin state and gene expression. Here, we synthesize evidence across neurological and psychiatric disorders to examine how hPTMs contribute to cognitive dysfunction, focusing on acetylation and methylation, while discussing emerging metabolically derived acyl modifications and the less-characterized role of histone phosphorylation. We propose a cross-disease framework comprising five interconnected functional dimensions: chromatin state and transcriptional regulation, synaptic plasticity, excitation-inhibition balance, inflammation-metabolism coupling, and cytoskeletal and axonal integrity. Rather than acting as independent pathways, these dimensions form a reciprocal network through which hPTMs may translate disease-specific molecular stress into shared cellular and circuit-level dysfunction. We further highlight the brain-region, cell-type, and disease-stage specificity of hPTM alterations and discuss therapeutic strategies targeting hPTM regulatory machinery and emerging precision epigenetic approaches. Distinguishing causal epigenetic drivers from compensatory or secondary changes will be essential for translating these mechanisms into treatment. Integrating single-cell and spatial epigenomics, longitudinal disease models, and targeted epigenome editing may ultimately enable more precise interventions for cognitive dysfunction.",
+    "date": "2026 Dec 17",
+    "pmid": "43205519",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205519/"
+  },
+  {
+    "title_en": "SNCA inhibits breast cancer progression through TP53AIP1-p53-mediated mitochondrial apoptosis and suppression of cancer stemness.",
+    "title_zh": "SNCA通过TP53AIP1-p53介导的线粒体凋亡和抑制癌症干性来抑制乳腺癌进展。",
+    "journal": "Genes & diseases",
+    "impact_factor": 9.4,
+    "abstract": "SNCA, a neuronal protein primarily recognized for its involvement in neurodegenerative disorders, has recently been associated with cancer; however, its role in breast cancer remains inadequately characterized. By integrating data from the TCGA and the GTEx project with tissue microarrays and clinical samples, we observed that SNCA expression was consistently diminished across breast cancer subtypes and stages, with low levels correlating with poor survival. Functional assays in SNCA-low (MDA-MB-453, MCF-7) and SNCA-high (ZR-75-1) cell lines, along with xenograft models, demonstrated that restoring SNCA suppressed proliferation and cancer stem cell traits while promoting apoptosis and G2/M arrest. Conversely, silencing SNCA produced the opposite phenotype. Mechanistic analyses revealed that nuclear SNCA bound to and activated the TP53AIP1 promoter, leading to TP53AIP1 up-regulation, which was accompanied by increased p53 protein levels and enhanced apoptotic signaling, thereby supporting a reinforcing TP53AIP1-p53 feedback loop. Silencing TP53AIP1 partially attenuated these effects, highlighting its significance. Patient data further confirmed that TP53AIP1 was down-regulated in breast cancer, with higher expression correlating with improved prognosis. Promoter methylation analysis indicates that SNCA hypermethylation arises as early as stage I and persists throughout disease progression. Demethylation restored SNCA expression, reactivated the SNCA-TP53AIP1-p53 axis, and inhibited tumor growth in vivo, suggesting a potential therapeutic avenue. Overall, our findings support a tumor-suppressive role for SNCA in breast cancer through a TP53AIP1-p53 feedback loop that promotes mitochondrial apoptosis and constrains cancer stem cell traits, while early promoter hypermethylation provides a plausible mechanism for its down-regulation.",
+    "date": "2027 Apr",
+    "pmid": "43219583",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219583/"
+  },
+  {
+    "title_en": "Iron Oxide Nanoparticles Enable Stem Cell-Mediated Mitochondrial Transfer and Ameliorate Dopaminergic Injury in a 6-OHDA Rat Model of Parkinson's Disease.",
+    "title_zh": "氧化铁纳米颗粒促进干细胞介导的线粒体转移并改善6-OHDA帕金森病大鼠模型中的多巴胺能损伤。",
+    "journal": "Nano letters",
+    "impact_factor": 9.1,
+    "abstract": "Mitochondrial dysfunction plays a central role in Parkinson's disease (PD), yet effective strategies for restoring mitochondrial function remain limited. Here, BMSCs were preconditioned with PUSIONPs to upregulate Cx43 and enhance selective mitochondrial transfer to damaged neurons. Gradual Fe2+ release from PUSIONPs activated JNK signaling and increased the level of Cx43 expression with lower toxicity than bolus iron stimulation. In vitro, BMSCs preconditioned with PUSIONPs restored mitochondrial membrane potential and ATP levels while reducing ROS accumulation in 6-OHDA-injured SH-SY5Y cells. Following intranasal administration, these BMSCs reached brain-associated regions and significantly ameliorated neurodegeneration and motor deficits in a 6-OHDA-lesioned rat model. These findings demonstrate that PUSIONP-enhanced Cx43-mediated mitochondrial transfer can potentiate the therapeutic effects of BMSCs and provide a promising cell-based strategy for PD associated with mitochondrial impairment.",
+    "date": "2026 Dec 16",
+    "pmid": "43196659",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196659/"
+  },
+  {
+    "title_en": "Terahertz Field-Induced Destabilization of Ca2+ Coordination Suppresses Ca2+-alpha-Synuclein Binding.",
+    "title_zh": "太赫兹场诱导的Ca2+配位不稳定抑制Ca2+-α-突触核蛋白结合。",
+    "journal": "Nano letters",
+    "impact_factor": 9.1,
+    "abstract": "Binding of excess Ca2+ to alpha-synuclein promotes its pathological aggregation associated with Parkinson's disease and related synucleinopathies. Disrupting Ca2+-alpha-syn binding therefore offers a promising strategy for suppressing ion-mediated alpha-syn aggregation. Here, we uncover a frequency-selective, THz-driven ion-coordination destabilization mechanism. Specifically, a 10.4 THz field selectively regulates the nonbonded vibrations between bound Ca2+ and carboxylate oxygen, increasing the Ca2+-O separation by approximately 0.1-0.3 A. This nanoscale displacement markedly destabilizes the Ca2+-centered oxygen coordination cage, attenuates local electrostatic confinement, and facilitates the transition of Ca2+ from protein-coordinated states to solvent-exposed and fully dissociated states. This destabilization is reflected in the shortened Ca2+ binding time on alpha-syn, indicating weakened Ca2+-alpha-syn binding. These findings suggest a THz-based physical route for weakening ion-protein interactions, with potential implications for mitigating ion-mediated protein misfolding and aggregation.",
+    "date": "2026 Dec 16",
+    "pmid": "43123020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123020/"
+  },
+  {
+    "title_en": "Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease.",
+    "title_zh": "帕金森病中血浆生物标志物与扩散MRI指标的时空轨迹。",
+    "journal": "Neurology",
+    "impact_factor": 8.5,
+    "abstract": "BACKGROUND AND OBJECTIVES: Cognitive impairment is a major source of disability in Parkinson disease (PD), yet reliable biomarkers for early detection and therapeutic targeting remain limited. Glial fibrillary acidic protein (GFAP) and neurofilament light chain (NfL) may serve as peripheral biomarkers of neuroinflammation and axonal degeneration, while diffusion MRI-derived free water (FW) and intracellular volume fraction (ICVF) are associated with extracellular (including inflammatory) and axonal structural changes, respectively. We aimed to determine the spatiotemporal relationships between these multimodal biomarkers and their contribution to early cognitive decline. METHODS: In a longitudinal study from the Juntendo PD Registry, individuals with clinically established or probable PD underwent plasma biomarker assessment and diffusion MRI at baseline and follow-up periods. Primary longitudinal analyses used 1- and 2-year data sets, whereas only 3-year data were used for hierarchical Bayesian modeling. FW and ICVF were quantified in the nucleus basalis of Meynert (NBM) and major white matter tracts. Associations were examined using covariate-adjusted regression and tract-based spatial statistics (TBSS). One-year cognitive decline was predicted using gradient boosting. Temporal ordering was modeled using hierarchical Bayesian approaches. RESULTS: Ninety-nine participants were included (mean age 65.8 years, 35% female). Higher baseline GFAP levels were associated with greater FW increases in individuals with normal cognition in the anterior limb of the internal capsule (ALIC) (beta = 0.45; 95% CI 0.14-0.76; q = 0.019). By contrast, higher baseline NfL levels were associated with greater ICVF reductions in individuals with cognitive impairment in the superior longitudinal fasciculus (beta = -0.63; 95% CI -1.07 to -0.20; q = 0.029). TBSS confirmed these patterns. Machine learning identified FW and GFAP as the strongest contributors to cognitive decline at 1-year, with the NBM and ALIC showing the highest regional importance. Hierarchical sigmoid modeling revealed a temporal sequence, beginning with increased FW in the NBM and ending with increased plasma NfL. DISCUSSION: Plasma biomarkers and diffusion MRI metrics capture complementary inflammatory and degenerative processes, supporting a model whereby early NBM-centered neuroinflammatory changes may precede white matter degeneration and cognitive decline. However, the observational design, limited sample size, and absence of Alzheimer disease-related biomarkers warrant cautious interpretation.",
+    "date": "2027 Jan 12",
+    "pmid": "43191918",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191918/"
+  },
+  {
+    "title_en": "Effects of Subthalamic Deep Brain Stimulation on Emotion Processing in Parkinson's Disease.",
+    "title_zh": "丘脑底核深部脑刺激对帕金森病情绪处理的影响。",
+    "journal": "Brain stimulation",
+    "impact_factor": 8.4,
+    "abstract": "BACKGROUND: Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. OBJECTIVE: To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. METHODS: 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. RESULTS: A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. CONCLUSION: STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.",
+    "date": "2026 Dec 20",
+    "pmid": "43217942",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217942/"
+  },
+  {
+    "title_en": "Treadmill training is associated with motor improvement and immunoregulatory remodeling in a progressive Parkinson's disease mouse model.",
+    "title_zh": "跑步机训练与进行性帕金森病小鼠模型中的运动改善及免疫调节重塑相关。",
+    "journal": "NPJ Parkinson's disease",
+    "impact_factor": 8.2,
+    "abstract": "Neuroinflammation contributes to Parkinson's disease, but the neuroimmune mechanisms underlying the potential protective effects of exercise remain incompletely understood. We investigated forced treadmill training in a unilateral A53T human alpha-synuclein overexpression mouse model combining behavioral, histological, stereological, immunophenotyping, correlation, and exploratory machine-learning analyses. We found that exercise, mitigated treadmill-based PD-like symptom severity, and was associated with numerical higher nigral TH(+) neuron counts, although Bayesian evidence for this difference was weak. Centrally, forced treadmill training was associated with lower Iba-1(+) and NLRP3(+) cell numbers and higher HIF-1alpha(+) cell numbers in the substantia nigra. Peripherally, forced treadmill training was associated with selective changes in CD4(+)CD25(+)FoxP3(+)CD69(+) regulatory T cells and CD11b(+)TNFR2(+) myeloid cell populations. Correlation and SHAP-based analyses linked peripheral immune signatures with central inflammatory markers and identified Iba-1, bodyweight, HIF-1alpha, and regulatory immune populations as prominent group-discriminating variables. These findings suggest that exercise-associated and treadmill-based motor benefits are accompanied by central and peripheral immune modulation while their distinct contribution to dopaminergic neuron survival or disease modification remains unresolved. Schematic diagram comparing treadmill exercise and sedentary cage housing in a Parkinson's disease mouse model. The upper pathway shows treadmill exercise, associated with increased HIF-1alpha and decreased NLRP3 and microglia in the central nervous system, upregulation in peripheral cells, a stimulatory effect on motor function and inhibition of dopaminergic neurodegeneration. The lower pathway shows sedentary housing, associated with increased NLRP3 and microglia in the central nervous system and partial downregulation in peripheral cells, with arrows indicating effects on motor function and dopaminergic neurodegeneration.",
+    "date": "2026 Dec 21",
+    "pmid": "43223943",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223943/"
+  },
+  {
+    "title_en": "DJ-1/PARK7 determines miRNA network plasticity during genotoxic stress.",
+    "title_zh": "DJ-1/PARK7在基因毒性应激中决定miRNA网络的可塑性。",
+    "journal": "Free radical biology & medicine",
+    "impact_factor": 8.2,
+    "abstract": "PARK7 (DJ-1) is a redox-sensitive stress-response protein that supports oxidative defense and mitochondrial homeostasis, yet its role in post-transcriptional regulation during genotoxic stress remains poorly understood. We investigated whether DJ-1 abundance modulates microRNA (miRNA) networks in response to X-ray-induced DNA damage. Using integrated mRNA and small RNA sequencing in HEK293 cells with DJ-1 knockdown or overexpression, we found that irradiation alone activated the DNA damage response while producing limited changes in the miRNA landscape. DJ-1 depletion altered a restricted set of 34 miRNAs, several of which function as regulatory hubs with extensive downstream target networks. In contrast, DJ-1 overexpression markedly expanded the stress-responsive miRNA program, affecting nearly half of detectable miRNAs and substantially reshaping their quantitative composition. Integration of experimentally validated miRNA-target interactions revealed that DJ-1-dependent miRNA induction following genotoxic stress preferentially regulates pathways involved in ribosome function, mitochondrial metabolism, RNA processing, and DNA damage signaling. Conversely, downregulated miRNAs preferentially targeted components of the miRNA machinery, suggesting feedback regulation of post-transcriptional control. Comparison of precursor and mature miRNAs further revealed substantial uncoupling between miRNA transcription and maturation, indicating that DJ-1 influences not only miRNA expression but also additional steps in the miRNA life cycle, including processing, trafficking, and stability. Together, these findings support a model in which DJ-1 functions as a stress-dependent molecular switch that establishes coordinated miRNA-mediated translational buffering. DJ-1 thus links redox sensing to miRNA network plasticity, post-transcriptional adaptation, and genome-protective cellular responses, thereby expanding the adaptive capacity of cells under genotoxic stress and preserving cellular homeostasis.",
+    "date": "2026 Dec 18",
+    "pmid": "43211701",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211701/"
+  },
+  {
+    "title_en": "MOF-Aptamer Memristor for Sensitive Detection of Neuroinflammatory TNF-alpha and Addiction Monitoring.",
+    "title_zh": "用于神经炎症TNF-α敏感检测及成瘾监测的MOF-适配体忆阻器",
+    "journal": "ACS applied materials & interfaces",
+    "impact_factor": 8.2,
+    "abstract": "Tumor necrosis factor-alpha (TNF-alpha)-induced neuroinflammation is a common pathological feature of many central nervous system diseases, including Alzheimer's disease, Parkinson's disease, depression, and substance use disorders. However, existing detection methods, such as ELISA, are labor-intensive, time-consuming, limited to the laboratory, and poorly suited to continuous dynamic monitoring, whereas conventional electrochemical biosensors often require external signal-processing electronics. In this work, we report a highly sensitive memristive-biosensor based on a MOF-aptamer functional interface for rapid and label-free detection of TNF-alpha by adopting an Ag/MIL-100(Fe)-aptamer/HfO2/FTO sandwich structure. TNF-alpha capture is transduced into measurable changes in resistance states, hysteresis windows, and peak/valley currents. The memristor exhibits stable bipolar nonvolatile resistive switching, good endurance and retention, and low-voltage operation. Using the low-resistance-state resistance as the readout signal, the device achieves a limit of detection of 1.65 pg/mL, a limit of quantification of 5.0 pg/mL, and a dynamic range up to 100 pg/mL, with good specificity and acceptable recovery in plasma and brain homogenate. In a morphine-induced conditioned place preference mouse model, the memristor successfully quantifies TNF-alpha in plasma and medial prefrontal cortex homogenates, showing excellent correlation with ELISA results and capturing withdrawal-associated TNF-alpha elevation. A preliminary 15-day implantation study reveals no obvious histological abnormalities in major organs, supporting its potential for implantable applications. This work provides a rapid, sensitive, label-free, low-voltage, and implantable-compatible platform for neuroinflammation-associated TNF-alpha monitoring, with promise for addiction-related precision medicine and broader applications in neuroinflammatory and neurodegenerative diseases.",
+    "date": "2026 Dec 16",
+    "pmid": "43123695",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123695/"
+  },
+  {
+    "title_en": "Preparatory shielding: A time-dependent mechanism to protect actions from interference.",
+    "title_zh": "预备性屏蔽：一种时间依赖性机制以保护动作免受干扰。",
+    "journal": "Neuroscience and biobehavioral reviews",
+    "impact_factor": 7.9,
+    "abstract": "To act, the nervous system must select an action and protect it from interference. In the few hundred milliseconds before a prepared movement, corticospinal excitability is often reduced, a phenomenon known as preparatory suppression. We propose that this suppression reflects the development of a protective state, the shield, that makes the prepared action resistant to internal noise and external interference. It does so by suppressing inputs to competing and task-irrelevant pathways while increasing gain on the selected one. The shield takes time to develop and depends on reliable temporal prediction. An action released before the shield has formed can be initiated on time but is more easily disrupted, losing force and vigour or failing altogether. This time-dependent vulnerability distinguishes shielding from accounts in which preparatory suppression controls when a response is released, or which one. We set out where the shield may act in the descending motor pathways, how it complements sensory attenuation and suggests a time course for precision control in Active Inference, and what experiments could falsify it. We also ask whether protection from interference around predictable external events grows with preparation time, and consider implications for skill learning, where practice strengthens suppression, and for Parkinson's disease, where suppression fails to develop over the selected hand.",
+    "date": "2026 Dec 18",
+    "pmid": "43211939",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211939/"
+  },
+  {
+    "title_en": "A Biomarker Signature from Erythrocyte Extracellular Vesicles Distinguishes Parkinson's Disease.",
+    "title_zh": "红细胞细胞外囊泡的生物标志物特征可区分帕金森病。",
+    "journal": "Movement disorders : official journal of the Movement Disorder Society",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: The diagnosis of Parkinson's disease (PD) remains primarily clinical and is often delayed, highlighting the need for accessible blood-based biomarkers to support earlier identification and referral. OBJECTIVE: The aim was to determine whether erythrocyte-derived extracellular vesicles (EEV) carry proteomic signatures that distinguish PD patients from healthy controls. METHODS: In a multicenter cross-sectional study, proteome of ex vivo-generated EEVs from 201 patients with PD and 156 controls was profiled using mass spectrometry. Differential expression analysis and supervised machine learning were applied to identify discriminative protein signatures. RESULTS: A seven-protein EEV signature discriminated PD patients from controls, achieving an ROC-AUC of 0.84 in a held-out test set (30% of the cohort). MEMO1, a protein linked to cell motility, emerged as the most consistently selected feature across resampling iterations. CONCLUSIONS: EEV molecular cargo harbors discriminative proteomic patterns in PD. This seven-protein panel demonstrated consistent classification performance and represents a promising foundation for developing extracellular vesicle (EV)-based blood biomarker approaches for PD. (c) 2026 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+    "date": "2026 Dec 21",
+    "pmid": "43220099",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43220099/"
+  },
+  {
+    "title_en": "Effects of pramipexole on reward circuit functional connectivity: Associations with baseline inflammation.",
+    "title_zh": "普拉克索对奖赏回路功能连接的影响：与基线炎症的关联。",
+    "journal": "Brain, behavior, and immunity",
+    "impact_factor": 7.6,
+    "abstract": "BACKGROUND: Pramipexole is a dopamine agonist primarily used in Parkinson's disease, but recent studies suggest that it may also have therapeutic potential in depression. Preclinical and clinical studies further suggest that inflammatory mechanisms may influence dopaminergic signaling and reward-related neurocircuitry. In this secondary analysis of a previously published randomized controlled trial, we investigated whether pramipexole alters resting-state functional connectivity (rsFC) within corticostriatal reward circuitry and explored whether baseline inflammation was associated with changes in rsFC. METHODS: Patients with unipolar depression, dysthymia, or bipolar depression, all with clinically significant anhedonia, were randomized to 9 weeks of add-on pramipexole (n = 24) or identical placebo (n = 19). The primary outcome was change in Snaith-Hamilton Pleasure Scale (SHAPS) scores, while a key secondary outcome was change in clinician-rated depressive symptoms, assessed using the 6-item Hamilton Depression Rating Scale (HDRS-6). Resting-state 7-Tesla fMRI was performed before and after treatment. We assessed rsFC between the ventral striatum (VS) and ventromedial prefrontal cortex (vmPFC). Among pramipexole-treated participants, we examined the association between baseline CRP group (CRP <1 vs >/=1 mg/L) and week 9 rsFC, adjusting for baseline rsFC. In the full sample, we tested whether the association between CRP group and week 9 rsFC differed by treatment arm using a treatment x CRP-group interaction. RESULTS: After adjustment for baseline connectivity, there were no significant differences in left or right VS-vmPFC rsFC at week 9 between pramipexole and placebo (all p > 0.20). Treatment arm x CRP-group interaction for left VS-vmPFC rsFC was not significant (p = 0.056). Among pramipexole-treated participants, those with CRP >/=1 mg/L showed greater post-intervention connectivity than those with CRP <1 mg/L after adjustment for baseline connectivity (p = 0.030, partial eta(2) = 0.214). This difference was also significant after adjusting for age, sex, and BMI (p = 0.022). No corresponding effect was observed in the right VS-vmPFC circuit (p = 0.426). The baseline connectivity x CRP-group interaction for change in SHAPS scores did not reach statistical significance (p = 0.066). However, the estimates suggested that greater baseline connectivity was associated with greater improvement in the high CRP-group. Pramipexole-related increases in left VS-vmPFC rsFC were associated with greater improvement in HDRS-6 scores (r = -0.51, p = 0.011), an association not moderated by baseline CRP-levels. CONCLUSIONS: Overall, pramipexole did not significantly alter VS-vmPFC rsFC relative to placebo. In the pramipexole group, higher baseline CRP was associated with greater left VS-vmPFC rsFC following treatment. The treatment arm x CRP-group interaction did not reach significance, thus these findings do not fully establish that baseline inflammation moderates the effect of pramipexole relative to placebo. Increases in left VS-vmPFC rsFC were associated with greater improvement in depressive symptoms, irrespective of inflammatory status.",
+    "date": "2026 Dec 16",
+    "pmid": "43198719",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198719/"
+  },
+  {
+    "title_en": "Temporal changes in prevalence of Parkinson disease neuropathologies.",
+    "title_zh": "Temporal changes in prevalence of Parkinson disease neuropathologies.",
+    "journal": "Journal of neurology, neurosurgery, and psychiatry",
+    "impact_factor": 7.5,
+    "abstract": "BACKGROUND: With population ageing, it is important to evaluate changes over time in brain health. Parkinson disease (PD) is a prevalent neurodegenerative condition; evaluating trends in PD neuropathologies can pinpoint shifts in pathways underlying brain health. METHODS: In two studies with harmonised postmortem neuropathology evaluations (n=1759), we examined nigral Lewy body pathology, neuronal loss in the substantia nigra and pathologic diagnosis of possible PD across four birth cohorts (1905-1914; 1915-1919; 1920-1924; 1925-1930). Prevalence of pathologies in each birth cohort was age-standardised to the distribution of both studies. RESULTS: Median age at death ranged from 93 years in the 1905-1914 birth cohort to 90 years in the 1925-1930 cohort. Approximately one-third of participants were male. Across birth cohorts, we found no differences in prevalence of substantia nigra Lewy body pathology. However, nigral neuronal loss and possible pathologic PD were higher in later birth cohorts than the earliest cohort. Specifically, nigral neuronal loss was identified in 29% of those in the 1905-1914 birth cohort and 41%-42% in the three later cohorts (overall p=0.04). Possible Pathologic Parkinson was identified in 12%, 16%, 15% and 21% of those born in 1905-1914, 1915-1919, 1920-1924 and 1925-1930, respectively (overall p=0.03). CONCLUSIONS: Across a quarter century, nigral neuronal loss and pathologic diagnosis of possible PD appeared significantly more frequent in the most recent birth cohorts compared with the earliest. Although results are descriptive, this may suggest PD pathology can be amenable to population-level shifts, supporting the possibility of public health efforts to improve brain health.",
+    "date": "2026 Dec 16",
+    "pmid": "43199178",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199178/"
+  },
+  {
+    "title_en": "Multi-proteomics of alpha-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability.",
+    "title_zh": "α-突触核蛋白、Vps35和Lrrk2的多蛋白组学及CRISPR存活筛选揭示Stxbp1作为多巴胺神经元易感性的调节因子。",
+    "journal": "Cell reports",
+    "impact_factor": 6.9,
+    "abstract": "Substantia nigra dopamine neurons degenerate selectively in Parkinson's disease (PD), and distinct familial mutations converge on this vulnerable population. However, whether PD-linked mutations remodel the same endogenous local protein networks in vivo remains untested, leaving the molecular basis of convergence unresolved. Here, we map endogenous proximity proteomes of alpha-synuclein, Vps35, and Lrrk2 in wild-type and mutant mouse brains using HiUGE-iBioID, profile dopamine-neuron-specific protein organization across three PD models with iBioCoFrac co-fractionation proteomics, and perform in vivo CRISPR loss-of-function screening in dopaminergic neurons. alpha-Synuclein, Vps35, and Lrrk2 mutations convergently perturb synaptic protein modules in dopamine neurons before overt neurodegeneration, with the presynaptic vesicle module significantly enriched for the PD proxiome. Focused screening identifies Stxbp1 as a selective modifier of alpha-synuclein-dependent loss of TH-positive neurons, which is not recapitulated by blockade of vesicle fusion. These findings link early proteomic remodeling of the presynaptic compartment, within broader cellular reorganization, to dopamine neuron vulnerability.",
+    "date": "2026 Dec 21",
+    "pmid": "43227083",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227083/"
+  },
+  {
+    "title_en": "Novel Benzylidene-Containing Donepezil Analogs as Photomodulable Highly Potent Dual Inhibitors of AChE and MAO-B.",
+    "title_zh": "新型含亚苄基多奈哌齐类似物作为光调节高效双重AChE和MAO-B抑制剂",
+    "journal": "Journal of medicinal chemistry",
+    "impact_factor": 6.8,
+    "abstract": "Targeting the complex multitarget etiology of neurodegenerative diseases like Alzheimer's and Parkinson's requires innovative pharmacological approaches. Here, we report potent donepezil-like multitarget directed ligands (MTDLs) targeting AChE and MAO-B, based on a 2-benzylindenindanone scaffold. The exocyclic C=C double bond allows reversible trans-/cis-photoinduced interconversion. E diastereoisomers exhibited potent inhibition, achieving excellent hAChE inhibition potency in the picomolar concentration range (E-5a) and sub-micromolar potencies against hMAO-B. Light-induced photostationary states containing 75% of Z isomers showed varying on/off pharmacological behaviors depending on the substituent position. Docking calculation rationalized these differences, highlighting altered interactions for Z isomers within the enzymatic binding sites. In vitro ADME-Tox profiling predicted high metabolic stability and strong plasma protein binding. Finally, ex vivo experiments in rat brain homogenates and intact slices confirmed that the dual-inhibitory profile is successfully maintained in native tissues, with the biological response remaining strictly dependent on the light-inducible E/Z isomeric composition.",
+    "date": "2026 Dec 16",
+    "pmid": "43196508",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196508/"
+  },
+  {
+    "title_en": "Imaging of Cuproptosis and Parkinson's Disease Using a HClO-Responsive and ER-Targeted Fluorescent Probe with F-Enhancement and Viscosity Synergy.",
+    "title_zh": "使用具有氟增强和粘度协同作用的HClO响应型内质网靶向荧光探针对铜死亡和帕金森病进行成像",
+    "journal": "Analytical chemistry",
+    "impact_factor": 6.7,
+    "abstract": "Hypochlorous acid (HClO) plays a pivotal role in various pathological processes, yet its precise detection in endoplasmic reticulum organelle remains challenging. Herein, a novel ER-targeted fluorescent probe (F-ClO) featuring fluorine-enhanced fluorescence response and viscosity synergy was designed and synthesized for the responsive imaging of HClO in cuproptosis and Parkinson's disease (PD) models. Constructed with a dicyanoisophorone fluorophore and N,N-dimethylcarbamothioyl chloride recognition moiety, F-ClO exhibits a highly specific response to HClO. Notably, the introduction of electron-withdrawing substituent (-F) can obviously reduce the pKa value of dicyanoisophorone phenolic hydroxyl, thereby enhancing the fluorescence signal of F-ClO in response to HClO under physiological conditions. In a phosphate buffer system (PBS), F-ClO exhibits a significant fluorescence enhancement of 419 times and an extremely low detection limit (LOD) of 1.29 nm, which is far superior to most of the reported ER-targeted HClO probes. Furthermore, the fluorescence intensity of the F-ClO reaction with HClO enhanced by 14 times in glycerol than that in PBS, indicating its excellent viscosity synergistic effect. Cuproptosis is a novel form of regulated cell death triggered by intracellular copper overload, and F-ClO, with its excellent ER targeting, successfully visualizes the dynamic fluctuations of ER HClO levels during cuproptosis. In PD models, F-ClO successfully achieved HClO imaging in the brain, detecting significantly higher fluorescence signals than those in normal controls. This not only confirms that F-ClO possesses excellent blood-brain barrier (BBB) penetration but also provides a powerful non-invasive optical tool for the early diagnosis, pathological mechanism investigation, and therapeutic efficacy evaluation of anti-PD drugs.",
+    "date": "2026 Dec 18",
+    "pmid": "43211158",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211158/"
+  },
+  {
+    "title_en": "Melatonin alleviates the aging effects of 6:2 chlorinated polyfluoroalkyl ether sulfonate (F-53B) in C. elegans possibly via antioxidant effects and attenuation of DAT-1 dysregulation.",
+    "title_zh": "褪黑素可能通过抗氧化作用和减轻DAT-1失调来缓解6:2氯化多氟烷基醚磺酸盐（F-53B）对秀丽隐杆线虫的衰老效应。",
+    "journal": "Ecotoxicology and environmental safety",
+    "impact_factor": 6.1,
+    "abstract": "6:2 Chlorinated polyfluoroalkyl ether sulfonate (F-53B) has been widely detected in human samples and its adverse effects on aging are increasingly recognized, highlighting the urgent need for effective strategies to alleviate its toxicity. Melatonin (MT) is an indole compound with antioxidant properties that plays an essential role in alleviating adverse effects of pollutants. Nevertheless, whether MT can alleviate the aging effects of F-53B, and the underlying mechanisms involved, remain largely unknown. In this study, we utilized multiple strains of C. elegans to investigate the alleviating effects of MT on aging and Parkinson's disease (PD) -like disorders induced by F-53B. Co-exposure to MT (0.1-10 microM) alleviated F-53B-induced aging, such as lipofuscin accumulation was significantly reduced by 6.7%-23.3%, and locomotion parameters including wavelength and center point speed were significantly increased by up to 8.4% and 12.9%, respectively. MT also alleviated PD-like disorders, including decreasing the incidence of abnormal behaviors from 25.8% to 13.8%, mitigating the dopaminergic neuron damage, and reducing alpha-synuclein expression and aggregation. Mechanistically, MT attenuated F-53B-induced dat-1 mRNA levels by 15.4%-43.4% and DAT-1-associated fluorescence by 1.2%-6.8%, accompanied by an 11.8%-23.4% reduction in reactive oxygen species (ROS) levels. Our results suggest that MT-mediated protection against F-53B-induced aging and PD-like phenotypes is associated with attenuation of oxidative stress and DAT-1 dysregulation. This study provides evidence that MT can mitigate low-concentration F-53B-induced aging and PD-like phenotypes and offer a potential intervention strategy to protect the health of the elderly population.",
+    "date": "2026 Dec 17",
+    "pmid": "43205228",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205228/"
+  },
+  {
+    "title_en": "Synucleins Act as a Regulator of Redox Signal in Brain.",
+    "title_zh": "突触核蛋白作为大脑中氧化还原信号的调节剂。",
+    "journal": "Antioxidants & redox signaling",
+    "impact_factor": 6.1,
+    "abstract": "BACKGROUND: Aggregation of alpha-synuclein is a hallmark of Parkinson's disease pathogenesis. The oligomeric form of this protein has been shown to trigger neuronal cell death through the induction of mitochondrial dysfunction and oxidative stress, but the role of physiological forms-monomeric alpha-, beta-, and gamma- synuclein-in redox signaling remains unclear. RESULTS: Here we studied the role of synucleins in redox signaling of brain cells using alpha-, beta-, and gamma-synuclein-deficient mice live cell imaging and Raman microspectroscopy. We have found that a lack of synuclein dramatically decreases total reactive oxygen species (ROS) production through inhibition of ROS generation by the NADPH oxidase and monoaminoxidase. alpha- and beta-synuclein knockouts led to a higher rate of electron flow through the electron transport chain and a higher rate of respiration, leading to a decreased rate of ROS production in mitochondria. Lack of synuclein did not change the level of the intracellular antioxidant GSH. CONCLUSIONS: Monomeric alpha- and beta- synucleins regulate ROS production in major enzymes and in mitochondria. Antioxid. Redox Signal. 00, 000-000.",
+    "date": "2026 Dec 16",
+    "pmid": "43199173",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199173/"
+  },
+  {
+    "title_en": "PDCD4: Pathogenic mechanisms and translational potential in central nervous system disorders (Review).",
+    "title_zh": "PDCD4：中枢神经系统疾病的致病机制与转化潜力（综述）",
+    "journal": "International journal of molecular medicine",
+    "impact_factor": 5.8,
+    "abstract": "Programmed cell death 4 (PDCD4), initially identified as a tumor suppressor, plays important roles in apoptosis and translational regulation. In recent years, accumulating evidence has revealed that PDCD4 is not only involved in tumor development but also exerts critical regulatory functions in various central nervous system disorders. The present review systematically elucidates the molecular structure, regulatory mechanisms governing PDCD4 expression and its functional roles in central nervous system disorders. PDCD4 contains an RNA‑binding domain and two MA3 domains, through which it inhibits translation initiation by interacting with eukaryotic translation initiation factor 4G. Its expression is finely regulated by transcription factors, non‑coding RNAs and post‑translational modifications such as phosphorylation and ubiquitination. In the context of central nervous system disorders, PDCD4 participates in the pathogenesis and progression of Alzheimer's disease, Parkinson's disease, depression, epilepsy, cerebral ischemia‑reperfusion injury and glioblastoma by modulating the PI3K/AKT/mTOR signaling pathway, regulating autophagy‑lysosomal function, mediating neuroinflammation and controlling the expression of apoptosis‑related proteins. Notably, PDCD4 exerts context‑dependent dual roles in the central nervous system, being pathogenic when upregulated in most central nervous system disorders but tumor‑suppressive when downregulated in glioblastoma. Furthermore, PDCD4‑targeted intervention strategies, such as specific small interfering RNAs and delivery systems, have shown promising therapeutic potential in animal models. Collectively, PDCD4 serves as a key molecular hub linking multiple pathological mechanisms and holds notable pathological importance and therapeutic potential in central nervous system disorders. Future research should further elucidate its tissue‑specific functional networks and explore its clinical translational potential as a novel biomarker and therapeutic target.",
+    "date": "2027 Feb",
+    "pmid": "43209129",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209129/"
+  },
+  {
+    "title_en": "Diagnosing neurodegenerative diseases by label-free 3-D imaging of intestinal samples.",
+    "title_zh": "通过肠道样本的无标记三维成像诊断神经退行性疾病。",
+    "journal": "Neurobiology of disease",
+    "impact_factor": 5.6,
+    "abstract": "Early diagnosis of Parkinson's disease remains challenging as motor symptoms appear only after extensive neurodegeneration, and a definitive diagnosis still relies on post-mortem examination. Increasing evidence implicates the enteric nervous system (ENS) in prodromal disease stages, but routine ENS-based diagnosis is limited by the complexity of intestinal tissue organization and the need for specific labeling strategies. Here, we developed a label-free autofluorescence imaging workflow combined with unbiased morphometric analysis to identify neurodegenerative alterations in fixed human colonic tissue. Using a correlative multiscale imaging approach, we generated a database of almost 800 high-resolution confocal images from myenteric and submucosal plexuses of controls, Parkinson's, and Alzheimer's diseases patients. Blind evaluation by four expert histologists showed reliable identification of control tissue but lower sensitivity for pathological cases, reflecting the heterogeneous distribution of ENS lesions. Semi-quantitative and morphometric image analyses identified a distinct population of enlarged enteric neurons, termed large neural cells, strongly enriched in Parkinson's and Alzheimer's diseases. Large neural cells contained autofluorescent cytoplasmic inclusions and frequently prominent nucleoli, both features largely absent from control tissue independent of aging. Co-localization with the amyloid-binding probe Amytracker demonstrated that autofluorescence granules correspond to beta-sheet-rich protein aggregates rather than age-related lipofuscin granules. Similar alterations were detected in intact three-dimensional colonic biopsies. Together, our results establish label-free autofluorescence imaging as a rapid and clinically compatible strategy for detecting enteric neurodegenerative pathology. This approach provides a framework for future developments of ENS-based biomarkers and supports the use of volumetric intestinal imaging for early diagnosis of neurodegenerative diseases.",
+    "date": "2026 Dec 16",
+    "pmid": "43198864",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198864/"
+  },
+  {
+    "title_en": "Controversies in Hypertension VII: Orthostatic Hypotension.",
+    "title_zh": "高血压争议VII：直立性低血压。",
+    "journal": "The American journal of medicine",
+    "impact_factor": 5.3,
+    "abstract": "Orthostatic hypotension is a sustained falls from lying-to-standing in either systolic blood pressure of >/= 20 mm Hg (>/= 30 if supine hypertension) or diastolic >/= 10 within 3 minutes. Subtypes include immediate, impaired recovery, classical, and delayed, based on timing and persistence of the fall. Orthostatic hypotension may be asymptomatic (up to two-thirds) or symptomatic: lightheadedness, dizziness, blurred vision, fatigue, cognitive slowing, syncope, falls, neck and shoulder (\"coat-hanger\") pain. It is associated with adverse outcomes, including cardiovascular events and mortality. Neurogenic causes reflecting disordered autonomic function include alpha-synucleinopathies (Parkinson's, multiple system atrophy, Lewy body dementia, and pure autonomic failure) and peripheral neuropathies (diabetes, amyloidosis, etc.). Non-neurogenic causes include volume depletion, medications, heart disease, venous pooling, primary hypertension. Associated phenotypes include supine hypertension and post-prandial hypotension. Background treatment includes volume restoration, medication review, compression garments, and behavioral modifications. Primary hypertension should be treated to accepted goals which lessens orthostatic hypotension. For symptomatic neurogenic orthostatic hypotension, medications are indicated to relieve symptoms. Midodrine and droxidopa are approved. Off-label medications include fludrocortisone, atomoxetine, pyridostigmine, and octreotide.",
+    "date": "2026 Dec 17",
+    "pmid": "43205859",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205859/"
+  },
+  {
+    "title_en": "TAR DNA-binding protein 43 fibrils accelerate alpha-synuclein pathological self-assembly.",
+    "title_zh": "TAR DNA结合蛋白43纤维加速α-突触核蛋白病理性自组装。",
+    "journal": "Protein science : a publication of the Protein Society",
+    "impact_factor": 5.2,
+    "abstract": "Parkinson's disease (PD) is a severe neurodegenerative pathology caused by a progressive death of neurons in the midbrain, hypothalamus and thalamus. The neurodegeneration is linked to a progressive aggregation of alpha-synuclein (alpha-syn), a small protein involved in vesicle trafficking in synaptic clefts. Accumulating evidence indicates that PD is also linked to the aggregation of TAR DNA-binding protein 43 (TDP-43), a key regulator of RNA processing. Localization of nuclear TDP-43 in the cytoplasm triggers protein self-assembly that yields oligomers and fibrils, highly toxic protein aggregates that cause neuronal death. However, it remains unclear to what extent TDP-43 aggregates can trigger pathological alpha-syn self-assembly. In this study, we utilize biophysical and cell assays to investigate alpha-syn seeding properties of fibrils formed by the C-terminal domain (CTD) of TDP-43. Our results indicate that CTD TDP-43 fibrils accelerated alpha-syn aggregation in a concentration-dependent manner. alpha-Syn fibrils formed in the presence of CTD TDP-43 aggregates have substantial structural and morphological differences compared to alpha-syn fibrils formed without TDP-43 aggregates. Finally, our results indicate that alpha-Syn fibrils formed in the presence of CTD TDP-43 aggregates exerted significantly greater levels of reactive oxygen species (ROS) in neurons compared to alpha-syn fibrils formed without TDP-43 aggregates. These results indicate that aggregation of TDP-43 can be an underlying molecular trigger of pathological alpha-syn self-assembly responsible for the onset and progression of PD.",
+    "date": "2027 Jan",
+    "pmid": "43136200",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43136200/"
+  },
+  {
+    "title_en": "The state of open science in Parkinson's disease: Overview and prospects in genomics and transcriptomics.",
+    "title_zh": "帕金森病开放科学现状：基因组学与转录组学的概览与展望",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "Open science has emerged as a transformative force in Parkinson's disease (PD) research, particularly in the fields of genetics and transcriptomics. As precision medicine advances, the need for molecularly informed diagnostics and therapeutics in neurodegenerative diseases is clear. Yet, the heterogeneity of PD continues to challenge clinical diagnosis and treatment development. In this literature review, we evaluate how open science initiatives are addressing these challenges by fostering transparency, data sharing, and collaboration across disciplines and borders. Key initiatives, including Aligning Science Across Parkinson's (ASAP), the Global Parkinson's Genetics Program (GP2), the Collaborative Research Network (CRN), Accelerating Medicines Partnership-Parkinson's Disease (AMP-PD), and The Foundational Data Initiative for Parkinson's Disease (FOUNDIN-PD), demonstrate the power of FAIR (Findable, Accessible, Interoperable, and Reusable) principles to accelerate discovery and therapeutic innovation. These initiatives have established global research networks, developed robust training infrastructures, and advanced diversity in PD research through inclusion of underrepresented populations. Our review underscores that sustainable progress in PD research depends on coupling secure and scalable data platforms with investments in capacity building. Issues such as data privacy, harmonization across cohorts, the costs of cloud-based computing, and unequal access to training remain significant barriers to fully realizing the promise of open science. Here, we highlight persistent ethical, technical, infrastructural, and educational challenges. Looking forward, strengthening global collaborations, expanding equitable training opportunities, and broadening adoption of open science practices will be essential to harness the full potential of omics data for advancing precision medicine in PD.",
+    "date": "2026 Dec 22",
+    "pmid": "43226230",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226230/"
+  },
+  {
+    "title_en": "Change in deep brain stimulation effect in Parkinson's disease after replacement with a new generation neurostimulator.",
+    "title_zh": "帕金森病患者更换新一代神经刺激器后脑深部电刺激效应的变化。",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "BackgroundIt is common impression among clinicians that Parkinson's disease patients may experience a different therapeutic effect after replacement of the Medtronic Activa((R)) deep brain stimulation (DBS) neurostimulator with the newer Percept model. The latter features multiple independent current sources and constant-current control, and a manufacturer-developed replacement workflow is advised to adjust parameters after replacement.ObjectiveThe goal of this study was to analyze the extent of this issue and possible predisposing factors in order to improve the replacement process.MethodsWe reviewed the clinical results after replacing an Activa((R)) with a Percept neurostimulator in patients with Parkinson's disease and subthalamic nucleus DBS across six Dutch DBS-centers. We analyzed patient-reported therapeutic effect changes after Activa((R))-to-Percept replacements (AP), comparing appropriate (AP+) and inappropriate/no (AP-) use of the replacement workflow. Previous Activa((R))-to-Activa((R)) replacements (AA) were used as reference.ResultsWorsened therapeutic effect was reported more often in the total AP group (54.1% of 74 patients) than in the AA group (21.7% of 69 patients) (p < 0.001). For replacements for which the workflow use was known, 75.0% of 16 AP-, 44.4% of 36 AP+, and 21.7% of 69 AA worsened (p < 0.001). In the AP group, most patients with worsened effect were previously programmed with constant-voltage.ConclusionIn conclusion, the risk of worsened therapeutic effect following AP replacements is higher compared to AA replacements, in particular when the replacement workflow is not properly used or in complex electrode configurations. We advise to use the workflow, inform the patient and plan closer follow-up appointments.",
+    "date": "2026 Dec 19",
+    "pmid": "43216252",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216252/"
+  },
+  {
+    "title_en": "Research progress and applications of the minimal clinically important difference in Parkinson's disease.",
+    "title_zh": "帕金森病中最小临床重要差异的研究进展与应用",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "BackgroundThe minimal clinically important difference (MCID) helps determine whether changes in Parkinson's disease (PD) outcomes are clinically meaningful, yet published thresholds vary substantially.ObjectiveTo synthesize the conceptual basis and estimation methods of MCID, summarize reported thresholds across PD outcome measures, and examine their clinical applications and limitations.MethodsThis narrative review was informed by a PubMed search in February 2024, reference tracing, and targeted searches, with updated PubMed and Europe PMC searches through October 2026. We examined estimation methods, studies reporting or validating PD-specific thresholds, and their clinical applications.ResultsPublished thresholds span motor symptoms and daily function, dyskinesia and motor fluctuations, gait and balance, cognition, nonmotor symptoms, sleep, and quality of life. Estimates vary with direction of change, outcome domain, disease and treatment context, assessment interval, anchor selection, analytic method, and precision. Variation also reflects different statistical estimands, including mean change in minimally changed patients, between-group contrasts, receiver operating characteristic cutoffs, and between-patient estimates. MCID has been used to interpret treatment effects, classify individual responses, and define outcomes for stratification and prediction.ConclusionsMCID is not a universal property of an instrument or a context-independent cutoff. Selection should match the measure and subscale, direction of change, derivation population, assessment conditions, statistical form, and intended use. Transparent reporting, external validation, and multicenter and cross-cultural research are needed to improve comparability and clinical interpretation.",
+    "date": "2026 Dec 19",
+    "pmid": "43216237",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216237/"
+  },
+  {
+    "title_en": "Asymmetric Synthesis of Leucine-Rich Repeat Kinase 2 Inhibitor MK-1468.",
+    "title_zh": "富含亮氨酸重复激酶2抑制剂MK-1468的不对称合成。",
+    "journal": "Organic letters",
+    "impact_factor": 5.0,
+    "abstract": "MK-1468 is a potent, selective leucine-rich repeat kinase 2 (LRRK2) inhibitor under development as a potential disease-modifying therapy for Parkinson's disease. We developed a convergent and asymmetric synthesis suitable for kilogram-scale preparation. The route combines enzymatic resolution of a cyclopropanyl ester and desymmetrizing hydrolytic opening of a meso-epoxide with a polymeric cobalt-salen catalyst to establish chirality in two key fragments. A stereoselective Sn(OTf)2-mediated Strecker/Bruylants sequence constructs the quaternary amine center, while palladium-catalyzed decarboxylative coupling, selective isoquinoline formation, and one-pot LiCl-mediated demethylation/sulfonylation streamline assembly of the core. A late-stage Pd-catalyzed C-N coupling and crystallization-based purifications provide MK-1468 in scalable yields to support early clinical studies.",
+    "date": "2026 Dec 19",
+    "pmid": "43216034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216034/"
+  },
+  {
+    "title_en": "Dermal phospho-alpha-synuclein has low specificity for cerebrospinal fluid aggregated alpha-synuclein.",
+    "title_zh": "皮肤磷酸化α-突触核蛋白对脑脊液聚集α-突触核蛋白的特异性较低。",
+    "journal": "Journal of Parkinson's disease",
+    "impact_factor": 5.0,
+    "abstract": "BackgroundCerebrospinal fluid alpha-syn seed amplification assay (CSF alpha-syn SAA) is a sensitive and specific biomarker of neocortical/limbic Lewy pathology, but less invasive biomarkers for aggregated alpha-syn are needed. Dermal serine-129-phosphorylated alpha-synuclein (dermal-pS129-alpha-syn) is a promising biomarker, but its accuracy for CNS aggregated alpha-synuclein is unknown. We examined sensitivity and specificity of dermal-pS129-alpha-syn for CSF alpha-syn SAA.MethodsA sample of individuals enrolled in the Parkinson Precision Medicine Initiative (PPMI) with positive or negative CSF alpha-syn SAA underwent three skin biopsies. Blinded assessment of dermal-pS129-alpha-syn was conducted. Participants were considered dermal-pS129-alpha-syn + if >/=1 sections demonstrated >/=1 pS129-alpha-syn + neuronal elements in any region biopsied.ResultsThe sample consisted of 50 participants; PPMI enrollment cohort included PD (n = 11), healthy control (n = 5), and potential prodromal cases (RBD n = 5, hyposmia n = 27, non-manifesting carrier of pathogenic variant n = 2). Thirty of thirty-eight CSF alpha-syn SAA+ cases were dermal-pS129-alpha-syn+; 6/12 CSF alpha-syn SAA- cases were dermal-pS129-alpha-syn-, yielding sensitivity of 79% and specificity of 50% respectively. Seven of ten (70%) participants with clinical diagnosis of PD who were CSF alpha-syn SAA  were dermal-pS129-alpha-syn+. Of the 6 CSF alpha-syn SAA- cases who were dermal-pS129-alpha-syn+, 3 were enrolled in the HC cohort of PPMI, and 3 were prodromal (hyposmia) cases.ConclusionLow specificity for CSF alpha-syn SAA indicates that dermal-pS129-alpha-syn is not an accurate marker of CNS aggregated alpha-syn. Additional longitudinal studies are needed to investigate the temporal relationship between dermal-pS129-alphasyn and CSF alpha-syn SAA and to understand which biomarkers are optimal to assess presence of peripheral and central alpha-syn pathology.",
+    "date": "2026 Dec 16",
+    "pmid": "43196326",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196326/"
+  }
+]
